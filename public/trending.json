@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T10:50:36.910Z",
+  "generatedAt": "2026-11-29T10:58:15.896Z",
   "items": [
     {
       "id": "github-fb89575b05f0672d",
@@ -13,7 +13,7 @@
       "tags": [
         "test-automation"
       ],
-      "stars": 2656
+      "stars": 2761
     },
     {
       "id": "github-32fe55bb813676c1",
@@ -27,7 +27,7 @@
       "tags": [
         "test-automation"
       ],
-      "stars": 568
+      "stars": 569
     },
     {
       "id": "github-998787d85cfe7544",
@@ -41,7 +41,7 @@
       "tags": [
         "test-automation"
       ],
-      "stars": 391
+      "stars": 393
     },
     {
       "id": "github-5b11b065ae3bb2e7",
@@ -100,20 +100,6 @@
       "stars": 82
     },
     {
-      "id": "github-1014f2220e29c645",
-      "title": "holycoder123/echo-test",
-      "summary": "EchoTest — Windows 桌面与安卓自动化测试工作台：操作录制与重放、原生 UI / 图像 / OCR 定位、低代码与 Python 用例、执行报告和 MCP 接入。",
-      "description": "EchoTest — Windows 桌面与安卓自动化测试工作台：操作录制与重放、原生 UI / 图像 / OCR 定位、低代码与 Python 用例、执行报告和 MCP 接入。",
-      "url": "https://github.com/holycoder123/echo-test",
-      "source": "GitHub",
-      "category": "test-automation",
-      "publishedAt": "2026-10-19T06:01:10Z",
-      "tags": [
-        "test-automation"
-      ],
-      "stars": 52
-    },
-    {
       "id": "github-48d333686134ab08",
       "title": "nemo-crypto/QA-Automation",
       "summary": "AI-assisted test automation framework with Playwright, Appium and pytest for Web UI, REST APIs and Android/iOS. 自动化测试教学：Agent 工作流、页面对象、接口测试、测试报告与 CI。",
@@ -122,6 +108,20 @@
       "source": "GitHub",
       "category": "test-automation",
       "publishedAt": "2026-11-08T04:56:51Z",
+      "tags": [
+        "test-automation"
+      ],
+      "stars": 57
+    },
+    {
+      "id": "github-1014f2220e29c645",
+      "title": "holycoder123/echo-test",
+      "summary": "EchoTest — Windows 桌面与安卓自动化测试工作台：操作录制与重放、原生 UI / 图像 / OCR 定位、低代码与 Python 用例、执行报告和 MCP 接入。",
+      "description": "EchoTest — Windows 桌面与安卓自动化测试工作台：操作录制与重放、原生 UI / 图像 / OCR 定位、低代码与 Python 用例、执行报告和 MCP 接入。",
+      "url": "https://github.com/holycoder123/echo-test",
+      "source": "GitHub",
+      "category": "test-automation",
+      "publishedAt": "2026-10-19T06:01:10Z",
       "tags": [
         "test-automation"
       ],
@@ -139,7 +139,7 @@
       "tags": [
         "e2e-testing"
       ],
-      "stars": 59
+      "stars": 60
     },
     {
       "id": "github-ebbeffe90ed5bf1f",
@@ -153,7 +153,7 @@
       "tags": [
         "ai-testing"
       ],
-      "stars": 845
+      "stars": 846
     }
   ]
 }
