@@ -1,7 +1,91 @@
 {
-  "date": "2026-11-28",
-  "updatedAt": "2026-11-28T10:50:35.463Z",
+  "date": "2026-11-29",
+  "updatedAt": "2026-11-29T10:58:14.823Z",
   "articles": [
+    {
+      "id": "infoq-c9d54d30ddc77526",
+      "title": "Pinecone Introduces Open Source Vector Search Extension for PostgreSQL",
+      "summary": "Pinecone has announced pg_pinecone, an open source PostgreSQL extension that adds vector search to existing pgvector columns without requiring a Pinecone account. Its native engine uses an IVF index w...",
+      "description": "Pinecone has announced pg_pinecone, an open source PostgreSQL extension that adds vector search to existing pgvector columns without requiring a Pinecone account. Its native engine uses an IVF index with RaBitQ quantization and applies filters during search rather than after candidate retrieval, addressing a limitation of pgvector's HNSW approach for selective queries. By Renato Losio",
+      "url": "https://www.infoq.com/news/2026/11/pinecone-postgresql-vector/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "source": "InfoQ",
+      "category": "tooling",
+      "publishedAt": "2026-11-29T08:08:00.000Z",
+      "tags": [
+        "sql"
+      ],
+      "score": 54,
+      "priority": "MEDIUM",
+      "reason": [
+        "recent"
+      ]
+    },
+    {
+      "id": "selenium-releases-a16d302add79223c",
+      "title": "Nightly",
+      "summary": "What's Changed [rb] track the current window in the BiDi bridge so navigation skips the window handle round trip by @titusfortner in #18374 [rb] generate memoized BiDi domain accessors and include the...",
+      "description": "What's Changed [rb] track the current window in the BiDi bridge so navigation skips the window handle round trip by @titusfortner in #18374 [rb] generate memoized BiDi domain accessors and include them in the bridge by @titusfortner in #18376 [rb] move the BiDi command overrides out of BiDiBridge into a BiDiCommands module by @titusfortner in #18379 [js][bidi] Throw WebDriverError from...",
+      "url": "https://github.com/SeleniumHQ/selenium/releases/tag/nightly",
+      "source": "Selenium Releases",
+      "category": "tooling",
+      "publishedAt": "2026-11-29T00:16:41.000Z",
+      "tags": [
+        "github",
+        "api",
+        "ai",
+        "release"
+      ],
+      "score": 53,
+      "priority": "MEDIUM",
+      "reason": [
+        "recent"
+      ]
+    },
+    {
+      "id": "ministry-of-testing-97764cfb2d93d8c1",
+      "title": "Why Healthcare Needs QA Engineers: Adapting Quality Frameworks for NHS-adjacent Digital Products",
+      "summary": "The system is not broken. The data about the system is. The NHS isn’t failing because its clinicians aren’t skilled or committed enough. It’s failing partly because the digital systems that should ...",
+      "description": "The system is not broken. The data about the system is. The NHS isn’t failing because its clinicians aren’t skilled or committed enough. It’s failing partly because the digital systems that should ...",
+      "url": "https://www.ministryoftesting.com/moments/why-healthcare-needs-qa-engineers-adapting-quality-frameworks-for-nhs-adjacent-digital-products",
+      "source": "Ministry of Testing",
+      "category": "qa-practice",
+      "publishedAt": "2026-11-28T17:52:43.000Z",
+      "tags": [
+        "ai"
+      ],
+      "score": 77,
+      "priority": "HIGH",
+      "reason": [
+        "qa",
+        "Ministry of Testing",
+        "recent"
+      ]
+    },
+    {
+      "id": "simon-willison-dd05f6b63cb65485",
+      "title": "Code-driven AI illustrations are more useful than images from dedicated image models",
+      "summary": "An interesting trend in frontier LLMs released in the second half of 2026 is that they tend to be much better at visual reasoning and creative \"design\" than their predecessors. If you ask these text-o...",
+      "description": "An interesting trend in frontier LLMs released in the second half of 2026 is that they tend to be much better at visual reasoning and creative \"design\" than their predecessors. If you ask these text-output models to create a 2D image (or a 3D model, as discussed here previously), you're very likely to get a useful result, and you may even get one that's aesthetically impressive.",
+      "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+      "source": "Simon Willison",
+      "category": "ai",
+      "publishedAt": "2026-11-28T17:45:40.000Z",
+      "tags": [
+        "github",
+        "rest",
+        "update",
+        "feature",
+        "ai",
+        "llm"
+      ],
+      "score": 92,
+      "priority": "CRITICAL",
+      "reason": [
+        "release",
+        "llm",
+        "recent"
+      ]
+    },
     {
       "id": "infoq-298c37c5388e1045",
       "title": "Anthropic Introduces Claude Ship to Review, Fix, and Approve Pull Requests by Policy",
@@ -14,11 +98,10 @@
       "tags": [
         "github"
       ],
-      "score": 74,
+      "score": 70,
       "priority": "HIGH",
       "reason": [
-        "agent",
-        "recent"
+        "agent"
       ]
     },
     {
@@ -31,11 +114,9 @@
       "category": "engineering",
       "publishedAt": "2026-11-28T07:57:00.000Z",
       "tags": [],
-      "score": 54,
+      "score": 50,
       "priority": "MEDIUM",
-      "reason": [
-        "recent"
-      ]
+      "reason": []
     },
     {
       "id": "infoq-ff62d852cf9e2b27",
@@ -49,31 +130,10 @@
       "tags": [
         "ai"
       ],
-      "score": 79,
+      "score": 75,
       "priority": "HIGH",
       "reason": [
-        "mcp",
-        "recent"
-      ]
-    },
-    {
-      "id": "selenium-releases-a16d302add79223c",
-      "title": "Nightly",
-      "summary": "What's Changed [rb] track the current window in the BiDi bridge so navigation skips the window handle round trip by @titusfortner in #18374 [rb] generate memoized BiDi domain accessors and include the...",
-      "description": "What's Changed [rb] track the current window in the BiDi bridge so navigation skips the window handle round trip by @titusfortner in #18374 [rb] generate memoized BiDi domain accessors and include them in the bridge by @titusfortner in #18376 [rb] move the BiDi command overrides out of BiDiBridge into a BiDiCommands module by @titusfortner in #18379 [js][bidi] Throw WebDriverError from...",
-      "url": "https://github.com/SeleniumHQ/selenium/releases/tag/nightly",
-      "source": "Selenium Releases",
-      "category": "tooling",
-      "publishedAt": "2026-11-28T00:15:12.000Z",
-      "tags": [
-        "github",
-        "ai",
-        "release"
-      ],
-      "score": 53,
-      "priority": "MEDIUM",
-      "reason": [
-        "recent"
+        "mcp"
       ]
     },
     {
@@ -88,12 +148,11 @@
       "tags": [
         "security"
       ],
-      "score": 86,
+      "score": 85,
       "priority": "HIGH",
       "reason": [
         "security",
-        "Ministry of Testing",
-        "recent"
+        "Ministry of Testing"
       ]
     },
     {
@@ -109,11 +168,10 @@
         "ai",
         "llm"
       ],
-      "score": 71,
+      "score": 70,
       "priority": "HIGH",
       "reason": [
-        "code review",
-        "recent"
+        "code review"
       ]
     },
     {
@@ -129,11 +187,9 @@
         "api",
         "ai"
       ],
-      "score": 51,
+      "score": 50,
       "priority": "MEDIUM",
-      "reason": [
-        "recent"
-      ]
+      "reason": []
     },
     {
       "id": "ministry-of-testing-06b28dbcaa2b5a64",
@@ -145,11 +201,10 @@
       "category": "engineering",
       "publishedAt": "2026-11-27T14:22:23.000Z",
       "tags": [],
-      "score": 56,
+      "score": 55,
       "priority": "MEDIUM",
       "reason": [
-        "Ministry of Testing",
-        "recent"
+        "Ministry of Testing"
       ]
     },
     {
@@ -165,12 +220,11 @@
         "automation",
         "ai"
       ],
-      "score": 81,
+      "score": 80,
       "priority": "HIGH",
       "reason": [
         "automation",
-        "Ministry of Testing",
-        "recent"
+        "Ministry of Testing"
       ]
     },
     {
@@ -186,11 +240,9 @@
         "update",
         "ai"
       ],
-      "score": 51,
+      "score": 50,
       "priority": "MEDIUM",
-      "reason": [
-        "recent"
-      ]
+      "reason": []
     },
     {
       "id": "ministry-of-testing-c007fa262df57312",
@@ -204,12 +256,11 @@
       "tags": [
         "ai"
       ],
-      "score": 76,
+      "score": 75,
       "priority": "HIGH",
       "reason": [
         "agent",
-        "Ministry of Testing",
-        "recent"
+        "Ministry of Testing"
       ]
     },
     {
@@ -9723,357 +9774,6 @@
       "score": 50,
       "priority": "MEDIUM",
       "reason": []
-    },
-    {
-      "id": "ministry-of-testing-4e146ae8a88f4c24",
-      "title": "38 lessons from building AI products, AI myths, and the trouble with systems integration testing, and more!",
-      "summary": "",
-      "url": "https://www.ministryoftesting.com/newsletter/38-lessons-from-building-ai-products-ai-myths-and-the-trouble-with-systems-integration-testing-and-more",
-      "source": "Ministry of Testing",
-      "category": "qa-practice",
-      "publishedAt": "2026-10-30T10:05:00.000Z",
-      "tags": [
-        "testing",
-        "ai"
-      ],
-      "score": 105,
-      "priority": "CRITICAL",
-      "reason": [
-        "integration testing",
-        "testing"
-      ]
-    },
-    {
-      "id": "infoq-26ec52e13120a435",
-      "title": "Netflix Titus Adds Single-Tenant VM Isolation for Containers",
-      "summary": "Netflix has added single-tenant Titus, a mode that runs one task alone on its own right-sized EC2 instance. The Compute/Platform team still owns and patches the host, so application teams keep the sam...",
-      "url": "https://www.infoq.com/news/2026/10/netflix-titus-kubernetes-microvm/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "source": "InfoQ",
-      "category": "tooling",
-      "publishedAt": "2026-10-30T10:00:00.000Z",
-      "tags": [
-        "kubernetes",
-        "api",
-        "ai"
-      ],
-      "score": 50,
-      "priority": "MEDIUM",
-      "reason": []
-    },
-    {
-      "id": "openai-84abd1857de5dfd9",
-      "title": "Making it easier for websites to express AI training preferences",
-      "summary": "OpenAI will honor a shared robots.txt signal to help website operators communicate their AI training preferences to participating providers.",
-      "description": "OpenAI will honor a shared robots.txt signal to help website operators communicate their AI training preferences to participating providers.",
-      "url": "https://openai.com/index/helping-websites-express-ai-training-preferences",
-      "source": "OpenAI",
-      "category": "ai",
-      "publishedAt": "2026-10-30T09:30:00.000Z",
-      "tags": [
-        "ai"
-      ],
-      "score": 50,
-      "priority": "MEDIUM",
-      "reason": []
-    },
-    {
-      "id": "openai-a86d24c59c826150",
-      "title": "Community safety report and new protections for teens",
-      "summary": "OpenAI is strengthening violence prevention in ChatGPT with expanded safeguards, earlier interventions, and a new commitment to public safety reporting.",
-      "description": "OpenAI is strengthening violence prevention in ChatGPT with expanded safeguards, earlier interventions, and a new commitment to public safety reporting.",
-      "url": "https://openai.com/index/community-safety-report-and-new-protections-for-teens",
-      "source": "OpenAI",
-      "category": "ai",
-      "publishedAt": "2026-10-30T09:00:00.000Z",
-      "tags": [
-        "ai"
-      ],
-      "score": 50,
-      "priority": "MEDIUM",
-      "reason": []
-    },
-    {
-      "id": "infoq-ca9278f2ddc2eb39",
-      "title": "Article: InfoQ AI, ML and Data Engineering Trends Report - 2026",
-      "summary": "This InfoQ Trends Report offers readers a comprehensive overview of emerging trends and technologies in the areas of AI, ML, and Data Engineering. This report summarizes the InfoQ editorial team’s and...",
-      "url": "https://www.infoq.com/articles/ai-ml-data-engineering-trends-2026/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "source": "InfoQ",
-      "category": "engineering",
-      "publishedAt": "2026-10-30T09:00:00.000Z",
-      "tags": [
-        "ai"
-      ],
-      "score": 50,
-      "priority": "MEDIUM",
-      "reason": []
-    },
-    {
-      "id": "infoq-41d7e18bf1ba75e9",
-      "title": "Podcast: AI, ML, and Data Engineering InfoQ Trends Report 2026",
-      "summary": "In this episode, members of the InfoQ AI and ML editorial staff and friends of InfoQ discuss the current trends in the domain of AI, ML and Data Engineering. One of the regular features of InfoQ are t...",
-      "url": "https://www.infoq.com/podcasts/ai-ml-data-engineering-trends-2026/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "source": "InfoQ",
-      "category": "engineering",
-      "publishedAt": "2026-10-30T09:00:00.000Z",
-      "tags": [
-        "feature",
-        "ai"
-      ],
-      "score": 50,
-      "priority": "MEDIUM",
-      "reason": []
-    },
-    {
-      "id": "mcp-blog-642f6575f4dc4b3b",
-      "title": "The Official Ruby SDK for MCP Reaches Tier 1",
-      "summary": "The official Ruby SDK for Model Context Protocol is now a Tier 1 SDK, as defined in our SDK tiering system. Ruby is not alone here, and joins the company of our TypeScript, Python, C#, Go, and Rust SD...",
-      "description": "The official Ruby SDK for Model Context Protocol is now a Tier 1 SDK, as defined in our SDK tiering system. Ruby is not alone here, and joins the company of our TypeScript, Python, C#, Go, and Rust SDKs.",
-      "url": "https://blog.modelcontextprotocol.io/posts/ruby-sdk-tier-1/",
-      "source": "MCP Blog",
-      "category": "qa-practice",
-      "publishedAt": "2026-10-30T09:00:00.000Z",
-      "tags": [
-        "typescript",
-        "python",
-        "github",
-        "security",
-        "update",
-        "feature",
-        "bug",
-        "ai"
-      ],
-      "score": 90,
-      "priority": "CRITICAL",
-      "reason": [
-        "typescript",
-        "mcp"
-      ]
-    },
-    {
-      "id": "infoq-c0b2dd9017f55f71",
-      "title": "Microsoft Retires Azure Deployment Environments with No Replacement Product",
-      "summary": "Azure Deployment Environments retires on February 22, 2027 and Microsoft names no successor, telling teams to use Bicep or ARM templates directly. Microsoft Dev Box follows on September 18, 2028, poin...",
-      "url": "https://www.infoq.com/news/2026/10/ade-dev-box-retirement/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "source": "InfoQ",
-      "category": "engineering",
-      "publishedAt": "2026-10-30T08:13:00.000Z",
-      "tags": [
-        "ai"
-      ],
-      "score": 50,
-      "priority": "MEDIUM",
-      "reason": []
-    },
-    {
-      "id": "openai-574dbaf7fc8731e4",
-      "title": "Fair use benefits everyone",
-      "summary": "OpenAI shares excerpts from court briefs by creators, academics, accessibility advocates, and legal experts, among others, on how fair use supports AI training and innovation.",
-      "description": "OpenAI shares excerpts from court briefs by creators, academics, accessibility advocates, and legal experts, among others, on how fair use supports AI training and innovation.",
-      "url": "https://openai.com/index/fair-use-benefits-everyone",
-      "source": "OpenAI",
-      "category": "qa-practice",
-      "publishedAt": "2026-10-30T00:00:00.000Z",
-      "tags": [
-        "ai"
-      ],
-      "score": 50,
-      "priority": "MEDIUM",
-      "reason": []
-    },
-    {
-      "id": "developsense-d601ef4152f0235c",
-      "title": "In Praise of the Pause",
-      "summary": "Something just happened that I think is worthy of note. On LinkedIn, a young tester asked to connect, and I accepted his request. (He actually has six years of experience, but from my perspective, alm...",
-      "description": "Something just happened that I think is worthy of note. On LinkedIn, a young tester asked to connect, and I accepted his request. (He actually has six years of experience, but from my perspective, almost all testers are young these days.) He presented me with a list of things that he&#8217;s done, focused on tools and technologies he&#8217;s applied.",
-      "url": "https://developsense.com/blog/2026/10/in-praise-of-the-pause",
-      "source": "DevelopSense",
-      "category": "qa-practice",
-      "publishedAt": "2026-10-29T19:09:08.000Z",
-      "tags": [
-        "testing",
-        "ai"
-      ],
-      "score": 50,
-      "priority": "MEDIUM",
-      "reason": []
-    },
-    {
-      "id": "openai-9349f418e7bc7ab4",
-      "title": "An updated Model Spec for more capable and beneficial AI",
-      "summary": "OpenAI’s updated Model Spec outlines five core values to guide more capable AI toward sound judgment, human agency, and faithfulness to human intent.",
-      "description": "OpenAI’s updated Model Spec outlines five core values to guide more capable AI toward sound judgment, human agency, and faithfulness to human intent.",
-      "url": "https://openai.com/index/updated-model-spec",
-      "source": "OpenAI",
-      "category": "ai",
-      "publishedAt": "2026-10-29T17:00:00.000Z",
-      "tags": [
-        "update",
-        "ai"
-      ],
-      "score": 50,
-      "priority": "MEDIUM",
-      "reason": []
-    },
-    {
-      "id": "cypress-a8c66100f577fae6",
-      "title": "Cypress Ambassador Spotlight: Kevin Korenhof",
-      "summary": "Welcome back to another Ambassador Spotlight. Every post in this series introduces you to one of the people quietly holding up the Cypress community, including where they started, what they believe ab...",
-      "description": "Welcome back to another Ambassador Spotlight. Every post in this series introduces you to one of the people quietly holding up the Cypress community, including where they started, what they believe about testing, and what they've figured out along the way. Curious about the program itself? Learn more here.",
-      "url": "https://www.cypress.io/blog/cypress-ambassador-spotlight-kevin-korenhof/",
-      "source": "Cypress",
-      "category": "test-automation",
-      "publishedAt": "2026-10-29T16:19:00.000Z",
-      "tags": [
-        "testing",
-        "cypress",
-        "automation"
-      ],
-      "score": 60,
-      "priority": "MEDIUM",
-      "reason": [
-        "Cypress"
-      ]
-    },
-    {
-      "id": "martin-fowler-815e9f76383a9012",
-      "title": "Bliki: LLM Voice",
-      "summary": "Sometimes when I read a post, I get the growing feeling that I'm reading the output of an LLM. I can't necessarily define why, although there are the common tells (it's not the em-dashes, it's the loa...",
-      "description": "Sometimes when I read a post, I get the growing feeling that I'm reading the output of an LLM. I can't necessarily define why, although there are the common tells (it's not the em-dashes, it's the load-bearing tapestries).",
-      "url": "https://martinfowler.com/bliki/LLM-Voice.html",
-      "source": "Martin Fowler",
-      "category": "ai",
-      "publishedAt": "2026-10-29T14:28:00.000Z",
-      "tags": [
-        "react",
-        "rest",
-        "ai",
-        "llm"
-      ],
-      "score": 80,
-      "priority": "HIGH",
-      "reason": [
-        "llm",
-        "Martin Fowler"
-      ]
-    },
-    {
-      "id": "martin-fowler-540b1c17cdd19889",
-      "title": "Why are good developers so wary of agentic development?",
-      "summary": "TL;DRGood developers’ caution about agentic development comes from knowing that built isn’t the same as working in production. I’ve been surprised by how many excellent developers have been hesitant t...",
-      "description": "TL;DRGood developers’ caution about agentic development comes from knowing that built isn’t the same as working in production. I’ve been surprised by how many excellent developers have been hesitant to go all in on coding agents. These are people who usually try new ways of working before anyone else and in many cases invent new tools and practices that support building the application well.",
-      "url": "https://martinfowler.com/rachels-ramblings/good-devs-wary.html",
-      "source": "Martin Fowler",
-      "category": "engineering",
-      "publishedAt": "2026-10-29T13:50:00.000Z",
-      "tags": [
-        "testing",
-        "devops",
-        "rest",
-        "feature",
-        "ai",
-        "machine-learning"
-      ],
-      "score": 80,
-      "priority": "HIGH",
-      "reason": [
-        "agent",
-        "Martin Fowler"
-      ]
-    },
-    {
-      "id": "pragmatic-engineer-ffc191e430349a61",
-      "title": "Software engineering at Google & CS education with Titus Winters",
-      "summary": "Titus Winters shares lessons from engineering at Google&#8217;s scale and explores how AI is reshaping developer productivity and computer science education.",
-      "description": "Titus Winters shares lessons from engineering at Google&#8217;s scale and explores how AI is reshaping developer productivity and computer science education.",
-      "url": "https://newsletter.pragmaticengineer.com/p/software-engineering-at-google-and",
-      "source": "Pragmatic Engineer",
-      "category": "engineering",
-      "publishedAt": "2026-10-29T13:37:13.000Z",
-      "tags": [
-        "api",
-        "ai"
-      ],
-      "score": 75,
-      "priority": "HIGH",
-      "reason": [
-        "software engineering",
-        "Pragmatic Engineer"
-      ]
-    },
-    {
-      "id": "selenium-releases-947f16b8d324ecee",
-      "title": "Selenium 4.52.0",
-      "summary": "Detailed Changelogs by Component Java | Python | DotNet | Ruby | JavaScript What's Changed [py] use local self-signed certificate for tests by @titusfortner in #18148 [build] scope RBE internet access...",
-      "description": "Detailed Changelogs by Component Java | Python | DotNet | Ruby | JavaScript What's Changed [py] use local self-signed certificate for tests by @titusfortner in #18148 [build] scope RBE internet access to the tests that exercise Selenium Manager by @titusfortner in #18147 [rb] Do not pass a bare --proxy to Selenium Manager by @Mochxd in #18150 [rb] deprecate current behavior of ignoring Grid...",
-      "url": "https://github.com/SeleniumHQ/selenium/releases/tag/selenium-4.52.0",
-      "source": "Selenium Releases",
-      "category": "tooling",
-      "publishedAt": "2026-10-29T13:16:00.000Z",
-      "tags": [
-        "typescript",
-        "javascript",
-        "python",
-        "testing",
-        "github",
-        "update",
-        "bug",
-        "ai",
-        "release"
-      ],
-      "score": 50,
-      "priority": "MEDIUM",
-      "reason": []
-    },
-    {
-      "id": "cloudflare-93dde8cc7b16e732",
-      "title": "Cloudflare DDoS Threat Report 2026 Q3: More swarms, fewer giants",
-      "summary": "Cloudflare mitigated over 8,200 DDoS attacks per hour in Q3 2026 as attackers shifted to shorter, high-frequency strikes. Explore the latest threat data, including the collapse of CLDAP vectors and th...",
-      "description": "Cloudflare mitigated over 8,200 DDoS attacks per hour in Q3 2026 as attackers shifted to shorter, high-frequency strikes. Explore the latest threat data, including the collapse of CLDAP vectors and the impact of recent botnet takedowns.",
-      "url": "https://blog.cloudflare.com/ddos-threat-report-2026-q3/",
-      "source": "Cloudflare",
-      "category": "engineering",
-      "publishedAt": "2026-10-29T12:55:00.000Z",
-      "tags": [],
-      "score": 60,
-      "priority": "MEDIUM",
-      "reason": [
-        "cloudflare"
-      ]
-    },
-    {
-      "id": "infoq-788cf89c57392f52",
-      "title": "How to Make Artificial Intelligence More Environmentally Sustainable",
-      "summary": "IT is responsible for about 2 - 4% of all global emissions, and electricity use at Microsoft and Google has climbed because of AI, according to their own reports. Sustainability ought to be a top-leve...",
-      "url": "https://www.infoq.com/news/2026/10/AI-environmentally-sustainable/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "source": "InfoQ",
-      "category": "ai",
-      "publishedAt": "2026-10-29T11:41:00.000Z",
-      "tags": [
-        "ai"
-      ],
-      "score": 54,
-      "priority": "MEDIUM",
-      "reason": [
-        "recent"
-      ]
-    },
-    {
-      "id": "infoq-99d5dc21fb759d7f",
-      "title": "QCon AI New York 2026 Program Committee Picks: Agent Identity, Context Costs, and Open-Source Infere",
-      "summary": "Who authorizes an agent’s actions, and how should teams manage growing context costs? The QCon AI New York 2026 program committee shares six session picks that tackle these questions, alongside open-s...",
-      "url": "https://www.infoq.com/news/2026/10/qcon-ai-newyork-2026-pc-picks/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "source": "InfoQ",
-      "category": "ai",
-      "publishedAt": "2026-10-29T11:00:00.000Z",
-      "tags": [
-        "ai"
-      ],
-      "score": 74,
-      "priority": "HIGH",
-      "reason": [
-        "agent",
-        "recent"
-      ]
     }
   ]
 }
