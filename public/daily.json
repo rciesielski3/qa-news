@@ -1,22 +1,70 @@
 {
-  "date": "2026-11-29",
-  "updatedAt": "2026-11-29T10:58:13.733Z",
+  "date": "2026-11-30",
+  "updatedAt": "2026-11-30T09:16:12.726Z",
   "articles": [
     {
-      "id": "infoq-c9d54d30ddc77526",
-      "title": "Pinecone Introduces Open Source Vector Search Extension for PostgreSQL",
-      "summary": "Pinecone has announced pg_pinecone, an open source PostgreSQL extension that adds vector search to existing pgvector columns without requiring a Pinecone account. Its native engine uses an IVF index w...",
-      "description": "Pinecone has announced pg_pinecone, an open source PostgreSQL extension that adds vector search to existing pgvector columns without requiring a Pinecone account. Its native engine uses an IVF index with RaBitQ quantization and applies filters during search rather than after candidate retrieval, addressing a limitation of pgvector's HNSW approach for selective queries. By Renato Losio",
-      "url": "https://www.infoq.com/news/2026/11/pinecone-postgresql-vector/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "source": "InfoQ",
+      "id": "storybook-releases-e8cbb0506fb7a725",
+      "title": "v11.0.0-rc.2",
+      "summary": "11.0.0-rc.2 CLI: Fail init on a closed stdin and skip the Playwright question without a terminal - #37814, thanks @jackeddisciple! CLI: Keep unreferenced Vitest setup files during upgrade - #37807, th...",
+      "description": "11.0.0-rc.2 CLI: Fail init on a closed stdin and skip the Playwright question without a terminal - #37814, thanks @jackeddisciple! CLI: Keep unreferenced Vitest setup files during upgrade - #37807, thanks @deeflect! CLI: Merge doctor deprecation messages across projects - #37824, thanks @obvious-autobuild! CLI: Offer agent skills for Astro - #37519, thanks @lukemcd!",
+      "url": "https://github.com/storybookjs/storybook/releases/tag/v11.0.0-rc.2",
+      "source": "Storybook Releases",
       "category": "tooling",
-      "publishedAt": "2026-11-29T08:08:00.000Z",
+      "publishedAt": "2026-11-30T08:49:19.000Z",
       "tags": [
-        "sql"
+        "typescript",
+        "react",
+        "playwright",
+        "vitest",
+        "github",
+        "ai",
+        "release"
       ],
-      "score": 54,
-      "priority": "MEDIUM",
+      "score": 74,
+      "priority": "HIGH",
       "reason": [
+        "playwright",
+        "recent"
+      ]
+    },
+    {
+      "id": "infoq-bf4a04740e1582cf",
+      "title": "Next.js 16.4 Makes Cache Components the Recommended Default, with ensureStatic and Navigation APIs",
+      "summary": "Next.js 16.4, released October 6, 2026, recommends Cache Components as the default for all apps, with Next.js 17 planned to adopt them. New projects enable cacheComponents and partialPrefetching. The ...",
+      "description": "Next.js 16.4, released October 6, 2026, recommends Cache Components as the default for all apps, with Next.js 17 planned to adopt them. New projects enable cacheComponents and partialPrefetching. The release adds ensureStatic, navigation() and prefetch(), Turbopack improvements, React 19.3, and agent-based upgrade tooling. A security patch followed on October 14. By Daniel Curtis",
+      "url": "https://www.infoq.com/news/2026/11/nextjs-16-4-cache-components/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "source": "InfoQ",
+      "category": "qa-practice",
+      "publishedAt": "2026-11-30T06:46:00.000Z",
+      "tags": [
+        "react",
+        "api",
+        "rest",
+        "security"
+      ],
+      "score": 74,
+      "priority": "HIGH",
+      "reason": [
+        "release",
+        "recent"
+      ]
+    },
+    {
+      "id": "infoq-c25a9f3b619ce79b",
+      "title": "Microsoft Foundry Adds an Optimization Loop for Production Agents",
+      "summary": "Microsoft has added continuous improvement to Microsoft Foundry, linking production traces, expert annotations, and evaluations to an agent optimizer that proposes and ranks changes to an agent's inst...",
+      "description": "Microsoft has added continuous improvement to Microsoft Foundry, linking production traces, expert annotations, and evaluations to an agent optimizer that proposes and ranks changes to an agent's instructions, skills, and model. Insights are generally available, while the optimizer and training options remain in preview. By Steef-Jan Wiggers",
+      "url": "https://www.infoq.com/news/2026/11/foundry-agent-optimizer-loop/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "source": "InfoQ",
+      "category": "ai",
+      "publishedAt": "2026-11-30T06:31:00.000Z",
+      "tags": [
+        "ai"
+      ],
+      "score": 74,
+      "priority": "HIGH",
+      "reason": [
+        "agent",
         "recent"
       ]
     },
@@ -28,7 +76,7 @@
       "url": "https://github.com/SeleniumHQ/selenium/releases/tag/nightly",
       "source": "Selenium Releases",
       "category": "tooling",
-      "publishedAt": "2026-11-29T00:16:41.000Z",
+      "publishedAt": "2026-11-30T00:16:13.000Z",
       "tags": [
         "github",
         "api",
@@ -42,6 +90,39 @@
       ]
     },
     {
+      "id": "ministry-of-testing-a70496c576c13475",
+      "title": "Workshop next stop: Singapore (Taqelah Conf)",
+      "summary": "https://lnkd.in/p/gsquBZRU Next year, I am going to Singapore with my workshop.I did this one last month at MoTaCon 2026. Now, the upgraded version goes to Singapore.Singapore Testers - See you at ...",
+      "description": "https://lnkd.in/p/gsquBZRU Next year, I am going to Singapore with my workshop.I did this one last month at MoTaCon 2026. Now, the upgraded version goes to Singapore.Singapore Testers - See you at ...",
+      "url": "https://www.ministryoftesting.com/moments/workshop-next-stop-singapore-taqelah-conf",
+      "source": "Ministry of Testing",
+      "category": "qa-practice",
+      "publishedAt": "2026-11-29T12:53:36.000Z",
+      "tags": [],
+      "score": 56,
+      "priority": "MEDIUM",
+      "reason": [
+        "Ministry of Testing",
+        "recent"
+      ]
+    },
+    {
+      "id": "infoq-c9d54d30ddc77526",
+      "title": "Pinecone Introduces Open Source Vector Search Extension for PostgreSQL",
+      "summary": "Pinecone has announced pg_pinecone, an open source PostgreSQL extension that adds vector search to existing pgvector columns without requiring a Pinecone account. Its native engine uses an IVF index w...",
+      "description": "Pinecone has announced pg_pinecone, an open source PostgreSQL extension that adds vector search to existing pgvector columns without requiring a Pinecone account. Its native engine uses an IVF index with RaBitQ quantization and applies filters during search rather than after candidate retrieval, addressing a limitation of pgvector's HNSW approach for selective queries. By Renato Losio",
+      "url": "https://www.infoq.com/news/2026/11/pinecone-postgresql-vector/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "source": "InfoQ",
+      "category": "tooling",
+      "publishedAt": "2026-11-29T08:08:00.000Z",
+      "tags": [
+        "sql"
+      ],
+      "score": 50,
+      "priority": "MEDIUM",
+      "reason": []
+    },
+    {
       "id": "ministry-of-testing-97764cfb2d93d8c1",
       "title": "Why Healthcare Needs QA Engineers: Adapting Quality Frameworks for NHS-adjacent Digital Products",
       "summary": "The system is not broken. The data about the system is. The NHS isn’t failing because its clinicians aren’t skilled or committed enough. It’s failing partly because the digital systems that should ...",
@@ -53,12 +134,11 @@
       "tags": [
         "ai"
       ],
-      "score": 77,
+      "score": 75,
       "priority": "HIGH",
       "reason": [
         "qa",
-        "Ministry of Testing",
-        "recent"
+        "Ministry of Testing"
       ]
     },
     {
@@ -78,12 +158,11 @@
         "ai",
         "llm"
       ],
-      "score": 92,
+      "score": 90,
       "priority": "CRITICAL",
       "reason": [
         "release",
-        "llm",
-        "recent"
+        "llm"
       ]
     },
     {
@@ -106,7 +185,7 @@
     },
     {
       "id": "infoq-f4ebd1c2d081b4f8",
-      "title": "AWS Introduces Centralized Workforce Access to IAM Roles Across Accounts",
+      "title": "AWS Introduces Centralized Workforce Access to IAM Roles across Accounts",
       "summary": "AWS recently introduced Account Access Manager to centrally assign workforce users and groups to existing IAM roles across an organization, preserving custom trust policies and ABAC configurations whi...",
       "description": "AWS recently introduced Account Access Manager to centrally assign workforce users and groups to existing IAM roles across an organization, preserving custom trust policies and ABAC configurations while improving individual identity attribution and auditability. By Renato Losio",
       "url": "https://www.infoq.com/news/2026/11/aws-centralized-workforce-access/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
@@ -114,79 +193,6 @@
       "category": "engineering",
       "publishedAt": "2026-11-28T07:57:00.000Z",
       "tags": [],
-      "score": 50,
-      "priority": "MEDIUM",
-      "reason": []
-    },
-    {
-      "id": "infoq-ff62d852cf9e2b27",
-      "title": "Azure AI Gateway Reaches General Availability as a Standalone Service",
-      "summary": "Microsoft has made Azure AI Gateway generally available as a standalone Azure service for governing access to AI models and MCP tools across providers. A free tier covers 10,000 requests per gateway p...",
-      "description": "Microsoft has made Azure AI Gateway generally available as a standalone Azure service for governing access to AI models and MCP tools across providers. A free tier covers 10,000 requests per gateway per month; paid billing starts January 1, 2027; and private networking remains in preview. By Steef-Jan Wiggers",
-      "url": "https://www.infoq.com/news/2026/11/azure-ai-gateway-ga/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "source": "InfoQ",
-      "category": "ai",
-      "publishedAt": "2026-11-28T06:47:00.000Z",
-      "tags": [
-        "ai"
-      ],
-      "score": 75,
-      "priority": "HIGH",
-      "reason": [
-        "mcp"
-      ]
-    },
-    {
-      "id": "ministry-of-testing-908ed106c09c56e1",
-      "title": "Showing up and shutting down: The importance of community conversations and the rise of cyber attacks",
-      "summary": "A look at personal growth, community contributions, cybersecurity concerns, and the importance of trust, collaboration, and empowerment in quality engineering.",
-      "description": "A look at personal growth, community contributions, cybersecurity concerns, and the importance of trust, collaboration, and empowerment in quality engineering.",
-      "url": "https://www.ministryoftesting.com/media-sessions/showing-up-and-shutting-down-the-importance-of-community-conversations-and-the-rise-of-cyber-attacks",
-      "source": "Ministry of Testing",
-      "category": "qa-practice",
-      "publishedAt": "2026-11-27T15:39:12.000Z",
-      "tags": [
-        "security"
-      ],
-      "score": 85,
-      "priority": "HIGH",
-      "reason": [
-        "security",
-        "Ministry of Testing"
-      ]
-    },
-    {
-      "id": "infoq-7b849e27159a03c0",
-      "title": "Meta Brings Code Review Auto-Approval More Mainstream with PyTorch GreenLight",
-      "summary": "PyTorch now lets an AI reviewer approve pull requests from its own maintainers. GreenLight is an open-source take on RADAR, the system Meta uses to auto-land low-risk diffs after safety checks, a risk...",
-      "description": "PyTorch now lets an AI reviewer approve pull requests from its own maintainers. GreenLight is an open-source take on RADAR, the system Meta uses to auto-land low-risk diffs after safety checks, a risk score and an LLM review. OpenAI, Anthropic and Sonar describe similar ways to automate approval while keeping humans on risky changes. By Andrew Hoblitzell",
-      "url": "https://www.infoq.com/news/2026/11/uber-agent-spend-steady/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "source": "InfoQ",
-      "category": "ai",
-      "publishedAt": "2026-11-27T14:36:00.000Z",
-      "tags": [
-        "ai",
-        "llm"
-      ],
-      "score": 70,
-      "priority": "HIGH",
-      "reason": [
-        "code review"
-      ]
-    },
-    {
-      "id": "infoq-ed98b77202f7f3b7",
-      "title": "Netflix Builds Quasar to Measure the Blast Radius of Library API Changes",
-      "summary": "Netflix developed Quasar, an internal tool that combines semantic code indexing and API comparisons to identify downstream consumers affected by library changes. Using SCIP, Amazon S3, and Athena, it ...",
-      "description": "Netflix developed Quasar, an internal tool that combines semantic code indexing and API comparisons to identify downstream consumers affected by library changes. Using SCIP, Amazon S3, and Athena, it traces API references across repositories, helping maintainers assess migration impact and make informed release decisions. Netflix is also exploring agent-assisted consumer migrations.",
-      "url": "https://www.infoq.com/news/2026/11/netflix-quasar-api-impact/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "source": "InfoQ",
-      "category": "tooling",
-      "publishedAt": "2026-11-27T14:35:00.000Z",
-      "tags": [
-        "api",
-        "ai"
-      ],
       "score": 50,
       "priority": "MEDIUM",
       "reason": []
