@@ -1,7 +1,6 @@
 import { render, screen, fireEvent, waitFor, act } from '@testing-library/react';
 import '@testing-library/jest-dom';
 import DailyPage from '@/app/page';
-import { formatRefreshHourUTC } from '@/lib/dateUtils';
 
 let search = '';
 let params: URLSearchParams | null = null;
@@ -85,14 +84,14 @@ describe('Daily page headings and stale notice', () => {
     expect(screen.queryByText(/The latest update is/)).not.toBeInTheDocument();
   });
 
-  it('shows the stale notice with the refresh hour only when the update is older than 30 hours', async () => {
+  it('shows the stale notice with the overnight hint only when the update is older than 30 hours', async () => {
     const now = Date.parse('2026-11-25T12:00:00Z');
     jest.useFakeTimers({ doNotFake: ['nextTick', 'setImmediate', 'setTimeout', 'setInterval', 'queueMicrotask'] });
     jest.setSystemTime(now);
     mockLatest(new Date(now - 31.5 * 3600 * 1000).toISOString(), []);
     render(<DailyPage />);
     const notice = await screen.findByText(/The latest update is 31 hours old\./);
-    expect(notice).toHaveTextContent(`The next refresh is expected around ${formatRefreshHourUTC()}.`);
+    expect(notice).toHaveTextContent('Updates usually arrive overnight (UTC).');
   });
 
   it('shows no stale notice without updatedAt', async () => {

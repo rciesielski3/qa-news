@@ -23,6 +23,7 @@ describe('StatsBar', () => {
     pathname = '/about';
     render(<StatsBar />);
     expect(global.fetch).toHaveBeenCalledWith('/latest.json');
-    await waitFor(() => expect(screen.getByText(/next refresh/)).toBeInTheDocument());
+    await waitFor(() => expect(screen.getByText(/updated 10:00 GMT\+1/)).toBeInTheDocument());
+    expect(screen.queryByText(/next refresh/)).not.toBeInTheDocument();
   });
 });

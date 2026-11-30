@@ -16,7 +16,6 @@ import { useArticleData } from '@/hooks/useArticleData';
 import { useTrendingRepos } from '@/hooks/useTrendingRepos';
 import { motionAllowed } from '@/hooks/useReveal';
 import { applyFilters, selectTopPicks } from '@/lib/filtering';
-import { formatRefreshHourUTC } from '@/lib/dateUtils';
 import { computeStats } from '@/lib/stats';
 import { staleHours } from '@/lib/dailyWindow';
 import { CATEGORIES_WITH_LABELS } from '@/lib/styles';
@@ -94,7 +93,7 @@ function DailyPageContent() {
       {staleBy !== null && (
         <div className="wrap">
           <div className="notice" role="status">
-            The latest update is {staleBy} hours old. The next refresh is expected around {formatRefreshHourUTC()}.
+            The latest update is {staleBy} hours old. Updates usually arrive overnight (UTC).
           </div>
         </div>
       )}
