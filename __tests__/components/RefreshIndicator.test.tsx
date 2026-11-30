@@ -2,21 +2,15 @@ import { render, screen } from '@testing-library/react';
 import RefreshIndicator from '@/components/RefreshIndicator';
 
 describe('RefreshIndicator', () => {
-  it('renders next refresh time', () => {
+  it('renders the static overnight line without a countdown or an hour', () => {
     render(<RefreshIndicator />);
-    const text = screen.getByText(/Next refresh:/i);
-    expect(text).toBeInTheDocument();
-  });
-
-  it('displays time format "Next refresh: X min (daily ~03:00 UTC)"', () => {
-    render(<RefreshIndicator />);
-    const text = screen.getByText(/Next refresh:.*\(daily ~03:00 UTC\)/);
-    expect(text).toBeInTheDocument();
+    expect(screen.getByText('Updated daily, usually overnight (UTC).')).toBeInTheDocument();
+    expect(screen.queryByText(/Next refresh/i)).not.toBeInTheDocument();
+    expect(screen.queryByText(/\d{2}:\d{2}/)).not.toBeInTheDocument();
   });
 
   it('has accessible text styling', () => {
     render(<RefreshIndicator />);
-    const text = screen.getByText(/Next refresh:/i);
-    expect(text).toHaveClass('text-xs', 'text-center');
+    expect(screen.getByText(/Updated daily/)).toHaveClass('text-xs', 'text-center');
   });
 });

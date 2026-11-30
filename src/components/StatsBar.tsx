@@ -3,7 +3,7 @@
 import { useEffect, useState } from 'react';
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
-import { formatTimeInBothZones, getWarsawZoneLabel, getNextRefreshTimeWithZones } from '@/lib/dateUtils';
+import { formatTimeInBothZones, getWarsawZoneLabel } from '@/lib/dateUtils';
 import { computeStats } from '@/lib/stats';
 import type { Article } from '@/lib/types';
 
@@ -15,7 +15,6 @@ export default function StatsBar() {
   const pathname = usePathname();
   const [updatedAt, setUpdatedAt] = useState<string | null>(null);
   const [counts, setCounts] = useState<{ sources: number; total: number } | null>(null);
-  const [nextRefresh, setNextRefresh] = useState<string>('');
 
   useEffect(() => {
     // The Daily page renders its own hero (which fetches latest.json); the bar is hidden there.
@@ -29,9 +28,6 @@ export default function StatsBar() {
         if (data.updatedAt) setUpdatedAt(data.updatedAt);
         const stats = computeStats(data.articles ?? []);
         setCounts({ sources: stats.sourceCount, total: stats.total });
-
-        const refreshInfo = getNextRefreshTimeWithZones();
-        setNextRefresh(`${refreshInfo.timeString} (${refreshInfo.displayString})`);
       } catch (error) {
         console.error('Failed to fetch stats:', error);
       }
@@ -53,7 +49,6 @@ export default function StatsBar() {
       <div className="wrap">
         <span>
           {summary}updated {updatedDisplay}
-          {nextRefresh && ` · next refresh ${nextRefresh}`}
         </span>
         <Link href="/how-it-works" className="stats-link">
           How it works →
