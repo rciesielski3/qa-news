@@ -1,70 +1,20 @@
 {
-  "date": "2026-11-30",
-  "updatedAt": "2026-11-30T09:23:01.431Z",
+  "date": "2026-12-01",
+  "updatedAt": "2026-12-01T09:08:34.081Z",
   "articles": [
     {
-      "id": "storybook-releases-e8cbb0506fb7a725",
-      "title": "v11.0.0-rc.2",
-      "summary": "11.0.0-rc.2 CLI: Fail init on a closed stdin and skip the Playwright question without a terminal - #37814, thanks @jackeddisciple! CLI: Keep unreferenced Vitest setup files during upgrade - #37807, th...",
-      "description": "11.0.0-rc.2 CLI: Fail init on a closed stdin and skip the Playwright question without a terminal - #37814, thanks @jackeddisciple! CLI: Keep unreferenced Vitest setup files during upgrade - #37807, thanks @deeflect! CLI: Merge doctor deprecation messages across projects - #37824, thanks @obvious-autobuild! CLI: Offer agent skills for Astro - #37519, thanks @lukemcd!",
-      "url": "https://github.com/storybookjs/storybook/releases/tag/v11.0.0-rc.2",
-      "source": "Storybook Releases",
-      "category": "tooling",
-      "publishedAt": "2026-11-30T08:49:19.000Z",
-      "tags": [
-        "typescript",
-        "react",
-        "playwright",
-        "vitest",
-        "github",
-        "ai",
-        "release"
-      ],
-      "score": 74,
-      "priority": "HIGH",
+      "id": "cloudflare-2095bf3e0f1c4325",
+      "title": "Post-quantum cryptography is still safe",
+      "summary": "Anthropic published new math on the lattice problems behind post-quantum cryptography. The attacks need quantum computers that don't exist, and runtimes longer than the life of the galaxy. Your encryp...",
+      "description": "Anthropic published new math on the lattice problems behind post-quantum cryptography. The attacks need quantum computers that don't exist, and runtimes longer than the life of the galaxy. Your encrypted data and Internet connections are still safe. Here's what the research shows.",
+      "url": "https://blog.cloudflare.com/pq-is-still-safe/",
+      "source": "Cloudflare",
+      "category": "engineering",
+      "publishedAt": "2026-12-01T01:04:14.000Z",
+      "tags": [],
+      "score": 53,
+      "priority": "MEDIUM",
       "reason": [
-        "playwright",
-        "recent"
-      ]
-    },
-    {
-      "id": "infoq-bf4a04740e1582cf",
-      "title": "Next.js 16.4 Makes Cache Components the Recommended Default, with ensureStatic and Navigation APIs",
-      "summary": "Next.js 16.4, released October 6, 2026, recommends Cache Components as the default for all apps, with Next.js 17 planned to adopt them. New projects enable cacheComponents and partialPrefetching. The ...",
-      "description": "Next.js 16.4, released October 6, 2026, recommends Cache Components as the default for all apps, with Next.js 17 planned to adopt them. New projects enable cacheComponents and partialPrefetching. The release adds ensureStatic, navigation() and prefetch(), Turbopack improvements, React 19.3, and agent-based upgrade tooling. A security patch followed on October 14. By Daniel Curtis",
-      "url": "https://www.infoq.com/news/2026/11/nextjs-16-4-cache-components/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "source": "InfoQ",
-      "category": "qa-practice",
-      "publishedAt": "2026-11-30T06:46:00.000Z",
-      "tags": [
-        "react",
-        "api",
-        "rest",
-        "security"
-      ],
-      "score": 74,
-      "priority": "HIGH",
-      "reason": [
-        "release",
-        "recent"
-      ]
-    },
-    {
-      "id": "infoq-c25a9f3b619ce79b",
-      "title": "Microsoft Foundry Adds an Optimization Loop for Production Agents",
-      "summary": "Microsoft has added continuous improvement to Microsoft Foundry, linking production traces, expert annotations, and evaluations to an agent optimizer that proposes and ranks changes to an agent's inst...",
-      "description": "Microsoft has added continuous improvement to Microsoft Foundry, linking production traces, expert annotations, and evaluations to an agent optimizer that proposes and ranks changes to an agent's instructions, skills, and model. Insights are generally available, while the optimizer and training options remain in preview. By Steef-Jan Wiggers",
-      "url": "https://www.infoq.com/news/2026/11/foundry-agent-optimizer-loop/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "source": "InfoQ",
-      "category": "ai",
-      "publishedAt": "2026-11-30T06:31:00.000Z",
-      "tags": [
-        "ai"
-      ],
-      "score": 74,
-      "priority": "HIGH",
-      "reason": [
-        "agent",
         "recent"
       ]
     },
@@ -76,7 +26,7 @@
       "url": "https://github.com/SeleniumHQ/selenium/releases/tag/nightly",
       "source": "Selenium Releases",
       "category": "tooling",
-      "publishedAt": "2026-11-30T00:16:13.000Z",
+      "publishedAt": "2026-12-01T00:19:35.000Z",
       "tags": [
         "github",
         "api",
@@ -90,112 +40,178 @@
       ]
     },
     {
-      "id": "ministry-of-testing-a70496c576c13475",
-      "title": "Workshop next stop: Singapore (Taqelah Conf)",
-      "summary": "https://lnkd.in/p/gsquBZRU Next year, I am going to Singapore with my workshop.I did this one last month at MoTaCon 2026. Now, the upgraded version goes to Singapore.Singapore Testers - See you at ...",
-      "description": "https://lnkd.in/p/gsquBZRU Next year, I am going to Singapore with my workshop.I did this one last month at MoTaCon 2026. Now, the upgraded version goes to Singapore.Singapore Testers - See you at ...",
-      "url": "https://www.ministryoftesting.com/moments/workshop-next-stop-singapore-taqelah-conf",
-      "source": "Ministry of Testing",
-      "category": "qa-practice",
-      "publishedAt": "2026-11-29T12:53:36.000Z",
-      "tags": [],
-      "score": 56,
+      "id": "infoq-eb9f9ef34034e37a",
+      "title": "CNCF Accepts KubeRay as a Sandbox Project",
+      "summary": "CNCF has accepted KubeRay as a sandbox project, bringing governance of the Kubernetes operator under the foundation. KubeRay manages Ray clusters, batch jobs and serving workloads through Kubernetes r...",
+      "description": "CNCF has accepted KubeRay as a sandbox project, bringing governance of the Kubernetes operator under the foundation. KubeRay manages Ray clusters, batch jobs and serving workloads through Kubernetes resources. By Mark Silvester",
+      "url": "https://www.infoq.com/news/2026/11/kuberay-cncf-sandbox/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "source": "InfoQ",
+      "category": "engineering",
+      "publishedAt": "2026-11-30T22:51:00.000Z",
+      "tags": [
+        "kubernetes"
+      ],
+      "score": 53,
       "priority": "MEDIUM",
       "reason": [
-        "Ministry of Testing",
         "recent"
       ]
     },
     {
-      "id": "infoq-c9d54d30ddc77526",
-      "title": "Pinecone Introduces Open Source Vector Search Extension for PostgreSQL",
-      "summary": "Pinecone has announced pg_pinecone, an open source PostgreSQL extension that adds vector search to existing pgvector columns without requiring a Pinecone account. Its native engine uses an IVF index w...",
-      "description": "Pinecone has announced pg_pinecone, an open source PostgreSQL extension that adds vector search to existing pgvector columns without requiring a Pinecone account. Its native engine uses an IVF index with RaBitQ quantization and applies filters during search rather than after candidate retrieval, addressing a limitation of pgvector's HNSW approach for selective queries. By Renato Losio",
-      "url": "https://www.infoq.com/news/2026/11/pinecone-postgresql-vector/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "source": "InfoQ",
+      "id": "storybook-releases-4fec588fb9d477be",
+      "title": "v11.0.0-rc.3",
+      "summary": "11.0.0-rc.3 Angular: Keep the builder options out of the client bundles - #37850, thanks @valentinpalkovic! CLI: Accept the removed --no-open flag with a deprecation warning - #37822, thanks @obvious-...",
+      "description": "11.0.0-rc.3 Angular: Keep the builder options out of the client bundles - #37850, thanks @valentinpalkovic! CLI: Accept the removed --no-open flag with a deprecation warning - #37822, thanks @obvious-autobuild! CLI: Detect Svelte CSF before the first story for any stories glob - #37679, thanks @ndelangen! CLI: Fail init when dependency installation fails - #37723, thanks @sanketpatel32!",
+      "url": "https://github.com/storybookjs/storybook/releases/tag/v11.0.0-rc.3",
+      "source": "Storybook Releases",
       "category": "tooling",
-      "publishedAt": "2026-11-29T08:08:00.000Z",
+      "publishedAt": "2026-11-30T19:21:43.000Z",
       "tags": [
-        "sql"
+        "react",
+        "testing",
+        "github",
+        "ai",
+        "release"
       ],
-      "score": 50,
+      "score": 52,
       "priority": "MEDIUM",
-      "reason": []
-    },
-    {
-      "id": "ministry-of-testing-97764cfb2d93d8c1",
-      "title": "Why Healthcare Needs QA Engineers: Adapting Quality Frameworks for NHS-adjacent Digital Products",
-      "summary": "The system is not broken. The data about the system is. The NHS isn’t failing because its clinicians aren’t skilled or committed enough. It’s failing partly because the digital systems that should ...",
-      "description": "The system is not broken. The data about the system is. The NHS isn’t failing because its clinicians aren’t skilled or committed enough. It’s failing partly because the digital systems that should ...",
-      "url": "https://www.ministryoftesting.com/moments/why-healthcare-needs-qa-engineers-adapting-quality-frameworks-for-nhs-adjacent-digital-products",
-      "source": "Ministry of Testing",
-      "category": "qa-practice",
-      "publishedAt": "2026-11-28T17:52:43.000Z",
-      "tags": [
-        "ai"
-      ],
-      "score": 75,
-      "priority": "HIGH",
       "reason": [
-        "qa",
-        "Ministry of Testing"
+        "recent"
       ]
     },
     {
-      "id": "simon-willison-dd05f6b63cb65485",
-      "title": "Code-driven AI illustrations are more useful than images from dedicated image models",
-      "summary": "An interesting trend in frontier LLMs released in the second half of 2026 is that they tend to be much better at visual reasoning and creative \"design\" than their predecessors. If you ask these text-o...",
-      "description": "An interesting trend in frontier LLMs released in the second half of 2026 is that they tend to be much better at visual reasoning and creative \"design\" than their predecessors. If you ask these text-output models to create a 2D image (or a 3D model, as discussed here previously), you're very likely to get a useful result, and you may even get one that's aesthetically impressive.",
-      "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
-      "source": "Simon Willison",
-      "category": "ai",
-      "publishedAt": "2026-11-28T17:45:40.000Z",
+      "id": "vitest-releases-bf44ec120fc10e29",
+      "title": "v5.2.0-beta.1",
+      "summary": "🚀 Features Track the current task with AsyncLocalStorage - by @hi-ogawa and Claude Opus 5.5 (1M context) in #11887 (d1f7e) Support tickMode option in fake timers - by @sheremet-va in #12111 (ed890) e...",
+      "description": "🚀 Features Track the current task with AsyncLocalStorage - by @hi-ogawa and Claude Opus 5.5 (1M context) in #11887 (d1f7e) Support tickMode option in fake timers - by @sheremet-va in #12111 (ed890) experimental: Add seed option and context.random - by @sheremet-va in #11930 (57175) Add vi.useFakeRandom and restoreRandom - by @sheremet-va in #11933 (bd476) Seed repeats and add --replay-seed -...",
+      "url": "https://github.com/vitest-dev/vitest/releases/tag/v5.2.0-beta.1",
+      "source": "Vitest Releases",
+      "category": "tooling",
+      "publishedAt": "2026-11-30T18:01:55.000Z",
       "tags": [
+        "vitest",
         "github",
         "rest",
+        "performance",
         "update",
         "feature",
+        "bug",
+        "ai",
+        "release"
+      ],
+      "score": 52,
+      "priority": "MEDIUM",
+      "reason": [
+        "recent"
+      ]
+    },
+    {
+      "id": "github-blog-38e7f0747aa5534c",
+      "title": "More agents, fewer blind spots: Inside GitHub Copilot code review",
+      "summary": "How Copilot code review combines independent AI reviewers to find more bugs with less noise. The post More agents, fewer blind spots: Inside GitHub Copilot code review appeared first on The GitHub Blo...",
+      "description": "How Copilot code review combines independent AI reviewers to find more bugs with less noise. The post More agents, fewer blind spots: Inside GitHub Copilot code review appeared first on The GitHub Blog.",
+      "url": "https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/",
+      "source": "GitHub Blog",
+      "category": "ai",
+      "publishedAt": "2026-11-30T17:30:00.000Z",
+      "tags": [
+        "github",
+        "bug",
+        "ai"
+      ],
+      "score": 92,
+      "priority": "CRITICAL",
+      "reason": [
+        "agent",
+        "code review",
+        "recent"
+      ]
+    },
+    {
+      "id": "netflix-techblog-e4bb327969468201",
+      "title": "How Netflix Turns Low-Fidelity Media into Production-Grade HDR with GlowNet",
+      "summary": "Leo Isikdogan, Adam Davis, Francesco Luigi Giardiello, Benjamin Babcock, Carolyn Soo, Ananya Poddar, Nagendra Kamath, Patrick Hulce, Dao Mi, Pablo Delgado, Joseph McCormick, Paul DebevecImage quality ...",
+      "description": "Leo Isikdogan, Adam Davis, Francesco Luigi Giardiello, Benjamin Babcock, Carolyn Soo, Ananya Poddar, Nagendra Kamath, Patrick Hulce, Dao Mi, Pablo Delgado, Joseph McCormick, Paul DebevecImage quality is often reduced to one number: resolution. But in professional media production, more pixels barely scratch the surface. It’s only one dimension of improving an image.",
+      "url": "https://netflixtechblog.com/how-netflix-turns-low-fidelity-media-into-production-grade-hdr-with-glownet-a13b8b1ae8da?source=rss----2615bd06b42e---4",
+      "source": "Netflix TechBlog",
+      "category": "engineering",
+      "publishedAt": "2026-11-30T17:01:05.000Z",
+      "tags": [
+        "rest",
+        "feature",
+        "ai",
+        "machine-learning"
+      ],
+      "score": 62,
+      "priority": "MEDIUM",
+      "reason": [
+        "Netflix",
+        "recent"
+      ]
+    },
+    {
+      "id": "infoq-6b83a04af66ca0cd",
+      "title": "Java News Roundup: Quarkus 4.0, Hibernate Reactive 5, Apache Juneau 10, Vector API, Lottie4J",
+      "summary": "This week's Java roundup for November 23rd, 2026, features news highlighting: the Vector API Proposed to Target for JDK 28; GA releases of Quarkus 4.0, Hibernate Reactive 5.0 and Apache Juneau 10.0; a...",
+      "description": "This week's Java roundup for November 23rd, 2026, features news highlighting: the Vector API Proposed to Target for JDK 28; GA releases of Quarkus 4.0, Hibernate Reactive 5.0 and Apache Juneau 10.0; a point release of Lottie4J; and introducing the Kotlin Security Newsletter. By Michael Redlich",
+      "url": "https://www.infoq.com/news/2026/11/java-news-roundup-nov23-2026/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "source": "InfoQ",
+      "category": "qa-practice",
+      "publishedAt": "2026-11-30T17:00:00.000Z",
+      "tags": [
+        "react",
+        "api",
+        "security",
+        "feature"
+      ],
+      "score": 72,
+      "priority": "HIGH",
+      "reason": [
+        "release",
+        "recent"
+      ]
+    },
+    {
+      "id": "github-blog-dd4f35e3c7e9d2fd",
+      "title": "Private vulnerability reporting is reshaping open source security on GitHub",
+      "summary": "More repositories are opening a private channel for vulnerability reports—and researchers are using it at record scale. Here’s what the data tells us about adoption, response times, advisory metadata,...",
+      "description": "More repositories are opening a private channel for vulnerability reports—and researchers are using it at record scale. Here’s what the data tells us about adoption, response times, advisory metadata, and the work ahead. The post Private vulnerability reporting is reshaping open source security on GitHub appeared first on The GitHub Blog.",
+      "url": "https://github.blog/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github/",
+      "source": "GitHub Blog",
+      "category": "qa-practice",
+      "publishedAt": "2026-11-30T16:00:00.000Z",
+      "tags": [
+        "github",
+        "api",
+        "security"
+      ],
+      "score": 82,
+      "priority": "HIGH",
+      "reason": [
+        "security",
+        "recent"
+      ]
+    },
+    {
+      "id": "infoq-8a9f217966b165f5",
+      "title": "DoorDash Cuts LLM Search Costs by 98% by Decoupling Retrieval from Reasoning",
+      "summary": "DoorDash introduced Decoupled Search Grounding, an MCP-compatible gateway that separates web retrieval from LLM reasoning. It supports interchangeable search providers, exact and semantic caching, con...",
+      "description": "DoorDash introduced Decoupled Search Grounding, an MCP-compatible gateway that separates web retrieval from LLM reasoning. It supports interchangeable search providers, exact and semantic caching, configurable retrieval depth, and provider fallbacks. In production query-intent evaluations, it reduced search costs by more than 98% while maintaining accuracy comparable to native search grounding.",
+      "url": "https://www.infoq.com/news/2026/11/doordash-decoupled-search/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "source": "InfoQ",
+      "category": "ai",
+      "publishedAt": "2026-11-30T14:55:00.000Z",
+      "tags": [
         "ai",
         "llm"
       ],
-      "score": 90,
+      "score": 96,
       "priority": "CRITICAL",
       "reason": [
-        "release",
-        "llm"
+        "mcp",
+        "llm",
+        "recent"
       ]
-    },
-    {
-      "id": "infoq-298c37c5388e1045",
-      "title": "Anthropic Introduces Claude Ship to Review, Fix, and Approve Pull Requests by Policy",
-      "summary": "Anthropic has introduced Claude Ship, a set of agents that can review GitHub pull requests, push fixes, and approve the changes a team's policy allows, on Claude Team and Enterprise plans. By Daniel D...",
-      "description": "Anthropic has introduced Claude Ship, a set of agents that can review GitHub pull requests, push fixes, and approve the changes a team's policy allows, on Claude Team and Enterprise plans. By Daniel Dominguez",
-      "url": "https://www.infoq.com/news/2026/11/anthropic-claude-ship/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "source": "InfoQ",
-      "category": "ai",
-      "publishedAt": "2026-11-28T10:08:00.000Z",
-      "tags": [
-        "github"
-      ],
-      "score": 70,
-      "priority": "HIGH",
-      "reason": [
-        "agent"
-      ]
-    },
-    {
-      "id": "infoq-f4ebd1c2d081b4f8",
-      "title": "AWS Introduces Centralized Workforce Access to IAM Roles across Accounts",
-      "summary": "AWS recently introduced Account Access Manager to centrally assign workforce users and groups to existing IAM roles across an organization, preserving custom trust policies and ABAC configurations whi...",
-      "description": "AWS recently introduced Account Access Manager to centrally assign workforce users and groups to existing IAM roles across an organization, preserving custom trust policies and ABAC configurations while improving individual identity attribution and auditability. By Renato Losio",
-      "url": "https://www.infoq.com/news/2026/11/aws-centralized-workforce-access/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "source": "InfoQ",
-      "category": "engineering",
-      "publishedAt": "2026-11-28T07:57:00.000Z",
-      "tags": [],
-      "score": 50,
-      "priority": "MEDIUM",
-      "reason": []
     }
   ]
 }
