@@ -1,7 +1,276 @@
 {
-  "date": "2026-11-30",
-  "updatedAt": "2026-11-30T09:23:03.098Z",
+  "date": "2026-12-01",
+  "updatedAt": "2026-12-01T09:08:35.529Z",
   "items": [
+    {
+      "id": "cloudflare-2095bf3e0f1c4325",
+      "title": "Post-quantum cryptography is still safe",
+      "summary": "Anthropic published new math on the lattice problems behind post-quantum cryptography. The attacks need quantum computers that don't exist, and runtimes longer than the life of the galaxy. Your encryp...",
+      "description": "Anthropic published new math on the lattice problems behind post-quantum cryptography. The attacks need quantum computers that don't exist, and runtimes longer than the life of the galaxy. Your encrypted data and Internet connections are still safe. Here's what the research shows.",
+      "url": "https://blog.cloudflare.com/pq-is-still-safe/",
+      "source": "Cloudflare",
+      "category": "engineering",
+      "publishedAt": "2026-12-01T01:04:14.000Z",
+      "tags": [],
+      "score": 53,
+      "priority": "MEDIUM",
+      "reason": [
+        "recent"
+      ]
+    },
+    {
+      "id": "selenium-releases-a16d302add79223c",
+      "title": "Nightly",
+      "summary": "What's Changed [rb] track the current window in the BiDi bridge so navigation skips the window handle round trip by @titusfortner in #18374 [rb] generate memoized BiDi domain accessors and include the...",
+      "description": "What's Changed [rb] track the current window in the BiDi bridge so navigation skips the window handle round trip by @titusfortner in #18374 [rb] generate memoized BiDi domain accessors and include them in the bridge by @titusfortner in #18376 [rb] move the BiDi command overrides out of BiDiBridge into a BiDiCommands module by @titusfortner in #18379 [js][bidi] Throw WebDriverError from...",
+      "url": "https://github.com/SeleniumHQ/selenium/releases/tag/nightly",
+      "source": "Selenium Releases",
+      "category": "tooling",
+      "publishedAt": "2026-12-01T00:19:35.000Z",
+      "tags": [
+        "github",
+        "api",
+        "ai",
+        "release"
+      ],
+      "score": 53,
+      "priority": "MEDIUM",
+      "reason": [
+        "recent"
+      ]
+    },
+    {
+      "id": "infoq-eb9f9ef34034e37a",
+      "title": "CNCF Accepts KubeRay as a Sandbox Project",
+      "summary": "CNCF has accepted KubeRay as a sandbox project, bringing governance of the Kubernetes operator under the foundation. KubeRay manages Ray clusters, batch jobs and serving workloads through Kubernetes r...",
+      "description": "CNCF has accepted KubeRay as a sandbox project, bringing governance of the Kubernetes operator under the foundation. KubeRay manages Ray clusters, batch jobs and serving workloads through Kubernetes resources. By Mark Silvester",
+      "url": "https://www.infoq.com/news/2026/11/kuberay-cncf-sandbox/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "source": "InfoQ",
+      "category": "engineering",
+      "publishedAt": "2026-11-30T22:51:00.000Z",
+      "tags": [
+        "kubernetes"
+      ],
+      "score": 53,
+      "priority": "MEDIUM",
+      "reason": [
+        "recent"
+      ]
+    },
+    {
+      "id": "storybook-releases-4fec588fb9d477be",
+      "title": "v11.0.0-rc.3",
+      "summary": "11.0.0-rc.3 Angular: Keep the builder options out of the client bundles - #37850, thanks @valentinpalkovic! CLI: Accept the removed --no-open flag with a deprecation warning - #37822, thanks @obvious-...",
+      "description": "11.0.0-rc.3 Angular: Keep the builder options out of the client bundles - #37850, thanks @valentinpalkovic! CLI: Accept the removed --no-open flag with a deprecation warning - #37822, thanks @obvious-autobuild! CLI: Detect Svelte CSF before the first story for any stories glob - #37679, thanks @ndelangen! CLI: Fail init when dependency installation fails - #37723, thanks @sanketpatel32!",
+      "url": "https://github.com/storybookjs/storybook/releases/tag/v11.0.0-rc.3",
+      "source": "Storybook Releases",
+      "category": "tooling",
+      "publishedAt": "2026-11-30T19:21:43.000Z",
+      "tags": [
+        "react",
+        "testing",
+        "github",
+        "ai",
+        "release"
+      ],
+      "score": 52,
+      "priority": "MEDIUM",
+      "reason": [
+        "recent"
+      ]
+    },
+    {
+      "id": "vitest-releases-bf44ec120fc10e29",
+      "title": "v5.2.0-beta.1",
+      "summary": "🚀 Features Track the current task with AsyncLocalStorage - by @hi-ogawa and Claude Opus 5.5 (1M context) in #11887 (d1f7e) Support tickMode option in fake timers - by @sheremet-va in #12111 (ed890) e...",
+      "description": "🚀 Features Track the current task with AsyncLocalStorage - by @hi-ogawa and Claude Opus 5.5 (1M context) in #11887 (d1f7e) Support tickMode option in fake timers - by @sheremet-va in #12111 (ed890) experimental: Add seed option and context.random - by @sheremet-va in #11930 (57175) Add vi.useFakeRandom and restoreRandom - by @sheremet-va in #11933 (bd476) Seed repeats and add --replay-seed -...",
+      "url": "https://github.com/vitest-dev/vitest/releases/tag/v5.2.0-beta.1",
+      "source": "Vitest Releases",
+      "category": "tooling",
+      "publishedAt": "2026-11-30T18:01:55.000Z",
+      "tags": [
+        "vitest",
+        "github",
+        "rest",
+        "performance",
+        "update",
+        "feature",
+        "bug",
+        "ai",
+        "release"
+      ],
+      "score": 52,
+      "priority": "MEDIUM",
+      "reason": [
+        "recent"
+      ]
+    },
+    {
+      "id": "github-blog-38e7f0747aa5534c",
+      "title": "More agents, fewer blind spots: Inside GitHub Copilot code review",
+      "summary": "How Copilot code review combines independent AI reviewers to find more bugs with less noise. The post More agents, fewer blind spots: Inside GitHub Copilot code review appeared first on The GitHub Blo...",
+      "description": "How Copilot code review combines independent AI reviewers to find more bugs with less noise. The post More agents, fewer blind spots: Inside GitHub Copilot code review appeared first on The GitHub Blog.",
+      "url": "https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/",
+      "source": "GitHub Blog",
+      "category": "ai",
+      "publishedAt": "2026-11-30T17:30:00.000Z",
+      "tags": [
+        "github",
+        "bug",
+        "ai"
+      ],
+      "score": 92,
+      "priority": "CRITICAL",
+      "reason": [
+        "agent",
+        "code review",
+        "recent"
+      ]
+    },
+    {
+      "id": "netflix-techblog-e4bb327969468201",
+      "title": "How Netflix Turns Low-Fidelity Media into Production-Grade HDR with GlowNet",
+      "summary": "Leo Isikdogan, Adam Davis, Francesco Luigi Giardiello, Benjamin Babcock, Carolyn Soo, Ananya Poddar, Nagendra Kamath, Patrick Hulce, Dao Mi, Pablo Delgado, Joseph McCormick, Paul DebevecImage quality ...",
+      "description": "Leo Isikdogan, Adam Davis, Francesco Luigi Giardiello, Benjamin Babcock, Carolyn Soo, Ananya Poddar, Nagendra Kamath, Patrick Hulce, Dao Mi, Pablo Delgado, Joseph McCormick, Paul DebevecImage quality is often reduced to one number: resolution. But in professional media production, more pixels barely scratch the surface. It’s only one dimension of improving an image.",
+      "url": "https://netflixtechblog.com/how-netflix-turns-low-fidelity-media-into-production-grade-hdr-with-glownet-a13b8b1ae8da?source=rss----2615bd06b42e---4",
+      "source": "Netflix TechBlog",
+      "category": "engineering",
+      "publishedAt": "2026-11-30T17:01:05.000Z",
+      "tags": [
+        "rest",
+        "feature",
+        "ai",
+        "machine-learning"
+      ],
+      "score": 62,
+      "priority": "MEDIUM",
+      "reason": [
+        "Netflix",
+        "recent"
+      ]
+    },
+    {
+      "id": "infoq-6b83a04af66ca0cd",
+      "title": "Java News Roundup: Quarkus 4.0, Hibernate Reactive 5, Apache Juneau 10, Vector API, Lottie4J",
+      "summary": "This week's Java roundup for November 23rd, 2026, features news highlighting: the Vector API Proposed to Target for JDK 28; GA releases of Quarkus 4.0, Hibernate Reactive 5.0 and Apache Juneau 10.0; a...",
+      "description": "This week's Java roundup for November 23rd, 2026, features news highlighting: the Vector API Proposed to Target for JDK 28; GA releases of Quarkus 4.0, Hibernate Reactive 5.0 and Apache Juneau 10.0; a point release of Lottie4J; and introducing the Kotlin Security Newsletter. By Michael Redlich",
+      "url": "https://www.infoq.com/news/2026/11/java-news-roundup-nov23-2026/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "source": "InfoQ",
+      "category": "qa-practice",
+      "publishedAt": "2026-11-30T17:00:00.000Z",
+      "tags": [
+        "react",
+        "api",
+        "security",
+        "feature"
+      ],
+      "score": 72,
+      "priority": "HIGH",
+      "reason": [
+        "release",
+        "recent"
+      ]
+    },
+    {
+      "id": "github-blog-dd4f35e3c7e9d2fd",
+      "title": "Private vulnerability reporting is reshaping open source security on GitHub",
+      "summary": "More repositories are opening a private channel for vulnerability reports—and researchers are using it at record scale. Here’s what the data tells us about adoption, response times, advisory metadata,...",
+      "description": "More repositories are opening a private channel for vulnerability reports—and researchers are using it at record scale. Here’s what the data tells us about adoption, response times, advisory metadata, and the work ahead. The post Private vulnerability reporting is reshaping open source security on GitHub appeared first on The GitHub Blog.",
+      "url": "https://github.blog/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github/",
+      "source": "GitHub Blog",
+      "category": "qa-practice",
+      "publishedAt": "2026-11-30T16:00:00.000Z",
+      "tags": [
+        "github",
+        "api",
+        "security"
+      ],
+      "score": 82,
+      "priority": "HIGH",
+      "reason": [
+        "security",
+        "recent"
+      ]
+    },
+    {
+      "id": "infoq-8a9f217966b165f5",
+      "title": "DoorDash Cuts LLM Search Costs by 98% by Decoupling Retrieval from Reasoning",
+      "summary": "DoorDash introduced Decoupled Search Grounding, an MCP-compatible gateway that separates web retrieval from LLM reasoning. It supports interchangeable search providers, exact and semantic caching, con...",
+      "description": "DoorDash introduced Decoupled Search Grounding, an MCP-compatible gateway that separates web retrieval from LLM reasoning. It supports interchangeable search providers, exact and semantic caching, configurable retrieval depth, and provider fallbacks. In production query-intent evaluations, it reduced search costs by more than 98% while maintaining accuracy comparable to native search grounding.",
+      "url": "https://www.infoq.com/news/2026/11/doordash-decoupled-search/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "source": "InfoQ",
+      "category": "ai",
+      "publishedAt": "2026-11-30T14:55:00.000Z",
+      "tags": [
+        "ai",
+        "llm"
+      ],
+      "score": 96,
+      "priority": "CRITICAL",
+      "reason": [
+        "mcp",
+        "llm",
+        "recent"
+      ]
+    },
+    {
+      "id": "ministry-of-testing-386b0bc1466f7721",
+      "title": "Back from the long weekend? Here's a question for your holiday code freeze 🥧",
+      "summary": "Hope everyone who celebrated had a great Thanksgiving, and everyone else had a nice quiet week 🦃 A lot of teams put a code freeze in place over the holidays. It's one of the few rituals almost ever.....",
+      "description": "Hope everyone who celebrated had a great Thanksgiving, and everyone else had a nice quiet week 🦃 A lot of teams put a code freeze in place over the holidays. It's one of the few rituals almost ever...",
+      "url": "https://www.ministryoftesting.com/moments/back-from-the-long-weekend-here-s-a-question-for-your-holiday-code-freeze",
+      "source": "Ministry of Testing",
+      "category": "engineering",
+      "publishedAt": "2026-11-30T14:50:58.000Z",
+      "tags": [],
+      "score": 56,
+      "priority": "MEDIUM",
+      "reason": [
+        "Ministry of Testing",
+        "recent"
+      ]
+    },
+    {
+      "id": "ministry-of-testing-4d93260334ed873c",
+      "title": "Digital twins in testing: what they can and can't tell you",
+      "summary": "How do digital twins sit next to synthetic testers and quality engineering?",
+      "description": "How do digital twins sit next to synthetic testers and quality engineering?",
+      "url": "https://www.ministryoftesting.com/insights/digital-twins-in-testing-what-they-can-and-can-t-tell-you",
+      "source": "Ministry of Testing",
+      "category": "qa-practice",
+      "publishedAt": "2026-11-30T12:57:00.000Z",
+      "tags": [
+        "testing"
+      ],
+      "score": 81,
+      "priority": "HIGH",
+      "reason": [
+        "testing",
+        "Ministry of Testing",
+        "recent"
+      ]
+    },
+    {
+      "id": "ministry-of-testing-994e673b91dcf321",
+      "title": "From tester to engineering manager: Drew Pontikis on making the career change ",
+      "summary": "Roundtables: Quality AI practices, AI-assisted testing and how is AI changing exploratory testing?",
+      "description": "Roundtables: Quality AI practices, AI-assisted testing and how is AI changing exploratory testing?",
+      "url": "https://www.ministryoftesting.com/news/from-tester-to-engineering-manager-drew-pontikis-on-making-the-career-change",
+      "source": "Ministry of Testing",
+      "category": "qa-practice",
+      "publishedAt": "2026-11-30T09:53:00.000Z",
+      "tags": [
+        "testing",
+        "ai"
+      ],
+      "score": 81,
+      "priority": "HIGH",
+      "reason": [
+        "testing",
+        "Ministry of Testing",
+        "recent"
+      ]
+    },
     {
       "id": "storybook-releases-e8cbb0506fb7a725",
       "title": "v11.0.0-rc.2",
@@ -20,11 +289,28 @@
         "ai",
         "release"
       ],
-      "score": 74,
+      "score": 70,
       "priority": "HIGH",
       "reason": [
-        "playwright",
-        "recent"
+        "playwright"
+      ]
+    },
+    {
+      "id": "openai-c342853d324ffd16",
+      "title": "Netomi unlocks the agentic web for the enterprise",
+      "summary": "Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it.",
+      "description": "Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it.",
+      "url": "https://openai.com/business/customer-stories/netomi-2026",
+      "source": "OpenAI",
+      "category": "ai",
+      "publishedAt": "2026-11-30T08:00:00.000Z",
+      "tags": [
+        "ai"
+      ],
+      "score": 70,
+      "priority": "HIGH",
+      "reason": [
+        "agent"
       ]
     },
     {
@@ -42,11 +328,10 @@
         "rest",
         "security"
       ],
-      "score": 74,
+      "score": 70,
       "priority": "HIGH",
       "reason": [
-        "release",
-        "recent"
+        "release"
       ]
     },
     {
@@ -61,33 +346,41 @@
       "tags": [
         "ai"
       ],
-      "score": 74,
+      "score": 70,
       "priority": "HIGH",
       "reason": [
-        "agent",
-        "recent"
+        "agent"
       ]
     },
     {
-      "id": "selenium-releases-a16d302add79223c",
-      "title": "Nightly",
-      "summary": "What's Changed [rb] track the current window in the BiDi bridge so navigation skips the window handle round trip by @titusfortner in #18374 [rb] generate memoized BiDi domain accessors and include the...",
-      "description": "What's Changed [rb] track the current window in the BiDi bridge so navigation skips the window handle round trip by @titusfortner in #18374 [rb] generate memoized BiDi domain accessors and include them in the bridge by @titusfortner in #18376 [rb] move the BiDi command overrides out of BiDiBridge into a BiDiCommands module by @titusfortner in #18379 [js][bidi] Throw WebDriverError from...",
-      "url": "https://github.com/SeleniumHQ/selenium/releases/tag/nightly",
-      "source": "Selenium Releases",
-      "category": "tooling",
-      "publishedAt": "2026-11-30T00:16:13.000Z",
+      "id": "openai-ed36a6f663ddfbb0",
+      "title": "People must remain in control of the future",
+      "summary": "OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable.",
+      "description": "OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable.",
+      "url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+      "source": "OpenAI",
+      "category": "ai",
+      "publishedAt": "2026-11-30T00:00:00.000Z",
       "tags": [
-        "github",
-        "api",
-        "ai",
-        "release"
+        "ai"
       ],
-      "score": 53,
+      "score": 50,
       "priority": "MEDIUM",
-      "reason": [
-        "recent"
-      ]
+      "reason": []
+    },
+    {
+      "id": "openai-a435f3dde9cf1dba",
+      "title": "Smart Biz iT builds a cyber coach for small businesses with dots",
+      "summary": "Founder Shawn Thornton’s dot coordinates tasks and follow-ups and catches issues, helping his small team serve clients while developing SecuriNav.",
+      "description": "Founder Shawn Thornton’s dot coordinates tasks and follow-ups and catches issues, helping his small team serve clients while developing SecuriNav.",
+      "url": "https://openai.com/business/customer-stories/smart-biz-it-dots",
+      "source": "OpenAI",
+      "category": "ai",
+      "publishedAt": "2026-11-30T00:00:00.000Z",
+      "tags": [],
+      "score": 50,
+      "priority": "MEDIUM",
+      "reason": []
     },
     {
       "id": "ministry-of-testing-a70496c576c13475",
@@ -99,11 +392,10 @@
       "category": "qa-practice",
       "publishedAt": "2026-11-29T12:53:36.000Z",
       "tags": [],
-      "score": 56,
+      "score": 55,
       "priority": "MEDIUM",
       "reason": [
-        "Ministry of Testing",
-        "recent"
+        "Ministry of Testing"
       ]
     },
     {
@@ -326,8 +618,8 @@
     {
       "id": "ministry-of-testing-c007fa262df57312",
       "title": "Push your agents towards self improvement",
-      "summary": "Your daily reminder, to purposefully pay attention to how your coding agent, ai reviewers, and other agentic helpers are working for you, and question it. Clude (and others I imagine), will carry o...",
-      "description": "Your daily reminder, to purposefully pay attention to how your coding agent, ai reviewers, and other agentic helpers are working for you, and question it. Clude (and others I imagine), will carry o...",
+      "summary": "Your daily reminder, to purposefully pay attention to how your coding agent, ai reviewers, and other agentic helpers are working for you, and question it. Claude (and others I imagine), will carry ...",
+      "description": "Your daily reminder, to purposefully pay attention to how your coding agent, ai reviewers, and other agentic helpers are working for you, and question it. Claude (and others I imagine), will carry ...",
       "url": "https://www.ministryoftesting.com/moments/push-your-agents-towards-self-improvement",
       "source": "Ministry of Testing",
       "category": "ai",
@@ -9424,75 +9716,6 @@
       "priority": "MEDIUM",
       "reason": [
         "recent"
-      ]
-    },
-    {
-      "id": "infoq-a8628cd75d0c6b68",
-      "title": "AWS Capacity Largely Sold out through 2027, with On-Demand Headroom Reserved",
-      "summary": "Amazon CEO Andy Jassy says AWS’s large committed cloud capacity is largely sold out through 2027, with part of 2028 already allocated, while the company continues to reserve headroom for On Demand, EC...",
-      "url": "https://www.infoq.com/news/2026/11/aws-capacity-sold-out/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "source": "InfoQ",
-      "category": "ai",
-      "publishedAt": "2026-11-01T08:03:00.000Z",
-      "tags": [
-        "ai"
-      ],
-      "score": 50,
-      "priority": "MEDIUM",
-      "reason": []
-    },
-    {
-      "id": "infoq-55de4d87e0a96ab1",
-      "title": "File Mover Express: AWS Releases Open-Source Tool for S3 File Transfers",
-      "summary": "AWS has recently released File Mover Express, an open-source application under the Apache 2.0 license for transferring large files between local systems and Amazon S3. Available for macOS, Windows, an...",
-      "url": "https://www.infoq.com/news/2026/11/aws-s3-file-transfer/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "source": "InfoQ",
-      "category": "tooling",
-      "publishedAt": "2026-11-01T06:32:00.000Z",
-      "tags": [
-        "performance",
-        "ai"
-      ],
-      "score": 70,
-      "priority": "HIGH",
-      "reason": [
-        "release"
-      ]
-    },
-    {
-      "id": "infoq-81dd87e1180dc3d9",
-      "title": "Cloudflare’s Post-Quantum GeoKey Manager Enters Closed Beta without Attribute-Based Encryption",
-      "summary": "Cloudflare has moved a post-quantum rebuild of GeoKey Manager into closed beta, guarding geo-fenced keys with hybrid ML-KEM-768 and X25519 instead of the attribute-based encryption used since 2022. Ke...",
-      "url": "https://www.infoq.com/news/2026/10/cf-pq-geokey-manager/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "source": "InfoQ",
-      "category": "ai",
-      "publishedAt": "2026-10-31T19:56:00.000Z",
-      "tags": [
-        "ai"
-      ],
-      "score": 50,
-      "priority": "MEDIUM",
-      "reason": []
-    },
-    {
-      "id": "infoq-1010c387fc09a746",
-      "title": "Spring News Roundup: First Release Candidates of Boot, Framework, Data, Security, Modulith, AI",
-      "summary": "There was a flurry of activity during the week of October 19th, 2026, highlighting: first release candidates of: Spring Boot, Spring Framework, Spring Data, Spring Cloud, Spring Security, Spring for G...",
-      "url": "https://www.infoq.com/news/2026/10/spring-news-roundup-oct19-2026/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "source": "InfoQ",
-      "category": "tooling",
-      "publishedAt": "2026-10-31T13:30:00.000Z",
-      "tags": [
-        "rest",
-        "graphql",
-        "security",
-        "ai"
-      ],
-      "score": 110,
-      "priority": "CRITICAL",
-      "reason": [
-        "security",
-        "release"
       ]
     }
   ]
