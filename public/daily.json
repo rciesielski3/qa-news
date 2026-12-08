@@ -1,23 +1,7 @@
 {
-  "date": "2026-12-01",
-  "updatedAt": "2026-12-01T09:08:34.081Z",
+  "date": "2026-12-08",
+  "updatedAt": "2026-12-08T07:47:39.098Z",
   "articles": [
-    {
-      "id": "cloudflare-2095bf3e0f1c4325",
-      "title": "Post-quantum cryptography is still safe",
-      "summary": "Anthropic published new math on the lattice problems behind post-quantum cryptography. The attacks need quantum computers that don't exist, and runtimes longer than the life of the galaxy. Your encryp...",
-      "description": "Anthropic published new math on the lattice problems behind post-quantum cryptography. The attacks need quantum computers that don't exist, and runtimes longer than the life of the galaxy. Your encrypted data and Internet connections are still safe. Here's what the research shows.",
-      "url": "https://blog.cloudflare.com/pq-is-still-safe/",
-      "source": "Cloudflare",
-      "category": "engineering",
-      "publishedAt": "2026-12-01T01:04:14.000Z",
-      "tags": [],
-      "score": 53,
-      "priority": "MEDIUM",
-      "reason": [
-        "recent"
-      ]
-    },
     {
       "id": "selenium-releases-a16d302add79223c",
       "title": "Nightly",
@@ -26,7 +10,7 @@
       "url": "https://github.com/SeleniumHQ/selenium/releases/tag/nightly",
       "source": "Selenium Releases",
       "category": "tooling",
-      "publishedAt": "2026-12-01T00:19:35.000Z",
+      "publishedAt": "2026-12-08T00:15:57.000Z",
       "tags": [
         "github",
         "api",
@@ -40,16 +24,40 @@
       ]
     },
     {
-      "id": "infoq-eb9f9ef34034e37a",
-      "title": "CNCF Accepts KubeRay as a Sandbox Project",
-      "summary": "CNCF has accepted KubeRay as a sandbox project, bringing governance of the Kubernetes operator under the foundation. KubeRay manages Ray clusters, batch jobs and serving workloads through Kubernetes r...",
-      "description": "CNCF has accepted KubeRay as a sandbox project, bringing governance of the Kubernetes operator under the foundation. KubeRay manages Ray clusters, batch jobs and serving workloads through Kubernetes resources. By Mark Silvester",
-      "url": "https://www.infoq.com/news/2026/11/kuberay-cncf-sandbox/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "source": "InfoQ",
-      "category": "engineering",
-      "publishedAt": "2026-11-30T22:51:00.000Z",
+      "id": "simon-willison-8968235e411dff2d",
+      "title": "A web app for running live transcription through Cohere Transcribe 2",
+      "summary": "Cohere released their new Transcribe 2 family of speech-to-text models this morning - two models, one full-sized and one \"nano\" variant, both under the Apache 2.0 license. I had Claude Opus 5.5 help b...",
+      "description": "Cohere released their new Transcribe 2 family of speech-to-text models this morning - two models, one full-sized and one \"nano\" variant, both under the Apache 2.0 license. I had Claude Opus 5.5 help build a web app for exercising the models which upgrades them to handle live transcription. The new models score well on the Hugging Face OpenASR leaderboard.",
+      "url": "https://simonwillison.net/2026/Dec/7/transcribe-2/",
+      "source": "Simon Willison",
+      "category": "ai",
+      "publishedAt": "2026-12-07T21:46:56.000Z",
       "tags": [
-        "kubernetes"
+        "github",
+        "api",
+        "feature",
+        "ai"
+      ],
+      "score": 73,
+      "priority": "HIGH",
+      "reason": [
+        "release",
+        "recent"
+      ]
+    },
+    {
+      "id": "test-guild-c4eac17e6233fe08",
+      "title": "AWS Finds 800+ Bugs Other AI Models Missed, New Vibium, Cypress and More TGNS201",
+      "summary": "About This Episode: AWS says its new tool found more than 800 bugs that even advanced AI models missed. What [&hellip;]",
+      "description": "About This Episode: AWS says its new tool found more than 800 bugs that even advanced AI models missed. What [&hellip;]",
+      "url": "https://testguild.com/podcast/n201-dec07/",
+      "source": "Test Guild",
+      "category": "test-automation",
+      "publishedAt": "2026-12-07T21:15:36.000Z",
+      "tags": [
+        "cypress",
+        "bug",
+        "ai"
       ],
       "score": 53,
       "priority": "MEDIUM",
@@ -58,89 +66,59 @@
       ]
     },
     {
-      "id": "storybook-releases-4fec588fb9d477be",
-      "title": "v11.0.0-rc.3",
-      "summary": "11.0.0-rc.3 Angular: Keep the builder options out of the client bundles - #37850, thanks @valentinpalkovic! CLI: Accept the removed --no-open flag with a deprecation warning - #37822, thanks @obvious-...",
-      "description": "11.0.0-rc.3 Angular: Keep the builder options out of the client bundles - #37850, thanks @valentinpalkovic! CLI: Accept the removed --no-open flag with a deprecation warning - #37822, thanks @obvious-autobuild! CLI: Detect Svelte CSF before the first story for any stories glob - #37679, thanks @ndelangen! CLI: Fail init when dependency installation fails - #37723, thanks @sanketpatel32!",
-      "url": "https://github.com/storybookjs/storybook/releases/tag/v11.0.0-rc.3",
-      "source": "Storybook Releases",
-      "category": "tooling",
-      "publishedAt": "2026-11-30T19:21:43.000Z",
-      "tags": [
-        "react",
-        "testing",
-        "github",
-        "ai",
-        "release"
-      ],
-      "score": 52,
-      "priority": "MEDIUM",
-      "reason": [
-        "recent"
-      ]
-    },
-    {
-      "id": "vitest-releases-bf44ec120fc10e29",
-      "title": "v5.2.0-beta.1",
-      "summary": "🚀 Features Track the current task with AsyncLocalStorage - by @hi-ogawa and Claude Opus 5.5 (1M context) in #11887 (d1f7e) Support tickMode option in fake timers - by @sheremet-va in #12111 (ed890) e...",
-      "description": "🚀 Features Track the current task with AsyncLocalStorage - by @hi-ogawa and Claude Opus 5.5 (1M context) in #11887 (d1f7e) Support tickMode option in fake timers - by @sheremet-va in #12111 (ed890) experimental: Add seed option and context.random - by @sheremet-va in #11930 (57175) Add vi.useFakeRandom and restoreRandom - by @sheremet-va in #11933 (bd476) Seed repeats and add --replay-seed -...",
-      "url": "https://github.com/vitest-dev/vitest/releases/tag/v5.2.0-beta.1",
-      "source": "Vitest Releases",
-      "category": "tooling",
-      "publishedAt": "2026-11-30T18:01:55.000Z",
-      "tags": [
-        "vitest",
-        "github",
-        "rest",
-        "performance",
-        "update",
-        "feature",
-        "bug",
-        "ai",
-        "release"
-      ],
-      "score": 52,
-      "priority": "MEDIUM",
-      "reason": [
-        "recent"
-      ]
-    },
-    {
-      "id": "github-blog-38e7f0747aa5534c",
-      "title": "More agents, fewer blind spots: Inside GitHub Copilot code review",
-      "summary": "How Copilot code review combines independent AI reviewers to find more bugs with less noise. The post More agents, fewer blind spots: Inside GitHub Copilot code review appeared first on The GitHub Blo...",
-      "description": "How Copilot code review combines independent AI reviewers to find more bugs with less noise. The post More agents, fewer blind spots: Inside GitHub Copilot code review appeared first on The GitHub Blog.",
-      "url": "https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/",
-      "source": "GitHub Blog",
+      "id": "ministry-of-testing-dbd299b304030d23",
+      "title": "Is your AI agent actually ready to launch? A checklist for testers ✅",
+      "summary": "Building an AI agent has never been faster. Zapier found that nearly a third of builders go from an idea to a working agent in under a day. And 56% of those builders are making tools that customers...",
+      "description": "Building an AI agent has never been faster. Zapier found that nearly a third of builders go from an idea to a working agent in under a day. And 56% of those builders are making tools that customers...",
+      "url": "https://www.ministryoftesting.com/moments/is-your-ai-agent-actually-ready-to-launch-a-checklist-for-testers",
+      "source": "Ministry of Testing",
       "category": "ai",
-      "publishedAt": "2026-11-30T17:30:00.000Z",
+      "publishedAt": "2026-12-07T18:02:07.000Z",
       "tags": [
-        "github",
-        "bug",
+        "api",
         "ai"
       ],
-      "score": 92,
-      "priority": "CRITICAL",
+      "score": 77,
+      "priority": "HIGH",
       "reason": [
         "agent",
-        "code review",
+        "Ministry of Testing",
         "recent"
       ]
     },
     {
-      "id": "netflix-techblog-e4bb327969468201",
-      "title": "How Netflix Turns Low-Fidelity Media into Production-Grade HDR with GlowNet",
-      "summary": "Leo Isikdogan, Adam Davis, Francesco Luigi Giardiello, Benjamin Babcock, Carolyn Soo, Ananya Poddar, Nagendra Kamath, Patrick Hulce, Dao Mi, Pablo Delgado, Joseph McCormick, Paul DebevecImage quality ...",
-      "description": "Leo Isikdogan, Adam Davis, Francesco Luigi Giardiello, Benjamin Babcock, Carolyn Soo, Ananya Poddar, Nagendra Kamath, Patrick Hulce, Dao Mi, Pablo Delgado, Joseph McCormick, Paul DebevecImage quality is often reduced to one number: resolution. But in professional media production, more pixels barely scratch the surface. It’s only one dimension of improving an image.",
-      "url": "https://netflixtechblog.com/how-netflix-turns-low-fidelity-media-into-production-grade-hdr-with-glownet-a13b8b1ae8da?source=rss----2615bd06b42e---4",
-      "source": "Netflix TechBlog",
+      "id": "ministry-of-testing-2f0fbb2357ecf607",
+      "title": "No going back to the horse and cart",
+      "summary": "I recently caught up in person with a good techie friend of mind. Yep, you read that right, we met in person, in a pub a half distance from where we're both based. Meeting in person is great!He's a...",
+      "description": "I recently caught up in person with a good techie friend of mind. Yep, you read that right, we met in person, in a pub a half distance from where we're both based. Meeting in person is great!He's a...",
+      "url": "https://www.ministryoftesting.com/moments/no-going-back-to-the-horse-and-cart",
+      "source": "Ministry of Testing",
       "category": "engineering",
-      "publishedAt": "2026-11-30T17:01:05.000Z",
+      "publishedAt": "2026-12-07T17:28:04.000Z",
+      "tags": [],
+      "score": 57,
+      "priority": "MEDIUM",
+      "reason": [
+        "Ministry of Testing",
+        "recent"
+      ]
+    },
+    {
+      "id": "netflix-techblog-33c35c98ec0cc5a8",
+      "title": "To Catch an Uplift: Measuring the Impact of Ads on Netflix",
+      "summary": "By Colin Gray, Qianwei Shen, Yan YangOpening SceneThe Netflix Ads tier is a large and growing platform for advertisers, reaching over 250 million monthly active viewers worldwide as of mid-2026. Adver...",
+      "description": "By Colin Gray, Qianwei Shen, Yan YangOpening SceneThe Netflix Ads tier is a large and growing platform for advertisers, reaching over 250 million monthly active viewers worldwide as of mid-2026. Advertisers know that Netflix provides a unique opportunity to reach a diverse and engaged member base, but reach is not enough: they also want to accurately quantify the incremental impact of ads on...",
+      "url": "https://netflixtechblog.com/to-catch-an-uplift-measuring-the-impact-of-ads-on-netflix-b5f3e838b56d?source=rss----2615bd06b42e---4",
+      "source": "Netflix TechBlog",
+      "category": "qa-practice",
+      "publishedAt": "2026-12-07T17:01:02.000Z",
       "tags": [
-        "rest",
-        "feature",
-        "ai",
-        "machine-learning"
+        "api",
+        "performance",
+        "security",
+        "update",
+        "bug",
+        "ai"
       ],
       "score": 62,
       "priority": "MEDIUM",
@@ -150,40 +128,56 @@
       ]
     },
     {
-      "id": "infoq-6b83a04af66ca0cd",
-      "title": "Java News Roundup: Quarkus 4.0, Hibernate Reactive 5, Apache Juneau 10, Vector API, Lottie4J",
-      "summary": "This week's Java roundup for November 23rd, 2026, features news highlighting: the Vector API Proposed to Target for JDK 28; GA releases of Quarkus 4.0, Hibernate Reactive 5.0 and Apache Juneau 10.0; a...",
-      "description": "This week's Java roundup for November 23rd, 2026, features news highlighting: the Vector API Proposed to Target for JDK 28; GA releases of Quarkus 4.0, Hibernate Reactive 5.0 and Apache Juneau 10.0; a point release of Lottie4J; and introducing the Kotlin Security Newsletter. By Michael Redlich",
-      "url": "https://www.infoq.com/news/2026/11/java-news-roundup-nov23-2026/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "source": "InfoQ",
-      "category": "qa-practice",
-      "publishedAt": "2026-11-30T17:00:00.000Z",
+      "id": "github-blog-a0bc238f53fc8d13",
+      "title": "Copilot Fusion: #1 among coding agents, at one-third the cost",
+      "summary": "Copilot Fusion chooses the models, workflow, and reasoning effort for every turn of an agentic coding task. Here's how we built it, and how it ranked first on the Artificial Analysis Coding Agent Inde...",
+      "description": "Copilot Fusion chooses the models, workflow, and reasoning effort for every turn of an agentic coding task. Here's how we built it, and how it ranked first on the Artificial Analysis Coding Agent Index. The post Copilot Fusion: #1 among coding agents, at one-third the cost appeared first on The GitHub Blog.",
+      "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
+      "source": "GitHub Blog",
+      "category": "ai",
+      "publishedAt": "2026-12-07T16:54:29.000Z",
       "tags": [
-        "react",
-        "api",
-        "security",
-        "feature"
+        "github",
+        "ai"
       ],
       "score": 72,
       "priority": "HIGH",
       "reason": [
-        "release",
+        "agent",
         "recent"
       ]
     },
     {
-      "id": "github-blog-dd4f35e3c7e9d2fd",
-      "title": "Private vulnerability reporting is reshaping open source security on GitHub",
-      "summary": "More repositories are opening a private channel for vulnerability reports—and researchers are using it at record scale. Here’s what the data tells us about adoption, response times, advisory metadata,...",
-      "description": "More repositories are opening a private channel for vulnerability reports—and researchers are using it at record scale. Here’s what the data tells us about adoption, response times, advisory metadata, and the work ahead. The post Private vulnerability reporting is reshaping open source security on GitHub appeared first on The GitHub Blog.",
-      "url": "https://github.blog/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github/",
-      "source": "GitHub Blog",
-      "category": "qa-practice",
-      "publishedAt": "2026-11-30T16:00:00.000Z",
+      "id": "ministry-of-testing-5ee87b2e0460eb26",
+      "title": "Is your organisation empowering you to use AI or are you being told to use AI?",
+      "summary": "From our TWiQ episode 04/12/2026 we talked a lot about empowerment and I've had some reflections.Empowerment is like love. Anyone can say \"I love you\" but to feel loved, is the most powerful way it...",
+      "description": "From our TWiQ episode 04/12/2026 we talked a lot about empowerment and I've had some reflections.Empowerment is like love. Anyone can say \"I love you\" but to feel loved, is the most powerful way it...",
+      "url": "https://www.ministryoftesting.com/moments/is-your-organisation-empowering-you-to-use-ai-or-are-you-being-told-to-use-ai",
+      "source": "Ministry of Testing",
+      "category": "ai",
+      "publishedAt": "2026-12-07T16:30:30.000Z",
       "tags": [
-        "github",
-        "api",
-        "security"
+        "ai"
+      ],
+      "score": 57,
+      "priority": "MEDIUM",
+      "reason": [
+        "Ministry of Testing",
+        "recent"
+      ]
+    },
+    {
+      "id": "infoq-a6d45892eb3b8581",
+      "title": "Chrome 154 Introduces frame-sizing CSS Property, Replacing postMessage Hacks for Responsive Iframes",
+      "summary": "Chrome 154 and Edge 154, stable since 22 September 2026, add native responsive iframes through a frame-sizing CSS property and an opt-in meta tag in the embedded page. Reviewers raised security concer...",
+      "description": "Chrome 154 and Edge 154, stable since 22 September 2026, add native responsive iframes through a frame-sizing CSS property and an opt-in meta tag in the embedded page. Reviewers raised security concerns about unscoped opt-in and XSS. Firefox and Safari have not shipped support, so postMessage-based scripts remain necessary. By Daniel Curtis",
+      "url": "https://www.infoq.com/news/2026/12/chrome-154-iframe/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "source": "InfoQ",
+      "category": "qa-practice",
+      "publishedAt": "2026-12-07T16:23:00.000Z",
+      "tags": [
+        "security",
+        "ai"
       ],
       "score": 82,
       "priority": "HIGH",
@@ -193,23 +187,21 @@
       ]
     },
     {
-      "id": "infoq-8a9f217966b165f5",
-      "title": "DoorDash Cuts LLM Search Costs by 98% by Decoupling Retrieval from Reasoning",
-      "summary": "DoorDash introduced Decoupled Search Grounding, an MCP-compatible gateway that separates web retrieval from LLM reasoning. It supports interchangeable search providers, exact and semantic caching, con...",
-      "description": "DoorDash introduced Decoupled Search Grounding, an MCP-compatible gateway that separates web retrieval from LLM reasoning. It supports interchangeable search providers, exact and semantic caching, configurable retrieval depth, and provider fallbacks. In production query-intent evaluations, it reduced search costs by more than 98% while maintaining accuracy comparable to native search grounding.",
-      "url": "https://www.infoq.com/news/2026/11/doordash-decoupled-search/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "id": "infoq-bae4dffd8cb59377",
+      "title": "Java News Roundup: JDK 28 in Rampdown, JDK 29 Expert Group, MicroProfile, JobRunr, JHipster",
+      "summary": "This week's Java roundup for November 30th, 2026, features news highlighting: JDK 28 in Rampdown Phase One; the formation of the JDK 29 Expert Group; point releases of MicroProfile, JobRunr, JHipster,...",
+      "description": "This week's Java roundup for November 30th, 2026, features news highlighting: JDK 28 in Rampdown Phase One; the formation of the JDK 29 Expert Group; point releases of MicroProfile, JobRunr, JHipster, JBang and Apache Camel; and the beta release of Open Liberty 26.0.0.12. By Michael Redlich",
+      "url": "https://www.infoq.com/news/2026/12/java-news-roundup-nov30-2026/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
       "source": "InfoQ",
-      "category": "ai",
-      "publishedAt": "2026-11-30T14:55:00.000Z",
+      "category": "engineering",
+      "publishedAt": "2026-12-07T15:30:00.000Z",
       "tags": [
-        "ai",
-        "llm"
+        "feature"
       ],
-      "score": 96,
-      "priority": "CRITICAL",
+      "score": 72,
+      "priority": "HIGH",
       "reason": [
-        "mcp",
-        "llm",
+        "release",
         "recent"
       ]
     }

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T09:08:37.034Z",
+  "generatedAt": "2026-12-08T07:47:42.018Z",
   "items": [
     {
       "id": "github-fb89575b05f0672d",
@@ -13,35 +13,7 @@
       "tags": [
         "test-automation"
       ],
-      "stars": 2968
-    },
-    {
-      "id": "github-32fe55bb813676c1",
-      "title": "KnifeLemon/Droidline",
-      "summary": "Android automation from code. Test your apps on real phones, script the tasks you repeat, run a shelf of phones, or let an AI agent use one, from Python, Node.js, the CLI, HTTP or Appium clients. No ADB, no USB cable, no root.",
-      "description": "Android automation from code. Test your apps on real phones, script the tasks you repeat, run a shelf of phones, or let an AI agent use one, from Python, Node.js, the CLI, HTTP or Appium clients. No ADB, no USB cable, no root.",
-      "url": "https://github.com/KnifeLemon/Droidline",
-      "source": "GitHub",
-      "category": "test-automation",
-      "publishedAt": "2026-10-07T04:54:21Z",
-      "tags": [
-        "test-automation"
-      ],
-      "stars": 573
-    },
-    {
-      "id": "github-998787d85cfe7544",
-      "title": "xcodebeast/flashwright",
-      "summary": "The fastest e2e testing framework: a drop-in replacement for Playwright. 2-4x faster than Playwright and insanely faster than Cypress, WebdriverIO, Selenium and Puppeteer. The best Playwright alternative.",
-      "description": "The fastest e2e testing framework: a drop-in replacement for Playwright. 2-4x faster than Playwright and insanely faster than Cypress, WebdriverIO, Selenium and Puppeteer. The best Playwright alternative.",
-      "url": "https://github.com/xcodebeast/flashwright",
-      "source": "GitHub",
-      "category": "test-automation",
-      "publishedAt": "2026-10-08T07:05:39Z",
-      "tags": [
-        "test-automation"
-      ],
-      "stars": 397
+      "stars": 4021
     },
     {
       "id": "github-5b11b065ae3bb2e7",
@@ -55,7 +27,7 @@
       "tags": [
         "test-automation"
       ],
-      "stars": 149
+      "stars": 153
     },
     {
       "id": "github-2388603d542f04fc",
@@ -69,7 +41,7 @@
       "tags": [
         "test-automation"
       ],
-      "stars": 116
+      "stars": 121
     },
     {
       "id": "github-e21c8f834274070f",
@@ -83,7 +55,7 @@
       "tags": [
         "test-automation"
       ],
-      "stars": 113
+      "stars": 120
     },
     {
       "id": "github-068c4bcb386429ac",
@@ -97,7 +69,21 @@
       "tags": [
         "test-automation"
       ],
-      "stars": 82
+      "stars": 84
+    },
+    {
+      "id": "github-3f7cd8b5b9dc6155",
+      "title": "DidroAI/sap-ui-mcp",
+      "summary": "MCP server, CLI and SDK that let AI agents see and interact with SAP GUI, Web GUI and Fiori screens.",
+      "description": "MCP server, CLI and SDK that let AI agents see and interact with SAP GUI, Web GUI and Fiori screens.",
+      "url": "https://github.com/DidroAI/sap-ui-mcp",
+      "source": "GitHub",
+      "category": "test-automation",
+      "publishedAt": "2026-11-14T12:58:10Z",
+      "tags": [
+        "test-automation"
+      ],
+      "stars": 80
     },
     {
       "id": "github-48d333686134ab08",
@@ -111,7 +97,21 @@
       "tags": [
         "test-automation"
       ],
-      "stars": 59
+      "stars": 73
+    },
+    {
+      "id": "github-9236adc70c65acec",
+      "title": "testland/qa-skills",
+      "summary": "Testland QA skills for Claude: install-ready plugin packs built from testland/qa",
+      "description": "Testland QA skills for Claude: install-ready plugin packs built from testland/qa",
+      "url": "https://github.com/testland/qa-skills",
+      "source": "GitHub",
+      "category": "test-automation",
+      "publishedAt": "2026-10-29T11:02:31Z",
+      "tags": [
+        "test-automation"
+      ],
+      "stars": 52
     },
     {
       "id": "github-1014f2220e29c645",
@@ -153,7 +153,7 @@
       "tags": [
         "ai-testing"
       ],
-      "stars": 844
+      "stars": 843
     }
   ]
 }
