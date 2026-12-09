@@ -1,10 +1,34 @@
 {
-  "date": "2026-12-08",
-  "updatedAt": "2026-12-08T08:01:39.912Z",
+  "date": "2026-12-09",
+  "updatedAt": "2026-12-09T04:23:52.389Z",
   "sourcesScanned": 0,
   "storiesSelected": 10,
-  "lede": "Daily brief highlighting release and news topics",
+  "lede": "Daily brief highlighting news and release topics",
   "items": [
+    {
+      "id": "simon-willison-0fc82d38e312d9f8",
+      "title": "dbshare.town publishes SQLite databases via AT Protocol and Bluesky",
+      "summary": "dbshare.town by Alex Garcia is a neat new platform for sharing SQLite databases on top of Bluesky's AT Protocol distributed social network. AT Protocol is mostly used for social media posts, images, a...",
+      "description": "dbshare.town by Alex Garcia is a neat new platform for sharing SQLite databases on top of Bluesky's AT Protocol distributed social network. AT Protocol is mostly used for social media posts, images, and videos, but the underlying PDS (Personal Data Server) mechanism can host files of other types as well, and the protocol actively supports experimentation with different formats.",
+      "url": "https://simonwillison.net/2026/Dec/9/dbshare-town/",
+      "source": "Simon Willison",
+      "category": "tooling",
+      "publishedAt": "2026-12-09T04:01:29.000Z",
+      "tags": [
+        "github",
+        "api",
+        "rest",
+        "database",
+        "sql",
+        "update",
+        "ai"
+      ],
+      "score": 54,
+      "priority": "MEDIUM",
+      "reason": [
+        "recent"
+      ]
+    },
     {
       "id": "selenium-releases-a16d302add79223c",
       "title": "Nightly",
@@ -13,33 +37,51 @@
       "url": "https://github.com/SeleniumHQ/selenium/releases/tag/nightly",
       "source": "Selenium Releases",
       "category": "tooling",
-      "publishedAt": "2026-12-08T00:15:57.000Z",
+      "publishedAt": "2026-12-09T00:16:06.000Z",
       "tags": [
         "github",
         "api",
         "ai",
         "release"
       ],
-      "score": 53,
+      "score": 54,
       "priority": "MEDIUM",
       "reason": [
         "recent"
       ]
     },
     {
-      "id": "simon-willison-8968235e411dff2d",
-      "title": "A web app for running live transcription through Cohere Transcribe 2",
-      "summary": "Cohere released their new Transcribe 2 family of speech-to-text models this morning - two models, one full-sized and one \"nano\" variant, both under the Apache 2.0 license. I had Claude Opus 5.5 help b...",
-      "description": "Cohere released their new Transcribe 2 family of speech-to-text models this morning - two models, one full-sized and one \"nano\" variant, both under the Apache 2.0 license. I had Claude Opus 5.5 help build a web app for exercising the models which upgrades them to handle live transcription. The new models score well on the Hugging Face OpenASR leaderboard.",
-      "url": "https://simonwillison.net/2026/Dec/7/transcribe-2/",
-      "source": "Simon Willison",
-      "category": "ai",
-      "publishedAt": "2026-12-07T21:46:56.000Z",
+      "id": "developsense-905e9476f7af4818",
+      "title": "The Pluralization Prybar",
+      "summary": "In the Rapid Software Testing namespace, James Bach and I have a little critical thinking heuristic that we call the Pluralization Prybar. It&#8217;s fairly simple: when you are reading, hearing, or t...",
+      "description": "In the Rapid Software Testing namespace, James Bach and I have a little critical thinking heuristic that we call the Pluralization Prybar. It&#8217;s fairly simple: when you are reading, hearing, or thinking of something expressed as one thing, consider plurals.",
+      "url": "https://developsense.com/blog/2026/12/the-pluralization-prybar",
+      "source": "DevelopSense",
+      "category": "qa-practice",
+      "publishedAt": "2026-12-08T21:21:36.000Z",
       "tags": [
-        "github",
+        "testing",
         "api",
-        "feature",
         "ai"
+      ],
+      "score": 78,
+      "priority": "HIGH",
+      "reason": [
+        "testing",
+        "recent"
+      ]
+    },
+    {
+      "id": "infoq-61ba9922d88a2d7a",
+      "title": "Gemini Decisions API Answers Questions on Multimodal Inputs in Milliseconds without Generating Text",
+      "summary": "Google DeepMind released the Gemini Decisions API, which answers up to 1,000 yes/no, choice, and score questions per request about a shared multimodal input, returning calibrated probabilities. Google...",
+      "description": "Google DeepMind released the Gemini Decisions API, which answers up to 1,000 yes/no, choice, and score questions per request about a shared multimodal input, returning calibrated probabilities. Google reports 150–250 ms median latency and $0.10 per million input tokens. Early tests show choice questions can confidently misroute off-topic inputs unless a scope check or \"other\" option is added.",
+      "url": "https://www.infoq.com/news/2026/12/gemini-decisions-api/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "source": "InfoQ",
+      "category": "tooling",
+      "publishedAt": "2026-12-08T20:49:00.000Z",
+      "tags": [
+        "api"
       ],
       "score": 73,
       "priority": "HIGH",
@@ -49,17 +91,51 @@
       ]
     },
     {
-      "id": "test-guild-c4eac17e6233fe08",
-      "title": "AWS Finds 800+ Bugs Other AI Models Missed, New Vibium, Cypress and More TGNS201",
-      "summary": "About This Episode: AWS says its new tool found more than 800 bugs that even advanced AI models missed. What [&hellip;]",
-      "description": "About This Episode: AWS says its new tool found more than 800 bugs that even advanced AI models missed. What [&hellip;]",
-      "url": "https://testguild.com/podcast/n201-dec07/",
-      "source": "Test Guild",
-      "category": "test-automation",
-      "publishedAt": "2026-12-07T21:15:36.000Z",
+      "id": "github-blog-03c2db5bfcdf675f",
+      "title": "Secure your repository in two minutes with gh secure",
+      "summary": "Meet gh secure, a free command line extension that turns on the core security settings for a public repository in one pass. The post Secure your repository in two minutes with gh secure appeared first...",
+      "description": "Meet gh secure, a free command line extension that turns on the core security settings for a public repository in one pass. The post Secure your repository in two minutes with gh secure appeared first on The GitHub Blog.",
+      "url": "https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure/",
+      "source": "GitHub Blog",
+      "category": "qa-practice",
+      "publishedAt": "2026-12-08T20:06:26.000Z",
       "tags": [
-        "cypress",
-        "bug",
+        "github",
+        "security"
+      ],
+      "score": 83,
+      "priority": "HIGH",
+      "reason": [
+        "security",
+        "recent"
+      ]
+    },
+    {
+      "id": "cloudflare-70b5f85577803d02",
+      "title": "Making sites using Cloudflare easier to find",
+      "summary": "Our pilot helped discover hundreds of millions of new pages using just 1% of our network. Now we're bringing the same benefit to every site using Cloudflare.",
+      "description": "Our pilot helped discover hundreds of millions of new pages using just 1% of our network. Now we're bringing the same benefit to every site using Cloudflare.",
+      "url": "https://blog.cloudflare.com/ai-discovery/",
+      "source": "Cloudflare",
+      "category": "engineering",
+      "publishedAt": "2026-12-08T19:06:08.000Z",
+      "tags": [],
+      "score": 53,
+      "priority": "MEDIUM",
+      "reason": [
+        "recent"
+      ]
+    },
+    {
+      "id": "infoq-9367afa88899d900",
+      "title": "Google Extends AI Studio to Support Full-Stack, Firebase-Powered Android Apps",
+      "summary": "Google has enhanced its browser-based Android development environment, Google AI Studio, to enable generating production-ready Kotlin Android apps featuring data persistence, user authentication, and ...",
+      "description": "Google has enhanced its browser-based Android development environment, Google AI Studio, to enable generating production-ready Kotlin Android apps featuring data persistence, user authentication, and AI capabilities. Based on a user's prompt, the Google AI Studio build agent generates clean, idiomatic Kotlin code and configures the necessary Google services. By Sergio De Simone",
+      "url": "https://www.infoq.com/news/2026/12/google-ai-studio-full-stack-apps/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "source": "InfoQ",
+      "category": "engineering",
+      "publishedAt": "2026-12-08T19:00:00.000Z",
+      "tags": [
         "ai"
       ],
       "score": 53,
@@ -69,81 +145,36 @@
       ]
     },
     {
-      "id": "ministry-of-testing-dbd299b304030d23",
-      "title": "Is your AI agent actually ready to launch? A checklist for testers ✅",
-      "summary": "Building an AI agent has never been faster. Zapier found that nearly a third of builders go from an idea to a working agent in under a day. And 56% of those builders are making tools that customers...",
-      "description": "Building an AI agent has never been faster. Zapier found that nearly a third of builders go from an idea to a working agent in under a day. And 56% of those builders are making tools that customers...",
-      "url": "https://www.ministryoftesting.com/moments/is-your-ai-agent-actually-ready-to-launch-a-checklist-for-testers",
-      "source": "Ministry of Testing",
+      "id": "infoq-65c4e8df8c327e3d",
+      "title": "Google DeepMind Open-Sources CellGemma for Predicting Cell Responses",
+      "summary": "Google DeepMind has open-sourced CellGemma, a biological foundation model that predicts how a cell's gene expression changes after a drug, gene edit, immune signal, or clinical treatment. The weights ...",
+      "description": "Google DeepMind has open-sourced CellGemma, a biological foundation model that predicts how a cell's gene expression changes after a drug, gene edit, immune signal, or clinical treatment. The weights ship under Apache 2.0 on the Gemma 4 E4B architecture. Google DeepMind says the footprint is small enough for large virtual screens on a single workstation GPU, without a dedicated training cluster.",
+      "url": "https://www.infoq.com/news/2026/12/cellgemma-google-deepmind/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "source": "InfoQ",
       "category": "ai",
-      "publishedAt": "2026-12-07T18:02:07.000Z",
+      "publishedAt": "2026-12-08T18:47:00.000Z",
       "tags": [
-        "api",
         "ai"
       ],
-      "score": 77,
-      "priority": "HIGH",
-      "reason": [
-        "agent",
-        "Ministry of Testing",
-        "recent"
-      ]
-    },
-    {
-      "id": "ministry-of-testing-2f0fbb2357ecf607",
-      "title": "No going back to the horse and cart",
-      "summary": "I recently caught up in person with a good techie friend of mind. Yep, you read that right, we met in person, in a pub a half distance from where we're both based. Meeting in person is great!He's a...",
-      "description": "I recently caught up in person with a good techie friend of mind. Yep, you read that right, we met in person, in a pub a half distance from where we're both based. Meeting in person is great!He's a...",
-      "url": "https://www.ministryoftesting.com/moments/no-going-back-to-the-horse-and-cart",
-      "source": "Ministry of Testing",
-      "category": "engineering",
-      "publishedAt": "2026-12-07T17:28:04.000Z",
-      "tags": [],
-      "score": 57,
+      "score": 53,
       "priority": "MEDIUM",
       "reason": [
-        "Ministry of Testing",
         "recent"
       ]
     },
     {
-      "id": "netflix-techblog-33c35c98ec0cc5a8",
-      "title": "To Catch an Uplift: Measuring the Impact of Ads on Netflix",
-      "summary": "By Colin Gray, Qianwei Shen, Yan YangOpening SceneThe Netflix Ads tier is a large and growing platform for advertisers, reaching over 250 million monthly active viewers worldwide as of mid-2026. Adver...",
-      "description": "By Colin Gray, Qianwei Shen, Yan YangOpening SceneThe Netflix Ads tier is a large and growing platform for advertisers, reaching over 250 million monthly active viewers worldwide as of mid-2026. Advertisers know that Netflix provides a unique opportunity to reach a diverse and engaged member base, but reach is not enough: they also want to accurately quantify the incremental impact of ads on...",
-      "url": "https://netflixtechblog.com/to-catch-an-uplift-measuring-the-impact-of-ads-on-netflix-b5f3e838b56d?source=rss----2615bd06b42e---4",
-      "source": "Netflix TechBlog",
-      "category": "qa-practice",
-      "publishedAt": "2026-12-07T17:01:02.000Z",
-      "tags": [
-        "api",
-        "performance",
-        "security",
-        "update",
-        "bug",
-        "ai"
-      ],
-      "score": 62,
-      "priority": "MEDIUM",
-      "reason": [
-        "Netflix",
-        "recent"
-      ]
-    },
-    {
-      "id": "github-blog-a0bc238f53fc8d13",
-      "title": "Copilot Fusion: #1 among coding agents, at one-third the cost",
-      "summary": "Copilot Fusion chooses the models, workflow, and reasoning effort for every turn of an agentic coding task. Here's how we built it, and how it ranked first on the Artificial Analysis Coding Agent Inde...",
-      "description": "Copilot Fusion chooses the models, workflow, and reasoning effort for every turn of an agentic coding task. Here's how we built it, and how it ranked first on the Artificial Analysis Coding Agent Index. The post Copilot Fusion: #1 among coding agents, at one-third the cost appeared first on The GitHub Blog.",
-      "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
-      "source": "GitHub Blog",
+      "id": "test-guild-8814cb4f88ca5262",
+      "title": "AI Generated Tests Slowing Your CI? Why Deleting Them Is the Wrong Fix with Tommy Graves",
+      "summary": "About This Episode: Are your AI agents writing tests that catch nothing? This episode is sponsored by RWX. More teams [&hellip;]",
+      "description": "About This Episode: Are your AI agents writing tests that catch nothing? This episode is sponsored by RWX. More teams [&hellip;]",
+      "url": "https://testguild.com/podcast/a615-tommy/",
+      "source": "Test Guild",
       "category": "ai",
-      "publishedAt": "2026-12-07T16:54:29.000Z",
+      "publishedAt": "2026-12-08T18:01:46.000Z",
       "tags": [
-        "github",
         "ai"
       ],
-      "score": 72,
+      "score": 73,
       "priority": "HIGH",
       "reason": [
         "agent",
@@ -151,60 +182,20 @@
       ]
     },
     {
-      "id": "ministry-of-testing-5ee87b2e0460eb26",
-      "title": "Is your organisation empowering you to use AI or are you being told to use AI?",
-      "summary": "From our TWiQ episode 04/12/2026 we talked a lot about empowerment and I've had some reflections.Empowerment is like love. Anyone can say \"I love you\" but to feel loved, is the most powerful way it...",
-      "description": "From our TWiQ episode 04/12/2026 we talked a lot about empowerment and I've had some reflections.Empowerment is like love. Anyone can say \"I love you\" but to feel loved, is the most powerful way it...",
-      "url": "https://www.ministryoftesting.com/moments/is-your-organisation-empowering-you-to-use-ai-or-are-you-being-told-to-use-ai",
-      "source": "Ministry of Testing",
-      "category": "ai",
-      "publishedAt": "2026-12-07T16:30:30.000Z",
+      "id": "openai-ed1489c8631c87b3",
+      "title": "Scaling a coordinated response to critical vulnerabilities",
+      "summary": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.",
+      "description": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.",
+      "url": "https://openai.com/index/vulnerability-response-with-ai",
+      "source": "OpenAI",
+      "category": "test-automation",
+      "publishedAt": "2026-12-08T18:00:00.000Z",
       "tags": [
         "ai"
       ],
-      "score": 57,
+      "score": 53,
       "priority": "MEDIUM",
       "reason": [
-        "Ministry of Testing",
-        "recent"
-      ]
-    },
-    {
-      "id": "infoq-a6d45892eb3b8581",
-      "title": "Chrome 154 Introduces frame-sizing CSS Property, Replacing postMessage Hacks for Responsive Iframes",
-      "summary": "Chrome 154 and Edge 154, stable since 22 September 2026, add native responsive iframes through a frame-sizing CSS property and an opt-in meta tag in the embedded page. Reviewers raised security concer...",
-      "description": "Chrome 154 and Edge 154, stable since 22 September 2026, add native responsive iframes through a frame-sizing CSS property and an opt-in meta tag in the embedded page. Reviewers raised security concerns about unscoped opt-in and XSS. Firefox and Safari have not shipped support, so postMessage-based scripts remain necessary. By Daniel Curtis",
-      "url": "https://www.infoq.com/news/2026/12/chrome-154-iframe/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "source": "InfoQ",
-      "category": "qa-practice",
-      "publishedAt": "2026-12-07T16:23:00.000Z",
-      "tags": [
-        "security",
-        "ai"
-      ],
-      "score": 82,
-      "priority": "HIGH",
-      "reason": [
-        "security",
-        "recent"
-      ]
-    },
-    {
-      "id": "infoq-bae4dffd8cb59377",
-      "title": "Java News Roundup: JDK 28 in Rampdown, JDK 29 Expert Group, MicroProfile, JobRunr, JHipster",
-      "summary": "This week's Java roundup for November 30th, 2026, features news highlighting: JDK 28 in Rampdown Phase One; the formation of the JDK 29 Expert Group; point releases of MicroProfile, JobRunr, JHipster,...",
-      "description": "This week's Java roundup for November 30th, 2026, features news highlighting: JDK 28 in Rampdown Phase One; the formation of the JDK 29 Expert Group; point releases of MicroProfile, JobRunr, JHipster, JBang and Apache Camel; and the beta release of Open Liberty 26.0.0.12. By Michael Redlich",
-      "url": "https://www.infoq.com/news/2026/12/java-news-roundup-nov30-2026/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "source": "InfoQ",
-      "category": "engineering",
-      "publishedAt": "2026-12-07T15:30:00.000Z",
-      "tags": [
-        "feature"
-      ],
-      "score": 72,
-      "priority": "HIGH",
-      "reason": [
-        "release",
         "recent"
       ]
     }

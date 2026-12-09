@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T08:01:42.499Z",
+  "generatedAt": "2026-12-09T04:23:54.604Z",
   "items": [
     {
       "id": "github-fb89575b05f0672d",
@@ -13,7 +13,7 @@
       "tags": [
         "test-automation"
       ],
-      "stars": 4021
+      "stars": 4104
     },
     {
       "id": "github-5b11b065ae3bb2e7",
@@ -30,6 +30,20 @@
       "stars": 153
     },
     {
+      "id": "github-e21c8f834274070f",
+      "title": "Echoxiawan/Astra",
+      "summary": "Astra: open-source AI mobile UI automation testing. Write natural-language test cases, run them with AI on real Android/iOS devices via Appium, and generate standalone pytest + Appium scripts. 用自然语言写移动端测试用例，AI 在 Android / iOS 真机上执行，跑通后生成可独立运行的 pytest + Appium 脚本。",
+      "description": "Astra: open-source AI mobile UI automation testing. Write natural-language test cases, run them with AI on real Android/iOS devices via Appium, and generate standalone pytest + Appium scripts. 用自然语言写移动端测试用例，AI 在 Android / iOS 真机上执行，跑通后生成可独立运行的 pytest + Appium 脚本。",
+      "url": "https://github.com/Echoxiawan/Astra",
+      "source": "GitHub",
+      "category": "test-automation",
+      "publishedAt": "2026-11-18T13:05:00Z",
+      "tags": [
+        "test-automation"
+      ],
+      "stars": 122
+    },
+    {
       "id": "github-2388603d542f04fc",
       "title": "hubastard/speedrun",
       "summary": "Fastest cross-platform E2E Automation for Mobile & Web",
@@ -42,20 +56,6 @@
         "test-automation"
       ],
       "stars": 121
-    },
-    {
-      "id": "github-e21c8f834274070f",
-      "title": "Echoxiawan/Astra",
-      "summary": "Astra: open-source AI mobile UI automation testing. Write natural-language test cases, run them with AI on real Android/iOS devices via Appium, and generate standalone pytest + Appium scripts. 用自然语言写移动端测试用例，AI 在 Android / iOS 真机上执行，跑通后生成可独立运行的 pytest + Appium 脚本。",
-      "description": "Astra: open-source AI mobile UI automation testing. Write natural-language test cases, run them with AI on real Android/iOS devices via Appium, and generate standalone pytest + Appium scripts. 用自然语言写移动端测试用例，AI 在 Android / iOS 真机上执行，跑通后生成可独立运行的 pytest + Appium 脚本。",
-      "url": "https://github.com/Echoxiawan/Astra",
-      "source": "GitHub",
-      "category": "test-automation",
-      "publishedAt": "2026-11-18T13:05:00Z",
-      "tags": [
-        "test-automation"
-      ],
-      "stars": 120
     },
     {
       "id": "github-068c4bcb386429ac",
@@ -83,7 +83,7 @@
       "tags": [
         "test-automation"
       ],
-      "stars": 80
+      "stars": 81
     },
     {
       "id": "github-48d333686134ab08",

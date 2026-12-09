@@ -1,7 +1,31 @@
 {
-  "date": "2026-12-08",
-  "updatedAt": "2026-12-08T08:01:41.219Z",
+  "date": "2026-12-09",
+  "updatedAt": "2026-12-09T04:23:53.535Z",
   "articles": [
+    {
+      "id": "simon-willison-0fc82d38e312d9f8",
+      "title": "dbshare.town publishes SQLite databases via AT Protocol and Bluesky",
+      "summary": "dbshare.town by Alex Garcia is a neat new platform for sharing SQLite databases on top of Bluesky's AT Protocol distributed social network. AT Protocol is mostly used for social media posts, images, a...",
+      "description": "dbshare.town by Alex Garcia is a neat new platform for sharing SQLite databases on top of Bluesky's AT Protocol distributed social network. AT Protocol is mostly used for social media posts, images, and videos, but the underlying PDS (Personal Data Server) mechanism can host files of other types as well, and the protocol actively supports experimentation with different formats.",
+      "url": "https://simonwillison.net/2026/Dec/9/dbshare-town/",
+      "source": "Simon Willison",
+      "category": "tooling",
+      "publishedAt": "2026-12-09T04:01:29.000Z",
+      "tags": [
+        "github",
+        "api",
+        "rest",
+        "database",
+        "sql",
+        "update",
+        "ai"
+      ],
+      "score": 54,
+      "priority": "MEDIUM",
+      "reason": [
+        "recent"
+      ]
+    },
     {
       "id": "selenium-releases-a16d302add79223c",
       "title": "Nightly",
@@ -10,14 +34,368 @@
       "url": "https://github.com/SeleniumHQ/selenium/releases/tag/nightly",
       "source": "Selenium Releases",
       "category": "tooling",
-      "publishedAt": "2026-12-08T00:15:57.000Z",
+      "publishedAt": "2026-12-09T00:16:06.000Z",
       "tags": [
         "github",
         "api",
         "ai",
         "release"
       ],
+      "score": 54,
+      "priority": "MEDIUM",
+      "reason": [
+        "recent"
+      ]
+    },
+    {
+      "id": "developsense-905e9476f7af4818",
+      "title": "The Pluralization Prybar",
+      "summary": "In the Rapid Software Testing namespace, James Bach and I have a little critical thinking heuristic that we call the Pluralization Prybar. It&#8217;s fairly simple: when you are reading, hearing, or t...",
+      "description": "In the Rapid Software Testing namespace, James Bach and I have a little critical thinking heuristic that we call the Pluralization Prybar. It&#8217;s fairly simple: when you are reading, hearing, or thinking of something expressed as one thing, consider plurals.",
+      "url": "https://developsense.com/blog/2026/12/the-pluralization-prybar",
+      "source": "DevelopSense",
+      "category": "qa-practice",
+      "publishedAt": "2026-12-08T21:21:36.000Z",
+      "tags": [
+        "testing",
+        "api",
+        "ai"
+      ],
+      "score": 78,
+      "priority": "HIGH",
+      "reason": [
+        "testing",
+        "recent"
+      ]
+    },
+    {
+      "id": "infoq-61ba9922d88a2d7a",
+      "title": "Gemini Decisions API Answers Questions on Multimodal Inputs in Milliseconds without Generating Text",
+      "summary": "Google DeepMind released the Gemini Decisions API, which answers up to 1,000 yes/no, choice, and score questions per request about a shared multimodal input, returning calibrated probabilities. Google...",
+      "description": "Google DeepMind released the Gemini Decisions API, which answers up to 1,000 yes/no, choice, and score questions per request about a shared multimodal input, returning calibrated probabilities. Google reports 150–250 ms median latency and $0.10 per million input tokens. Early tests show choice questions can confidently misroute off-topic inputs unless a scope check or \"other\" option is added.",
+      "url": "https://www.infoq.com/news/2026/12/gemini-decisions-api/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "source": "InfoQ",
+      "category": "tooling",
+      "publishedAt": "2026-12-08T20:49:00.000Z",
+      "tags": [
+        "api"
+      ],
+      "score": 73,
+      "priority": "HIGH",
+      "reason": [
+        "release",
+        "recent"
+      ]
+    },
+    {
+      "id": "github-blog-03c2db5bfcdf675f",
+      "title": "Secure your repository in two minutes with gh secure",
+      "summary": "Meet gh secure, a free command line extension that turns on the core security settings for a public repository in one pass. The post Secure your repository in two minutes with gh secure appeared first...",
+      "description": "Meet gh secure, a free command line extension that turns on the core security settings for a public repository in one pass. The post Secure your repository in two minutes with gh secure appeared first on The GitHub Blog.",
+      "url": "https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure/",
+      "source": "GitHub Blog",
+      "category": "qa-practice",
+      "publishedAt": "2026-12-08T20:06:26.000Z",
+      "tags": [
+        "github",
+        "security"
+      ],
+      "score": 83,
+      "priority": "HIGH",
+      "reason": [
+        "security",
+        "recent"
+      ]
+    },
+    {
+      "id": "cloudflare-70b5f85577803d02",
+      "title": "Making sites using Cloudflare easier to find",
+      "summary": "Our pilot helped discover hundreds of millions of new pages using just 1% of our network. Now we're bringing the same benefit to every site using Cloudflare.",
+      "description": "Our pilot helped discover hundreds of millions of new pages using just 1% of our network. Now we're bringing the same benefit to every site using Cloudflare.",
+      "url": "https://blog.cloudflare.com/ai-discovery/",
+      "source": "Cloudflare",
+      "category": "engineering",
+      "publishedAt": "2026-12-08T19:06:08.000Z",
+      "tags": [],
       "score": 53,
+      "priority": "MEDIUM",
+      "reason": [
+        "recent"
+      ]
+    },
+    {
+      "id": "infoq-9367afa88899d900",
+      "title": "Google Extends AI Studio to Support Full-Stack, Firebase-Powered Android Apps",
+      "summary": "Google has enhanced its browser-based Android development environment, Google AI Studio, to enable generating production-ready Kotlin Android apps featuring data persistence, user authentication, and ...",
+      "description": "Google has enhanced its browser-based Android development environment, Google AI Studio, to enable generating production-ready Kotlin Android apps featuring data persistence, user authentication, and AI capabilities. Based on a user's prompt, the Google AI Studio build agent generates clean, idiomatic Kotlin code and configures the necessary Google services. By Sergio De Simone",
+      "url": "https://www.infoq.com/news/2026/12/google-ai-studio-full-stack-apps/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "source": "InfoQ",
+      "category": "engineering",
+      "publishedAt": "2026-12-08T19:00:00.000Z",
+      "tags": [
+        "ai"
+      ],
+      "score": 53,
+      "priority": "MEDIUM",
+      "reason": [
+        "recent"
+      ]
+    },
+    {
+      "id": "infoq-65c4e8df8c327e3d",
+      "title": "Google DeepMind Open-Sources CellGemma for Predicting Cell Responses",
+      "summary": "Google DeepMind has open-sourced CellGemma, a biological foundation model that predicts how a cell's gene expression changes after a drug, gene edit, immune signal, or clinical treatment. The weights ...",
+      "description": "Google DeepMind has open-sourced CellGemma, a biological foundation model that predicts how a cell's gene expression changes after a drug, gene edit, immune signal, or clinical treatment. The weights ship under Apache 2.0 on the Gemma 4 E4B architecture. Google DeepMind says the footprint is small enough for large virtual screens on a single workstation GPU, without a dedicated training cluster.",
+      "url": "https://www.infoq.com/news/2026/12/cellgemma-google-deepmind/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "source": "InfoQ",
+      "category": "ai",
+      "publishedAt": "2026-12-08T18:47:00.000Z",
+      "tags": [
+        "ai"
+      ],
+      "score": 53,
+      "priority": "MEDIUM",
+      "reason": [
+        "recent"
+      ]
+    },
+    {
+      "id": "test-guild-8814cb4f88ca5262",
+      "title": "AI Generated Tests Slowing Your CI? Why Deleting Them Is the Wrong Fix with Tommy Graves",
+      "summary": "About This Episode: Are your AI agents writing tests that catch nothing? This episode is sponsored by RWX. More teams [&hellip;]",
+      "description": "About This Episode: Are your AI agents writing tests that catch nothing? This episode is sponsored by RWX. More teams [&hellip;]",
+      "url": "https://testguild.com/podcast/a615-tommy/",
+      "source": "Test Guild",
+      "category": "ai",
+      "publishedAt": "2026-12-08T18:01:46.000Z",
+      "tags": [
+        "ai"
+      ],
+      "score": 73,
+      "priority": "HIGH",
+      "reason": [
+        "agent",
+        "recent"
+      ]
+    },
+    {
+      "id": "openai-ed1489c8631c87b3",
+      "title": "Scaling a coordinated response to critical vulnerabilities",
+      "summary": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.",
+      "description": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.",
+      "url": "https://openai.com/index/vulnerability-response-with-ai",
+      "source": "OpenAI",
+      "category": "test-automation",
+      "publishedAt": "2026-12-08T18:00:00.000Z",
+      "tags": [
+        "ai"
+      ],
+      "score": 53,
+      "priority": "MEDIUM",
+      "reason": [
+        "recent"
+      ]
+    },
+    {
+      "id": "pragmatic-engineer-988da494184f038d",
+      "title": "What’s a “software factory” anyway?",
+      "summary": "The term &#8220;software factory&#8221; is getting very popular &#8211; even though nobody&#8217;s building fully autonomous &#8220;factories&#8221;. Software factories were tried decades before: will...",
+      "description": "The term &#8220;software factory&#8221; is getting very popular &#8211; even though nobody&#8217;s building fully autonomous &#8220;factories&#8221;. Software factories were tried decades before: will things be different this time?",
+      "url": "https://newsletter.pragmaticengineer.com/p/what-is-a-software-factory",
+      "source": "Pragmatic Engineer",
+      "category": "engineering",
+      "publishedAt": "2026-12-08T16:59:28.000Z",
+      "tags": [],
+      "score": 63,
+      "priority": "MEDIUM",
+      "reason": [
+        "Pragmatic Engineer",
+        "recent"
+      ]
+    },
+    {
+      "id": "cypress-8cbdd9c0dcd07077",
+      "title": "Build effective systems with Cypress Cloud",
+      "summary": "Cypress Cloud now gives you what you need to automate around your test runs, from completing runs programmatically to re-running only the tests that failed last time. Learn eight small systems you can...",
+      "description": "Cypress Cloud now gives you what you need to automate around your test runs, from completing runs programmatically to re-running only the tests that failed last time. Learn eight small systems you can build on top of it, each with an example, a diagram, and links to the docs.",
+      "url": "https://www.cypress.io/blog/build-effective-systems-with-cypress-cloud/",
+      "source": "Cypress",
+      "category": "test-automation",
+      "publishedAt": "2026-12-08T15:17:00.000Z",
+      "tags": [
+        "cypress",
+        "ai"
+      ],
+      "score": 62,
+      "priority": "MEDIUM",
+      "reason": [
+        "Cypress",
+        "recent"
+      ]
+    },
+    {
+      "id": "infoq-1ccdb6b97b6813b8",
+      "title": "Amazon Releases Ergo, a 1.1T-Parameter Open-Weight Agentic Model",
+      "summary": "Amazon recently unveiled their open-weight agentic reasoning model Ergo. Ergo is a 1.1T parameter mixture-of-experts (MoE) model that outperforms other U.S. open-weight models on seven coding benchmar...",
+      "description": "Amazon recently unveiled their open-weight agentic reasoning model Ergo. Ergo is a 1.1T parameter mixture-of-experts (MoE) model that outperforms other U.S. open-weight models on seven coding benchmarks and beats all open-weight models on four. By Anthony Alford",
+      "url": "https://www.infoq.com/news/2026/12/amazon-ergo/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "source": "InfoQ",
+      "category": "ai",
+      "publishedAt": "2026-12-08T15:00:00.000Z",
+      "tags": [],
+      "score": 92,
+      "priority": "CRITICAL",
+      "reason": [
+        "agent",
+        "release",
+        "recent"
+      ]
+    },
+    {
+      "id": "kent-beck-504b7fa9bf7d6a1d",
+      "title": "Human Need: Flow",
+      "summary": "Attention comes in quanta:",
+      "description": "Attention comes in quanta:",
+      "url": "https://newsletter.kentbeck.com/p/human-need-flow",
+      "source": "Kent Beck",
+      "category": "engineering",
+      "publishedAt": "2026-12-08T14:02:14.000Z",
+      "tags": [],
+      "score": 62,
+      "priority": "MEDIUM",
+      "reason": [
+        "Kent Beck",
+        "recent"
+      ]
+    },
+    {
+      "id": "infoq-683266cca38ac10f",
+      "title": "OpenAI Builds AI-Powered Performance Factory to Keep ChatGPT Running Fast",
+      "summary": "OpenAI has developed an autonomous performance engineering system that uses Codex agents to investigate and help resolve performance regressions across ChatGPT. By Craig Risi",
+      "description": "OpenAI has developed an autonomous performance engineering system that uses Codex agents to investigate and help resolve performance regressions across ChatGPT. By Craig Risi",
+      "url": "https://www.infoq.com/news/2026/12/openai-performance-factory/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "source": "InfoQ",
+      "category": "engineering",
+      "publishedAt": "2026-12-08T12:00:00.000Z",
+      "tags": [
+        "performance",
+        "ai"
+      ],
+      "score": 72,
+      "priority": "HIGH",
+      "reason": [
+        "agent",
+        "recent"
+      ]
+    },
+    {
+      "id": "ministry-of-testing-251d77896fc3d99e",
+      "title": "How does a machine offering duck food link back to QE?",
+      "summary": "I was at a park recently and spotted a machine offering duck food. Intrigued, I stopped to watch how people used it.They’d tap their cards, the machine would dispense the food, and then the realiza...",
+      "description": "I was at a park recently and spotted a machine offering duck food. Intrigued, I stopped to watch how people used it.They’d tap their cards, the machine would dispense the food, and then the realiza...",
+      "url": "https://www.ministryoftesting.com/moments/how-does-a-machine-offering-duck-food-link-back-to-qe",
+      "source": "Ministry of Testing",
+      "category": "test-automation",
+      "publishedAt": "2026-12-08T11:12:38.000Z",
+      "tags": [],
+      "score": 57,
+      "priority": "MEDIUM",
+      "reason": [
+        "Ministry of Testing",
+        "recent"
+      ]
+    },
+    {
+      "id": "infoq-8100eaed71a12ca5",
+      "title": "Article Series: Engineering on Shifting Ground: Building Dependable AI Systems",
+      "summary": "This series presents QCon AI Engineering capstone projects on building dependable AI systems despite variable outputs and changing models. Three articles cover adverse drug event extraction, suspiciou...",
+      "description": "This series presents QCon AI Engineering capstone projects on building dependable AI systems despite variable outputs and changing models. Three articles cover adverse drug event extraction, suspicious activity report drafting, and Form I-9 reviews. They address reliability checks, evidence grounding, release gates, human review, and tamper-evident decision records. By Hien Luu",
+      "url": "https://www.infoq.com/articles/engineering-shifting-ground-article-series/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "source": "InfoQ",
+      "category": "engineering",
+      "publishedAt": "2026-12-08T10:00:00.000Z",
+      "tags": [
+        "ai"
+      ],
+      "score": 51,
+      "priority": "MEDIUM",
+      "reason": [
+        "recent"
+      ]
+    },
+    {
+      "id": "infoq-d3d50fa0f9aeac3e",
+      "title": "Article: Dependable Decisions from Probabilistic Components: Distributional Guarantees and Sealed Decision Manifests",
+      "summary": "Probabilistic AI models break traditional deterministic contracts - repeating the same input can yield different outcomes, making bugs irreproducible. This architectural blueprint shows engineering le...",
+      "description": "Probabilistic AI models break traditional deterministic contracts - repeating the same input can yield different outcomes, making bugs irreproducible. This architectural blueprint shows engineering leaders how to wrap models in deterministic guardrails, enforce distributional guarantees, and emit content-addressed sealed decision manifests for auditable, EU AI Act-ready production workflows.",
+      "url": "https://www.infoq.com/articles/dependable-ai-sealed-decision-manifests/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "source": "InfoQ",
+      "category": "qa-practice",
+      "publishedAt": "2026-12-08T09:30:00.000Z",
+      "tags": [
+        "bug",
+        "ai"
+      ],
+      "score": 51,
+      "priority": "MEDIUM",
+      "reason": [
+        "recent"
+      ]
+    },
+    {
+      "id": "infoq-f8ed9c1a1b9c8ad3",
+      "title": "Amazon API Gateway Adds API Portal to Discover APIs and AI Endpoints",
+      "summary": "AWS has launched the API Portal in Amazon API Gateway, which builds an organization-wide inventory of APIs behind API Gateway, Application Load Balancer, and CloudFront and flags MCP, A2A, and LLM end...",
+      "description": "AWS has launched the API Portal in Amazon API Gateway, which builds an organization-wide inventory of APIs behind API Gateway, Application Load Balancer, and CloudFront and flags MCP, A2A, and LLM endpoints among them. New AWS WAF API Security and AI Security rule groups add protection for the endpoints it finds. By Steef-Jan Wiggers",
+      "url": "https://www.infoq.com/news/2026/12/aws-api-gateway-api-portal/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "source": "InfoQ",
+      "category": "ai",
+      "publishedAt": "2026-12-08T09:14:00.000Z",
+      "tags": [
+        "api",
+        "security",
+        "ai",
+        "llm"
+      ],
+      "score": 96,
+      "priority": "CRITICAL",
+      "reason": [
+        "mcp",
+        "llm",
+        "recent"
+      ]
+    },
+    {
+      "id": "openai-6e720a665ec56d08",
+      "title": "Perplexity builds and secures AI search with Codex and Daybreak",
+      "summary": "See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak.",
+      "description": "See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak.",
+      "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+      "source": "OpenAI",
+      "category": "ai",
+      "publishedAt": "2026-12-08T08:00:00.000Z",
+      "tags": [
+        "ai"
+      ],
+      "score": 51,
+      "priority": "MEDIUM",
+      "reason": [
+        "recent"
+      ]
+    },
+    {
+      "id": "openai-9d9823e93f22dcd6",
+      "title": "Millennium expands access to OpenAI models and expertise",
+      "summary": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams.",
+      "description": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams.",
+      "url": "https://openai.com/index/millennium-expands-openai-access",
+      "source": "OpenAI",
+      "category": "ai",
+      "publishedAt": "2026-12-08T05:00:00.000Z",
+      "tags": [
+        "ai"
+      ],
+      "score": 51,
       "priority": "MEDIUM",
       "reason": [
         "recent"
@@ -35,14 +413,14 @@
       "tags": [
         "github",
         "api",
+        "update",
         "feature",
         "ai"
       ],
-      "score": 73,
+      "score": 70,
       "priority": "HIGH",
       "reason": [
-        "release",
-        "recent"
+        "release"
       ]
     },
     {
@@ -59,11 +437,9 @@
         "bug",
         "ai"
       ],
-      "score": 53,
+      "score": 50,
       "priority": "MEDIUM",
-      "reason": [
-        "recent"
-      ]
+      "reason": []
     },
     {
       "id": "ministry-of-testing-dbd299b304030d23",
@@ -78,12 +454,11 @@
         "api",
         "ai"
       ],
-      "score": 77,
+      "score": 75,
       "priority": "HIGH",
       "reason": [
         "agent",
-        "Ministry of Testing",
-        "recent"
+        "Ministry of Testing"
       ]
     },
     {
@@ -96,18 +471,17 @@
       "category": "engineering",
       "publishedAt": "2026-12-07T17:28:04.000Z",
       "tags": [],
-      "score": 57,
+      "score": 55,
       "priority": "MEDIUM",
       "reason": [
-        "Ministry of Testing",
-        "recent"
+        "Ministry of Testing"
       ]
     },
     {
       "id": "netflix-techblog-33c35c98ec0cc5a8",
       "title": "To Catch an Uplift: Measuring the Impact of Ads on Netflix",
-      "summary": "By Colin Gray, Qianwei Shen, Yan YangOpening SceneThe Netflix Ads tier is a large and growing platform for advertisers, reaching over 250 million monthly active viewers worldwide as of mid-2026. Adver...",
-      "description": "By Colin Gray, Qianwei Shen, Yan YangOpening SceneThe Netflix Ads tier is a large and growing platform for advertisers, reaching over 250 million monthly active viewers worldwide as of mid-2026. Advertisers know that Netflix provides a unique opportunity to reach a diverse and engaged member base, but reach is not enough: they also want to accurately quantify the incremental impact of ads on...",
+      "summary": "By Colin Gray, Qianwei Shen, Yan YangOpening SceneThe Netflix ads tier is a large and growing platform for advertisers, reaching over 250 million monthly active viewers worldwide as of mid-2026. Adver...",
+      "description": "By Colin Gray, Qianwei Shen, Yan YangOpening SceneThe Netflix ads tier is a large and growing platform for advertisers, reaching over 250 million monthly active viewers worldwide as of mid-2026. Advertisers know that Netflix provides a unique opportunity to reach a diverse and engaged member base, but reach is not enough: they also want to accurately quantify the incremental impact of ads on...",
       "url": "https://netflixtechblog.com/to-catch-an-uplift-measuring-the-impact-of-ads-on-netflix-b5f3e838b56d?source=rss----2615bd06b42e---4",
       "source": "Netflix TechBlog",
       "category": "qa-practice",
@@ -120,11 +494,10 @@
         "bug",
         "ai"
       ],
-      "score": 62,
+      "score": 60,
       "priority": "MEDIUM",
       "reason": [
-        "Netflix",
-        "recent"
+        "Netflix"
       ]
     },
     {
@@ -140,11 +513,10 @@
         "github",
         "ai"
       ],
-      "score": 72,
+      "score": 70,
       "priority": "HIGH",
       "reason": [
-        "agent",
-        "recent"
+        "agent"
       ]
     },
     {
@@ -159,16 +531,15 @@
       "tags": [
         "ai"
       ],
-      "score": 57,
+      "score": 55,
       "priority": "MEDIUM",
       "reason": [
-        "Ministry of Testing",
-        "recent"
+        "Ministry of Testing"
       ]
     },
     {
       "id": "infoq-a6d45892eb3b8581",
-      "title": "Chrome 154 Introduces frame-sizing CSS Property, Replacing postMessage Hacks for Responsive Iframes",
+      "title": "Chrome 154 Introduces Frame-Sizing CSS Property, Replacing postMessage Hacks for Responsive Iframes",
       "summary": "Chrome 154 and Edge 154, stable since 22 September 2026, add native responsive iframes through a frame-sizing CSS property and an opt-in meta tag in the embedded page. Reviewers raised security concer...",
       "description": "Chrome 154 and Edge 154, stable since 22 September 2026, add native responsive iframes through a frame-sizing CSS property and an opt-in meta tag in the embedded page. Reviewers raised security concerns about unscoped opt-in and XSS. Firefox and Safari have not shipped support, so postMessage-based scripts remain necessary. By Daniel Curtis",
       "url": "https://www.infoq.com/news/2026/12/chrome-154-iframe/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
@@ -179,11 +550,10 @@
         "security",
         "ai"
       ],
-      "score": 82,
+      "score": 80,
       "priority": "HIGH",
       "reason": [
-        "security",
-        "recent"
+        "security"
       ]
     },
     {
@@ -198,11 +568,10 @@
       "tags": [
         "feature"
       ],
-      "score": 72,
+      "score": 70,
       "priority": "HIGH",
       "reason": [
-        "release",
-        "recent"
+        "release"
       ]
     },
     {
@@ -217,11 +586,10 @@
       "tags": [
         "ai"
       ],
-      "score": 57,
+      "score": 55,
       "priority": "MEDIUM",
       "reason": [
-        "Ministry of Testing",
-        "recent"
+        "Ministry of Testing"
       ]
     },
     {
@@ -237,12 +605,11 @@
         "ai",
         "llm"
       ],
-      "score": 87,
+      "score": 85,
       "priority": "HIGH",
       "reason": [
         "architecture",
-        "llm",
-        "recent"
+        "llm"
       ]
     },
     {
@@ -260,11 +627,9 @@
         "ai",
         "release"
       ],
-      "score": 51,
+      "score": 50,
       "priority": "MEDIUM",
-      "reason": [
-        "recent"
-      ]
+      "reason": []
     },
     {
       "id": "ministry-of-testing-1e02a1f39f67dbf8",
@@ -278,19 +643,18 @@
       "tags": [
         "testing"
       ],
-      "score": 81,
+      "score": 80,
       "priority": "HIGH",
       "reason": [
         "testing",
-        "Ministry of Testing",
-        "recent"
+        "Ministry of Testing"
       ]
     },
     {
       "id": "infoq-a69d0c0434fcbd84",
       "title": "Getting Heard When Reporting Bugs to Make an Impact",
       "summary": "A glucose app switched between mmol/L and mg/dL without showing the unit. The bug was closed as \"works as designed\", and a user then collapsed. A tester's bug is an opinion; works as designed is a fac...",
-      "description": "A glucose app switched between mmol/L and mg/dL without showing the unit. The bug was closed as \"works as designed\", and a user then collapsed. A tester's bug is an opinion; works as designed is a fact. A suggestion is putting things in writing and replacing severity scores with \"what's the worst outcome\" to be heard and make an impact. By Ben Linders",
+      "description": "A glucose app switched between mmol/L and mg/dL without showing the unit. The bug was closed as \"works as designed\", and a user then collapsed. A tester's bug is an opinion; works as designed is a fact. A suggestion means putting things in writing and replacing severity scores with \"what's the worst outcome\" to be heard and make an impact. By Ben Linders",
       "url": "https://www.infoq.com/news/2026/12/reporting-bugs-impact/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
       "source": "InfoQ",
       "category": "qa-practice",
@@ -298,11 +662,9 @@
       "tags": [
         "bug"
       ],
-      "score": 51,
+      "score": 50,
       "priority": "MEDIUM",
-      "reason": [
-        "recent"
-      ]
+      "reason": []
     },
     {
       "id": "storybook-releases-1db6a368221e677d",
@@ -316,11 +678,10 @@
       "tags": [
         "release"
       ],
-      "score": 71,
+      "score": 70,
       "priority": "HIGH",
       "reason": [
-        "qa",
-        "recent"
+        "qa"
       ]
     },
     {
@@ -335,11 +696,10 @@
       "tags": [
         "release"
       ],
-      "score": 71,
+      "score": 70,
       "priority": "HIGH",
       "reason": [
-        "qa",
-        "recent"
+        "qa"
       ]
     },
     {
@@ -357,11 +717,10 @@
         "database",
         "sql"
       ],
-      "score": 71,
+      "score": 70,
       "priority": "HIGH",
       "reason": [
-        "agent",
-        "recent"
+        "agent"
       ]
     },
     {
@@ -8682,38 +9041,6 @@
       "score": 50,
       "priority": "MEDIUM",
       "reason": []
-    },
-    {
-      "id": "openai-81209450b91a7acb",
-      "title": "How VistaPrint helps small businesses get the word out",
-      "summary": "Small business owners preparing for a launch or an event often know what they want to accomplish before they know what to print. VistaPrint uses ChatGPT Ads to show how products like signs and branded...",
-      "description": "Small business owners preparing for a launch or an event often know what they want to accomplish before they know what to print. VistaPrint uses ChatGPT Ads to show how products like signs and branded merchandise can help them get the word out.",
-      "url": "https://openai.com/ads/customers/vistaprint",
-      "source": "OpenAI",
-      "category": "ai",
-      "publishedAt": "2026-11-09T00:00:00.000Z",
-      "tags": [],
-      "score": 50,
-      "priority": "MEDIUM",
-      "reason": []
-    },
-    {
-      "id": "infoq-a79db40329ff0cce",
-      "title": "Entire's Git Forge Rethinks Git Collaboration for Coding Agents",
-      "summary": "Entire is a Git forge designed specifically for collaboration between human developers and AI coding agents. Its premise is that traditional software development infrastructure, particularly the pull ...",
-      "description": "Entire is a Git forge designed specifically for collaboration between human developers and AI coding agents. Its premise is that traditional software development infrastructure, particularly the pull request (PR) model, is not well suited to an environment where AI agents generate, review, and iterate on code at high speed. By Sergio De Simone",
-      "url": "https://www.infoq.com/news/2026/11/entire-git-forge-coding-agents/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "source": "InfoQ",
-      "category": "ai",
-      "publishedAt": "2026-11-08T11:00:00.000Z",
-      "tags": [
-        "ai"
-      ],
-      "score": 70,
-      "priority": "HIGH",
-      "reason": [
-        "agent"
-      ]
     }
   ]
 }
