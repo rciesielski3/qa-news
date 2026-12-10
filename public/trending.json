@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-09T04:23:54.604Z",
+  "generatedAt": "2026-12-10T08:39:17.678Z",
   "items": [
     {
       "id": "github-fb89575b05f0672d",
       "title": "pierridotite/mobile-agent-testers",
-      "summary": "20 AI testers on 20 different phones, in parallel, on GitHub's free runners: Claude Code agents on iOS Simulators and Android emulators that find broken flows, translation, layout and accessibility bugs",
-      "description": "20 AI testers on 20 different phones, in parallel, on GitHub's free runners: Claude Code agents on iOS Simulators and Android emulators that find broken flows, translation, layout and accessibility bugs",
+      "summary": "AI testers that use your mobile app like real users. 20 Claude Code agents on 20 iOS and Android phones, in parallel, on GitHub Actions. They report broken flows, translation, layout and accessibility bugs.",
+      "description": "AI testers that use your mobile app like real users. 20 Claude Code agents on 20 iOS and Android phones, in parallel, on GitHub Actions. They report broken flows, translation, layout and accessibility bugs.",
       "url": "https://github.com/pierridotite/mobile-agent-testers",
       "source": "GitHub",
       "category": "test-automation",
@@ -13,7 +13,7 @@
       "tags": [
         "test-automation"
       ],
-      "stars": 4104
+      "stars": 4242
     },
     {
       "id": "github-5b11b065ae3bb2e7",
@@ -27,7 +27,7 @@
       "tags": [
         "test-automation"
       ],
-      "stars": 153
+      "stars": 154
     },
     {
       "id": "github-e21c8f834274070f",
@@ -41,7 +41,7 @@
       "tags": [
         "test-automation"
       ],
-      "stars": 122
+      "stars": 140
     },
     {
       "id": "github-2388603d542f04fc",
@@ -55,7 +55,7 @@
       "tags": [
         "test-automation"
       ],
-      "stars": 121
+      "stars": 122
     },
     {
       "id": "github-068c4bcb386429ac",
@@ -69,7 +69,7 @@
       "tags": [
         "test-automation"
       ],
-      "stars": 84
+      "stars": 85
     },
     {
       "id": "github-3f7cd8b5b9dc6155",
@@ -97,7 +97,7 @@
       "tags": [
         "test-automation"
       ],
-      "stars": 73
+      "stars": 76
     },
     {
       "id": "github-9236adc70c65acec",
@@ -140,20 +140,6 @@
         "e2e-testing"
       ],
       "stars": 60
-    },
-    {
-      "id": "github-ebbeffe90ed5bf1f",
-      "title": "jwuthri-cloud/Tracely-ai",
-      "summary": "Trace-native CI/CD for AI agents: grade production traces, cluster failures, freeze them into replayable regression tests, and block PRs that regress. Self-hostable.",
-      "description": "Trace-native CI/CD for AI agents: grade production traces, cluster failures, freeze them into replayable regression tests, and block PRs that regress. Self-hostable.",
-      "url": "https://github.com/jwuthri-cloud/Tracely-ai",
-      "source": "GitHub",
-      "category": "ai",
-      "publishedAt": "2026-10-11T15:38:03Z",
-      "tags": [
-        "ai-testing"
-      ],
-      "stars": 843
     }
   ]
 }

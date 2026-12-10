@@ -1,28 +1,47 @@
 {
-  "date": "2026-12-09",
-  "updatedAt": "2026-12-09T04:23:52.389Z",
+  "date": "2026-12-10",
+  "updatedAt": "2026-12-10T08:39:15.048Z",
   "articles": [
     {
-      "id": "simon-willison-0fc82d38e312d9f8",
-      "title": "dbshare.town publishes SQLite databases via AT Protocol and Bluesky",
-      "summary": "dbshare.town by Alex Garcia is a neat new platform for sharing SQLite databases on top of Bluesky's AT Protocol distributed social network. AT Protocol is mostly used for social media posts, images, a...",
-      "description": "dbshare.town by Alex Garcia is a neat new platform for sharing SQLite databases on top of Bluesky's AT Protocol distributed social network. AT Protocol is mostly used for social media posts, images, and videos, but the underlying PDS (Personal Data Server) mechanism can host files of other types as well, and the protocol actively supports experimentation with different formats.",
-      "url": "https://simonwillison.net/2026/Dec/9/dbshare-town/",
-      "source": "Simon Willison",
-      "category": "tooling",
-      "publishedAt": "2026-12-09T04:01:29.000Z",
+      "id": "ministry-of-testing-673753f26b123eee",
+      "title": "Is Manual Testing Dead?",
+      "summary": "Manual Testing Is Not Dead. Its Value Is Changing.🔥Unpopular opinion: \"Is manual testing dead?\" is the wrong debate. Manual testing is changing. But most of the arguments focus on the wrong part o...",
+      "description": "Manual Testing Is Not Dead. Its Value Is Changing.🔥Unpopular opinion: \"Is manual testing dead?\" is the wrong debate. Manual testing is changing. But most of the arguments focus on the wrong part o...",
+      "url": "https://www.ministryoftesting.com/moments/is-manual-testing-dead",
+      "source": "Ministry of Testing",
+      "category": "qa-practice",
+      "publishedAt": "2026-12-10T06:48:34.000Z",
       "tags": [
-        "github",
-        "api",
-        "rest",
-        "database",
-        "sql",
-        "update",
+        "testing"
+      ],
+      "score": 84,
+      "priority": "HIGH",
+      "reason": [
+        "testing",
+        "Ministry of Testing",
+        "recent"
+      ]
+    },
+    {
+      "id": "ministry-of-testing-f975f16e6139482c",
+      "title": "Can you trust an AI testing agent?",
+      "summary": "Everyone reads the 6 failures from last night's run. Nobody reads the 412 passes. 👀 Honestly, that's where I'd look first. Failures are designed to grab your attention. Passes get a green tick and...",
+      "description": "Everyone reads the 6 failures from last night's run. Nobody reads the 412 passes. 👀 Honestly, that's where I'd look first. Failures are designed to grab your attention. Passes get a green tick and...",
+      "url": "https://www.ministryoftesting.com/moments/can-you-trust-an-ai-testing-agent",
+      "source": "Ministry of Testing",
+      "category": "ai",
+      "publishedAt": "2026-12-10T04:22:07.000Z",
+      "tags": [
+        "testing",
         "ai"
       ],
-      "score": 54,
-      "priority": "MEDIUM",
+      "score": 144,
+      "priority": "CRITICAL",
       "reason": [
+        "testing",
+        "agent",
+        "ai testing",
+        "Ministry of Testing",
         "recent"
       ]
     },
@@ -34,73 +53,50 @@
       "url": "https://github.com/SeleniumHQ/selenium/releases/tag/nightly",
       "source": "Selenium Releases",
       "category": "tooling",
-      "publishedAt": "2026-12-09T00:16:06.000Z",
+      "publishedAt": "2026-12-10T00:18:43.000Z",
       "tags": [
         "github",
         "api",
         "ai",
         "release"
       ],
-      "score": 54,
+      "score": 53,
       "priority": "MEDIUM",
       "reason": [
         "recent"
       ]
     },
     {
-      "id": "developsense-905e9476f7af4818",
-      "title": "The Pluralization Prybar",
-      "summary": "In the Rapid Software Testing namespace, James Bach and I have a little critical thinking heuristic that we call the Pluralization Prybar. It&#8217;s fairly simple: when you are reading, hearing, or t...",
-      "description": "In the Rapid Software Testing namespace, James Bach and I have a little critical thinking heuristic that we call the Pluralization Prybar. It&#8217;s fairly simple: when you are reading, hearing, or thinking of something expressed as one thing, consider plurals.",
-      "url": "https://developsense.com/blog/2026/12/the-pluralization-prybar",
-      "source": "DevelopSense",
-      "category": "qa-practice",
-      "publishedAt": "2026-12-08T21:21:36.000Z",
-      "tags": [
-        "testing",
-        "api",
-        "ai"
-      ],
-      "score": 78,
-      "priority": "HIGH",
+      "id": "ministry-of-testing-000c9111c7c1801a",
+      "title": "SDST 01 - Welcome to Software Development Sociologist in Test",
+      "summary": "Welcome to a new, hopefully long-running series on the intersection of Sociology and Software Development! What is Sociology?Sociology is the study of social systems - “human social life, grou...",
+      "description": "Welcome to a new, hopefully long-running series on the intersection of Sociology and Software Development! What is Sociology?Sociology is the study of social systems - “human social life, grou...",
+      "url": "https://www.ministryoftesting.com/moments/sdst-01-welcome-to-software-development-sociologist-in-test",
+      "source": "Ministry of Testing",
+      "category": "test-automation",
+      "publishedAt": "2026-12-09T20:58:43.000Z",
+      "tags": [],
+      "score": 58,
+      "priority": "MEDIUM",
       "reason": [
-        "testing",
+        "Ministry of Testing",
         "recent"
       ]
     },
     {
-      "id": "infoq-61ba9922d88a2d7a",
-      "title": "Gemini Decisions API Answers Questions on Multimodal Inputs in Milliseconds without Generating Text",
-      "summary": "Google DeepMind released the Gemini Decisions API, which answers up to 1,000 yes/no, choice, and score questions per request about a shared multimodal input, returning calibrated probabilities. Google...",
-      "description": "Google DeepMind released the Gemini Decisions API, which answers up to 1,000 yes/no, choice, and score questions per request about a shared multimodal input, returning calibrated probabilities. Google reports 150–250 ms median latency and $0.10 per million input tokens. Early tests show choice questions can confidently misroute off-topic inputs unless a scope check or \"other\" option is added.",
-      "url": "https://www.infoq.com/news/2026/12/gemini-decisions-api/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "source": "InfoQ",
-      "category": "tooling",
-      "publishedAt": "2026-12-08T20:49:00.000Z",
-      "tags": [
-        "api"
-      ],
-      "score": 73,
-      "priority": "HIGH",
-      "reason": [
-        "release",
-        "recent"
-      ]
-    },
-    {
-      "id": "github-blog-03c2db5bfcdf675f",
-      "title": "Secure your repository in two minutes with gh secure",
-      "summary": "Meet gh secure, a free command line extension that turns on the core security settings for a public repository in one pass. The post Secure your repository in two minutes with gh secure appeared first...",
-      "description": "Meet gh secure, a free command line extension that turns on the core security settings for a public repository in one pass. The post Secure your repository in two minutes with gh secure appeared first on The GitHub Blog.",
-      "url": "https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure/",
-      "source": "GitHub Blog",
+      "id": "cloudflare-a09bb12f9ff0c34f",
+      "title": "Open-sourcing the new security-audit skill: Built from the bugs we found and the ones we missed",
+      "summary": "Our open source security-audit skill has a new version. It finds bugs that other open source tools miss, runs on any modern frontier model, and is built from everything we’ve learned finding bugs at s...",
+      "description": "Our open source security-audit skill has a new version. It finds bugs that other open source tools miss, runs on any modern frontier model, and is built from everything we’ve learned finding bugs at scale.",
+      "url": "https://blog.cloudflare.com/new-security-audit-skill/",
+      "source": "Cloudflare",
       "category": "qa-practice",
-      "publishedAt": "2026-12-08T20:06:26.000Z",
+      "publishedAt": "2026-12-09T20:27:24.000Z",
       "tags": [
-        "github",
-        "security"
+        "security",
+        "bug"
       ],
-      "score": 83,
+      "score": 82,
       "priority": "HIGH",
       "reason": [
         "security",
@@ -108,91 +104,96 @@
       ]
     },
     {
-      "id": "cloudflare-70b5f85577803d02",
-      "title": "Making sites using Cloudflare easier to find",
-      "summary": "Our pilot helped discover hundreds of millions of new pages using just 1% of our network. Now we're bringing the same benefit to every site using Cloudflare.",
-      "description": "Our pilot helped discover hundreds of millions of new pages using just 1% of our network. Now we're bringing the same benefit to every site using Cloudflare.",
-      "url": "https://blog.cloudflare.com/ai-discovery/",
-      "source": "Cloudflare",
-      "category": "engineering",
-      "publishedAt": "2026-12-08T19:06:08.000Z",
-      "tags": [],
-      "score": 53,
+      "id": "github-blog-ecd6b38b3c564e5b",
+      "title": "Creative coding from algoraves to quantum computing",
+      "summary": "We sat down with computational artist and developer Char Stiles to discuss what it means to keep learning without limiting yourself. The post Creative coding from algoraves to quantum computing appear...",
+      "description": "We sat down with computational artist and developer Char Stiles to discuss what it means to keep learning without limiting yourself. The post Creative coding from algoraves to quantum computing appeared first on The GitHub Blog.",
+      "url": "https://blog.github.com/ai-and-ml/generative-ai/podcast-from-algoraves-to-quantum-computing/",
+      "source": "GitHub Blog",
+      "category": "ai",
+      "publishedAt": "2026-12-09T18:29:37.000Z",
+      "tags": [
+        "github",
+        "ai"
+      ],
+      "score": 52,
       "priority": "MEDIUM",
       "reason": [
         "recent"
       ]
     },
     {
-      "id": "infoq-9367afa88899d900",
-      "title": "Google Extends AI Studio to Support Full-Stack, Firebase-Powered Android Apps",
-      "summary": "Google has enhanced its browser-based Android development environment, Google AI Studio, to enable generating production-ready Kotlin Android apps featuring data persistence, user authentication, and ...",
-      "description": "Google has enhanced its browser-based Android development environment, Google AI Studio, to enable generating production-ready Kotlin Android apps featuring data persistence, user authentication, and AI capabilities. Based on a user's prompt, the Google AI Studio build agent generates clean, idiomatic Kotlin code and configures the necessary Google services. By Sergio De Simone",
-      "url": "https://www.infoq.com/news/2026/12/google-ai-studio-full-stack-apps/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "source": "InfoQ",
-      "category": "engineering",
-      "publishedAt": "2026-12-08T19:00:00.000Z",
+      "id": "openai-9aaa3714ce73d712",
+      "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+      "summary": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.",
+      "description": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.",
+      "url": "https://openai.com/index/violence-interventions-in-chatgpt",
+      "source": "OpenAI",
+      "category": "ai",
+      "publishedAt": "2026-12-09T18:00:00.000Z",
       "tags": [
         "ai"
       ],
-      "score": 53,
+      "score": 52,
       "priority": "MEDIUM",
       "reason": [
         "recent"
       ]
     },
     {
-      "id": "infoq-65c4e8df8c327e3d",
-      "title": "Google DeepMind Open-Sources CellGemma for Predicting Cell Responses",
-      "summary": "Google DeepMind has open-sourced CellGemma, a biological foundation model that predicts how a cell's gene expression changes after a drug, gene edit, immune signal, or clinical treatment. The weights ...",
-      "description": "Google DeepMind has open-sourced CellGemma, a biological foundation model that predicts how a cell's gene expression changes after a drug, gene edit, immune signal, or clinical treatment. The weights ship under Apache 2.0 on the Gemma 4 E4B architecture. Google DeepMind says the footprint is small enough for large virtual screens on a single workstation GPU, without a dedicated training cluster.",
-      "url": "https://www.infoq.com/news/2026/12/cellgemma-google-deepmind/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "id": "infoq-1d5cadce080aea9d",
+      "title": "Hugging Face Introduces Container Repos to Host OCI Images Alongside Models",
+      "summary": "Hugging Face has added Container Repos, an OCI registry at cr.hf.co that sits next to models on the Hub and uses Xet to deduplicate image layers at the chunk level. By Daniel Dominguez",
+      "description": "Hugging Face has added Container Repos, an OCI registry at cr.hf.co that sits next to models on the Hub and uses Xet to deduplicate image layers at the chunk level. By Daniel Dominguez",
+      "url": "https://www.infoq.com/news/2026/12/huggingface-container-repos/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
       "source": "InfoQ",
       "category": "ai",
-      "publishedAt": "2026-12-08T18:47:00.000Z",
+      "publishedAt": "2026-12-09T17:55:00.000Z",
       "tags": [
         "ai"
       ],
-      "score": 53,
+      "score": 52,
       "priority": "MEDIUM",
       "reason": [
         "recent"
       ]
     },
     {
-      "id": "test-guild-8814cb4f88ca5262",
-      "title": "AI Generated Tests Slowing Your CI? Why Deleting Them Is the Wrong Fix with Tommy Graves",
-      "summary": "About This Episode: Are your AI agents writing tests that catch nothing? This episode is sponsored by RWX. More teams [&hellip;]",
-      "description": "About This Episode: Are your AI agents writing tests that catch nothing? This episode is sponsored by RWX. More teams [&hellip;]",
-      "url": "https://testguild.com/podcast/a615-tommy/",
-      "source": "Test Guild",
-      "category": "ai",
-      "publishedAt": "2026-12-08T18:01:46.000Z",
+      "id": "github-blog-8c408ba7c6bff167",
+      "title": "12 years of the GitHub Security Bug Bounty program",
+      "summary": "2026 was a year of change for our bug bounty program. From our highest bounty ever to a restructured program built around the researchers we work with most, here's a look back at what we accomplished ...",
+      "description": "2026 was a year of change for our bug bounty program. From our highest bounty ever to a restructured program built around the researchers we work with most, here's a look back at what we accomplished together. The post 12 years of the GitHub Security Bug Bounty program appeared first on The GitHub Blog.",
+      "url": "https://blog.github.com/security/2026-12-10-12-years-of-the-github-security-bug-bounty-program/",
+      "source": "GitHub Blog",
+      "category": "qa-practice",
+      "publishedAt": "2026-12-09T17:01:50.000Z",
       "tags": [
-        "ai"
+        "github",
+        "rest",
+        "security",
+        "bug"
       ],
-      "score": 73,
+      "score": 82,
       "priority": "HIGH",
       "reason": [
-        "agent",
+        "security",
         "recent"
       ]
     },
     {
-      "id": "openai-ed1489c8631c87b3",
-      "title": "Scaling a coordinated response to critical vulnerabilities",
-      "summary": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.",
-      "description": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.",
-      "url": "https://openai.com/index/vulnerability-response-with-ai",
-      "source": "OpenAI",
-      "category": "test-automation",
-      "publishedAt": "2026-12-08T18:00:00.000Z",
-      "tags": [
-        "ai"
-      ],
-      "score": 53,
+      "id": "kent-beck-ff3300acaef3033b",
+      "title": "Separate Idea Generation from Evaluation",
+      "summary": "I referenced this one in my Human Needs post yesterday so wanted to send it out.",
+      "description": "I referenced this one in my Human Needs post yesterday so wanted to send it out.",
+      "url": "https://newsletter.kentbeck.com/p/separate-idea-generation-from-evaluation-5b9",
+      "source": "Kent Beck",
+      "category": "engineering",
+      "publishedAt": "2026-12-09T16:37:01.000Z",
+      "tags": [],
+      "score": 62,
       "priority": "MEDIUM",
       "reason": [
+        "Kent Beck",
         "recent"
       ]
     }
