@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T08:39:17.678Z",
+  "generatedAt": "2026-12-11T09:55:25.508Z",
   "items": [
     {
       "id": "github-fb89575b05f0672d",
@@ -13,21 +13,7 @@
       "tags": [
         "test-automation"
       ],
-      "stars": 4242
-    },
-    {
-      "id": "github-5b11b065ae3bb2e7",
-      "title": "Bil0000/Hill-Climb",
-      "summary": "Make your coding agent prove \"done\". Each change is kept only if a locked test or benchmark scores it better. Claude Code and Codex skill.",
-      "description": "Make your coding agent prove \"done\". Each change is kept only if a locked test or benchmark scores it better. Claude Code and Codex skill.",
-      "url": "https://github.com/Bil0000/Hill-Climb",
-      "source": "GitHub",
-      "category": "test-automation",
-      "publishedAt": "2026-11-02T20:15:32Z",
-      "tags": [
-        "test-automation"
-      ],
-      "stars": 154
+      "stars": 4324
     },
     {
       "id": "github-e21c8f834274070f",
@@ -41,7 +27,21 @@
       "tags": [
         "test-automation"
       ],
-      "stars": 140
+      "stars": 183
+    },
+    {
+      "id": "github-5b11b065ae3bb2e7",
+      "title": "Bil0000/Hill-Climb",
+      "summary": "Make your coding agent prove \"done\". Each change is kept only if a locked test or benchmark scores it better. Claude Code and Codex skill.",
+      "description": "Make your coding agent prove \"done\". Each change is kept only if a locked test or benchmark scores it better. Claude Code and Codex skill.",
+      "url": "https://github.com/Bil0000/Hill-Climb",
+      "source": "GitHub",
+      "category": "test-automation",
+      "publishedAt": "2026-11-02T20:15:32Z",
+      "tags": [
+        "test-automation"
+      ],
+      "stars": 155
     },
     {
       "id": "github-2388603d542f04fc",
@@ -83,7 +83,7 @@
       "tags": [
         "test-automation"
       ],
-      "stars": 81
+      "stars": 82
     },
     {
       "id": "github-48d333686134ab08",
