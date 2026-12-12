@@ -1,106 +1,60 @@
 {
-  "date": "2026-12-11",
-  "updatedAt": "2026-12-11T09:55:23.336Z",
+  "date": "2026-12-12",
+  "updatedAt": "2026-12-12T10:21:49.576Z",
   "sourcesScanned": 0,
   "storiesSelected": 10,
   "lede": "Daily brief highlighting news and release topics",
   "items": [
     {
-      "id": "infoq-7deb67f5c0ee57b1",
-      "title": "Article: Architecture as Code for the Agentic AI Era: Lessons from FINOS CALM",
-      "summary": "FINOS CALM treats software architecture as versioned JSON validated by JSON Schema and Spectral rules, instead of hand-drawn diagrams that go stale. This lets AI coding agents check changes against or...",
-      "description": "FINOS CALM treats software architecture as versioned JSON validated by JSON Schema and Spectral rules, instead of hand-drawn diagrams that go stale. This lets AI coding agents check changes against organizational patterns and controls. Current limitations include schema authoring effort, experimental tooling, and unresolved cross-repository reference conventions. By Akshar Prabhu Desai",
-      "url": "https://www.infoq.com/articles/architecture-as-code-finos-calm/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "id": "infoq-ea2b5ceaa707987c",
+      "title": "Cloudsmith Launches AI Skills Registry for Agent Skills Governance",
+      "summary": "At November KubeCon, Cloudsmith announced an AI Skills registry that hosts, caches, and governs agent skills and Claude plugins as versioned package types. The feature lets platform teams proxy truste...",
+      "description": "At November KubeCon, Cloudsmith announced an AI Skills registry that hosts, caches, and governs agent skills and Claude plugins as versioned package types. The feature lets platform teams proxy trusted GitHub repositories. By Claudio Masolo",
+      "url": "https://www.infoq.com/news/2026/12/cloudsmith-ai-skill-registry/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
       "source": "InfoQ",
       "category": "ai",
-      "publishedAt": "2026-12-11T09:00:00.000Z",
+      "publishedAt": "2026-12-12T09:30:00.000Z",
       "tags": [
+        "github",
+        "feature",
         "ai"
       ],
-      "score": 89,
+      "score": 74,
       "priority": "HIGH",
       "reason": [
         "agent",
-        "architecture",
         "recent"
       ]
     },
     {
-      "id": "selenium-releases-a16d302add79223c",
-      "title": "Nightly",
-      "summary": "Full Changelog: selenium-4.55.0...nightly",
-      "description": "Full Changelog: selenium-4.55.0...nightly",
-      "url": "https://github.com/SeleniumHQ/selenium/releases/tag/nightly",
-      "source": "Selenium Releases",
-      "category": "tooling",
-      "publishedAt": "2026-12-11T00:17:39.000Z",
-      "tags": [
-        "github",
-        "release"
-      ],
-      "score": 53,
-      "priority": "MEDIUM",
-      "reason": [
-        "recent"
-      ]
-    },
-    {
-      "id": "github-blog-21e50d90d7ee5b05",
-      "title": "Update on the May 2026 GitHub security incident",
-      "summary": "We have completed our review of this incident. In this post, we’re sharing the root cause, impact, and what we’re changing. The post Update on the May 2026 GitHub security incident appeared first on T...",
-      "description": "We have completed our review of this incident. In this post, we’re sharing the root cause, impact, and what we’re changing. The post Update on the May 2026 GitHub security incident appeared first on The GitHub Blog.",
-      "url": "https://blog.github.com/security/update-on-the-may-2026-github-security-incident/",
-      "source": "GitHub Blog",
-      "category": "qa-practice",
-      "publishedAt": "2026-12-10T22:01:44.000Z",
-      "tags": [
-        "github",
-        "security",
-        "update"
-      ],
-      "score": 103,
-      "priority": "CRITICAL",
-      "reason": [
-        "security",
-        "incident",
-        "recent"
-      ]
-    },
-    {
-      "id": "playwright-a79ed26202f0e707",
-      "title": "v1.66.0",
-      "summary": "🔁 More control over retries testConfig.retries, testProject.retries and the retries option of test.describe.configure() now accept a list of rules that set the number of retries based on the error me...",
-      "description": "🔁 More control over retries testConfig.retries, testProject.retries and the retries option of test.describe.configure() now accept a list of rules that set the number of retries based on the error message.",
-      "url": "https://github.com/microsoft/playwright/releases/tag/v1.66.0",
-      "source": "Playwright",
-      "category": "tooling",
-      "publishedAt": "2026-12-10T20:33:27.000Z",
-      "tags": [
-        "playwright",
-        "api",
-        "update",
-        "bug",
-        "ai",
-        "release"
-      ],
-      "score": 62,
-      "priority": "MEDIUM",
-      "reason": [
-        "Playwright",
-        "recent"
-      ]
-    },
-    {
-      "id": "infoq-ee0460520beda40b",
-      "title": "LinkedIn Runs Self-Managed Kubernetes Across 500,000 Bare-Metal Servers",
-      "summary": "LinkedIn has described its self-managed Kubernetes platform across more than 500,000 bare-metal servers. Its workload-aware maintenance protocol coordinates node disruption with application availabili...",
-      "description": "LinkedIn has described its self-managed Kubernetes platform across more than 500,000 bare-metal servers. Its workload-aware maintenance protocol coordinates node disruption with application availability. By Mark Silvester",
-      "url": "https://www.infoq.com/news/2026/12/linkedin-kubernetes-bare-metal/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "id": "infoq-d2c2d38a5d507ea4",
+      "title": "AWS Launches Elastic Load Balancing for Envoy with Managed Patching and Nitro Isolation",
+      "summary": "AWS has made Elastic Load Balancing for Envoy generally available, a load balancer type that runs open-source Envoy on dedicated Nitro-isolated instances in the customer's VPC. Teams keep their Envoy ...",
+      "description": "AWS has made Elastic Load Balancing for Envoy generally available, a load balancer type that runs open-source Envoy on dedicated Nitro-isolated instances in the customer's VPC. Teams keep their Envoy configuration, extensions, and xDS control planes, while AWS handles scaling, patching, and release qualification. By Steef-Jan Wiggers",
+      "url": "https://www.infoq.com/news/2026/12/elb-envoy-generally-available/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
       "source": "InfoQ",
       "category": "ai",
-      "publishedAt": "2026-12-10T20:10:00.000Z",
+      "publishedAt": "2026-12-12T07:54:00.000Z",
       "tags": [
-        "kubernetes",
+        "ai"
+      ],
+      "score": 54,
+      "priority": "MEDIUM",
+      "reason": [
+        "recent"
+      ]
+    },
+    {
+      "id": "infoq-8c0903959544a8f0",
+      "title": "C++26 Draft Reopened Over Contracts Objections, Now Finalized Again",
+      "summary": "For the first time in C++ history, the C++ 26 draft, finalized last March, lost the national-body ballot and was sent back to theISO committee for further review. Most objections were centered on Cont...",
+      "description": "For the first time in C++ history, the C++ 26 draft, finalized last March, lost the national-body ballot and was sent back to theISO committee for further review. Most objections were centered on Contracts, which former C++ ISO committee chair Herb Sutter describes as \"the most controversial feature in C++26\". By Sergio De Simone",
+      "url": "https://www.infoq.com/news/2026/12/cpp-26-contracts-objections/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "source": "InfoQ",
+      "category": "ai",
+      "publishedAt": "2026-12-11T22:00:00.000Z",
+      "tags": [
+        "feature",
         "ai"
       ],
       "score": 52,
@@ -110,20 +64,22 @@
       ]
     },
     {
-      "id": "selenium-releases-b57f952e84a1ba1f",
-      "title": "Selenium 4.55.0",
-      "summary": "Detailed Changelogs by Component Java | Python | DotNet | Ruby | JavaScript What's Changed [rb] track the current window in the BiDi bridge so navigation skips the window handle round trip by @titusfo...",
-      "description": "Detailed Changelogs by Component Java | Python | DotNet | Ruby | JavaScript What's Changed [rb] track the current window in the BiDi bridge so navigation skips the window handle round trip by @titusfortner in #18374 [rb] generate memoized BiDi domain accessors and include them in the bridge by @titusfortner in #18376 [rb] move the BiDi command overrides out of BiDiBridge into a BiDiCommands...",
-      "url": "https://github.com/SeleniumHQ/selenium/releases/tag/selenium-4.55.0",
-      "source": "Selenium Releases",
+      "id": "storybook-releases-6297a832589f2f7c",
+      "title": "v11.1.0-alpha.1",
+      "summary": "11.1.0-alpha.1 Addon A11y: Always pre-bundle axe-core on Vite - #37950, thanks @ndelangen! Addon Docs: Hide the Stories block when only one story is shown - #37464, thanks @ndelangen! Addon Vitest: Re...",
+      "description": "11.1.0-alpha.1 Addon A11y: Always pre-bundle axe-core on Vite - #37950, thanks @ndelangen! Addon Docs: Hide the Stories block when only one story is shown - #37464, thanks @ndelangen! Addon Vitest: Read the framework from main without evaluating it - #38078, thanks @JReinhold! Addon Vitest: Reset the cursor once per page instead of before every story - #37951, thanks @ndelangen!",
+      "url": "https://github.com/storybookjs/storybook/releases/tag/v11.1.0-alpha.1",
+      "source": "Storybook Releases",
       "category": "tooling",
-      "publishedAt": "2026-12-10T18:50:20.000Z",
+      "publishedAt": "2026-12-11T21:31:56.000Z",
       "tags": [
-        "javascript",
-        "python",
+        "typescript",
+        "react",
+        "vitest",
         "github",
         "api",
         "rest",
+        "update",
         "ai",
         "release"
       ],
@@ -134,71 +90,113 @@
       ]
     },
     {
-      "id": "infoq-73f8c21754e6c493",
-      "title": "Anthropic Urges Developers to Strip Outdated Structure from Agent Harnesses",
-      "summary": "Anthropic has released \"Unhobbling Agent Harnesses,\". It argues that agent harnesses should eliminate the structure needed by older Claude models, as frontier models can now check their work and handl...",
-      "description": "Anthropic has released \"Unhobbling Agent Harnesses,\". It argues that agent harnesses should eliminate the structure needed by older Claude models, as frontier models can now check their work and handle longer tasks. The post highlights anti-patterns that increase costs without improving accuracy and includes matching prompt-audit and harness-audit commands for Claude Code. By Robert Krzaczyński",
-      "url": "https://www.infoq.com/news/2026/12/anthropic-agent-harnesses/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "source": "InfoQ",
-      "category": "ai",
-      "publishedAt": "2026-12-10T17:59:00.000Z",
-      "tags": [],
-      "score": 92,
-      "priority": "CRITICAL",
-      "reason": [
-        "agent",
-        "release",
-        "recent"
-      ]
-    },
-    {
-      "id": "pragmatic-engineer-19a48f0627d1a4ac",
-      "title": "The Pulse: Anthropic & Microsoft teaming up to stop capable open models?",
-      "summary": "Open models pose a threat to the business models of leading closed AI companies, which are now lobbying for tough regulation. Also: software factory follow-up, and more",
-      "description": "Open models pose a threat to the business models of leading closed AI companies, which are now lobbying for tough regulation. Also: software factory follow-up, and more",
-      "url": "https://newsletter.pragmaticengineer.com/p/the-pulse-anthropic-and-microsoft",
-      "source": "Pragmatic Engineer",
-      "category": "ai",
-      "publishedAt": "2026-12-10T17:36:16.000Z",
+      "id": "developsense-0c7ab28dadd9fe88",
+      "title": "Curioser and Curios",
+      "summary": "When we&#8217;re testing, we discover bugs, risks, issues, and curios. What&#8217;s a curio? You&#8217;ve probably just encountered one. I&#8217;m going to leave the answer unresolved for a bit. Bear ...",
+      "description": "When we&#8217;re testing, we discover bugs, risks, issues, and curios. What&#8217;s a curio? You&#8217;ve probably just encountered one. I&#8217;m going to leave the answer unresolved for a bit. Bear with me. What are we doing when we&#8217;re testing? Jerry Weinberg put it neatly: we&#8217;re gathering information with the intention of informing a decision. What kinds of information, though?",
+      "url": "https://developsense.com/blog/2026/12/curioser-and-curios",
+      "source": "DevelopSense",
+      "category": "qa-practice",
+      "publishedAt": "2026-12-11T20:04:31.000Z",
       "tags": [
-        "ai"
+        "testing",
+        "api",
+        "bug"
       ],
-      "score": 62,
-      "priority": "MEDIUM",
+      "score": 77,
+      "priority": "HIGH",
       "reason": [
-        "Pragmatic Engineer",
+        "testing",
         "recent"
       ]
     },
     {
-      "id": "cypress-33db2916391b0d13",
-      "title": "Cypress Ambassador Spotlight: Roland Golla",
-      "summary": "The Ambassador Spotlight series puts the Cypress community's most generous members in the spotlight. Cypress Ambassadors are testers, developers, and educators who help others write better tests, whet...",
-      "description": "The Ambassador Spotlight series puts the Cypress community's most generous members in the spotlight. Cypress Ambassadors are testers, developers, and educators who help others write better tests, whether on a conference stage, in a video tutorial or in a reply on the Cypress Discord. Each spotlight asks the same questions, and every Ambassador answers them differently.",
-      "url": "https://www.cypress.io/blog/cypress-ambassador-spotlight-roland-golla/",
-      "source": "Cypress",
-      "category": "test-automation",
-      "publishedAt": "2026-12-10T17:12:41.000Z",
-      "tags": [
-        "cypress",
-        "feature"
-      ],
-      "score": 62,
-      "priority": "MEDIUM",
-      "reason": [
-        "Cypress",
-        "recent"
-      ]
-    },
-    {
-      "id": "openai-41662e5aecd5b067",
-      "title": "Investing in San Francisco",
-      "summary": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground.",
-      "description": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground.",
-      "url": "https://openai.com/index/investing-in-san-francisco-housing",
+      "id": "openai-c530ccf1893932c2",
+      "title": "Introducing GPT‑6.3 Astra",
+      "summary": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
+      "description": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra",
       "source": "OpenAI",
       "category": "ai",
-      "publishedAt": "2026-12-10T15:00:00.000Z",
+      "publishedAt": "2026-12-11T19:00:00.000Z",
+      "tags": [],
+      "score": 52,
+      "priority": "MEDIUM",
+      "reason": [
+        "recent"
+      ]
+    },
+    {
+      "id": "ministry-of-testing-e9d4dd78978e1983",
+      "title": "Nadja Schulz MoTaverse Quacked 2026",
+      "summary": "This makes me want to write up my last year so badly! However, I have to focus on other things right now, so hope to catch up soon!❤️❤️❤️",
+      "description": "This makes me want to write up my last year so badly! However, I have to focus on other things right now, so hope to catch up soon!❤️❤️❤️",
+      "url": "https://www.ministryoftesting.com/moments/nadja-schulz-motaverse-quacked-2026",
+      "source": "Ministry of Testing",
+      "category": "engineering",
+      "publishedAt": "2026-12-11T17:25:50.000Z",
+      "tags": [],
+      "score": 57,
+      "priority": "MEDIUM",
+      "reason": [
+        "Ministry of Testing",
+        "recent"
+      ]
+    },
+    {
+      "id": "ministry-of-testing-7a2332c895a7a18d",
+      "title": "The imposter syndrome label and the hold it has on us can go in the bin",
+      "summary": "Putting something in the bin means to bannish it, to get rid, and to say goodbye. I shared the following during the This Week In Quality In the Bin special, co-hosted with the brilliant Clare...",
+      "description": "Putting something in the bin means to bannish it, to get rid, and to say goodbye. I shared the following during the This Week In Quality In the Bin special, co-hosted with the brilliant Clare...",
+      "url": "https://www.ministryoftesting.com/moments/the-imposter-syndrome-label-and-the-hold-it-has-on-us-can-go-in-the-bin",
+      "source": "Ministry of Testing",
+      "category": "engineering",
+      "publishedAt": "2026-12-11T17:25:04.000Z",
+      "tags": [],
+      "score": 57,
+      "priority": "MEDIUM",
+      "reason": [
+        "Ministry of Testing",
+        "recent"
+      ]
+    },
+    {
+      "id": "netflix-techblog-4d5ffe094bf6ab8a",
+      "title": "Inference in Netflix’s Model Serving: From Classical ML to LLMs",
+      "summary": "How inference evolved from in-process execution to a unified service built on Triton and the Open Inference ProtocolBy Rajat Shah, Fan Yang, Daneo ZhangHistorically, running a model at Netflix looked ...",
+      "description": "How inference evolved from in-process execution to a unified service built on Triton and the Open Inference ProtocolBy Rajat Shah, Fan Yang, Daneo ZhangHistorically, running a model at Netflix looked like a function call. The inference step, which executes the trained model, ran in the same JVM environment as the rest of the model serving workflow, and for a long time, that kept things simple.",
+      "url": "https://netflixtechblog.com/inference-in-netflixs-model-serving-from-classical-ml-to-llms-28ba6b9b08f1?source=rss----2615bd06b42e---4",
+      "source": "Netflix TechBlog",
+      "category": "ai",
+      "publishedAt": "2026-12-11T17:01:03.000Z",
+      "tags": [
+        "python",
+        "testing",
+        "api",
+        "rest",
+        "performance",
+        "update",
+        "feature",
+        "ai",
+        "llm"
+      ],
+      "score": 82,
+      "priority": "HIGH",
+      "reason": [
+        "llm",
+        "Netflix",
+        "recent"
+      ]
+    },
+    {
+      "id": "infoq-5af6eed660cfd04e",
+      "title": "Canva Adds Adaptive Backpressure to Queue Workers to Limit Dependency Overload",
+      "summary": "Canva introduced Worker Backpressure, which adjusts queue worker concurrency based on processing failures. Integrated into its shared queue library, it reduces pressure on unhealthy dependencies witho...",
+      "description": "Canva introduced Worker Backpressure, which adjusts queue worker concurrency based on processing failures. Integrated into its shared queue library, it reduces pressure on unhealthy dependencies without an external coordinator. During a 32.5-hour sustained overload, workers completed 63.3 million messages while 1.8 million processing attempts failed, with just 22 reaching the Dead Letter Queue.",
+      "url": "https://www.infoq.com/news/2026/12/canva-worker-backpressure/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "source": "InfoQ",
+      "category": "tooling",
+      "publishedAt": "2026-12-11T16:19:00.000Z",
       "tags": [
         "ai"
       ],
