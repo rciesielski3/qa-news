@@ -1,7 +1,98 @@
 {
-  "date": "2026-12-12",
-  "updatedAt": "2026-12-12T10:21:50.485Z",
+  "date": "2026-12-13",
+  "updatedAt": "2026-12-13T08:15:57.753Z",
   "items": [
+    {
+      "id": "infoq-963e9c0b65eb0de9",
+      "title": "Amazon CloudFront Saw a 4x Traffic Surge During GTA VI Launch",
+      "summary": "AWS recently reported that CloudFront delivered significant portions of the 200+ GB Grand Theft Auto VI download, peaking at 122 Tbps of game downloads plus video traffic on Twitch and Amazon IVS. Clo...",
+      "description": "AWS recently reported that CloudFront delivered significant portions of the 200+ GB Grand Theft Auto VI download, peaking at 122 Tbps of game downloads plus video traffic on Twitch and Amazon IVS. CloudFront download traffic peaked at 4.1 times its normal daily maximum, with cache hit ratios of 98.4% at edge locations and 99.5% within ISP networks. By Renato Losio",
+      "url": "https://www.infoq.com/news/2026/12/cloudfront-gta-vi-launch/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "source": "InfoQ",
+      "category": "ai",
+      "publishedAt": "2026-12-13T06:31:00.000Z",
+      "tags": [
+        "ai"
+      ],
+      "score": 54,
+      "priority": "MEDIUM",
+      "reason": [
+        "recent"
+      ]
+    },
+    {
+      "id": "ministry-of-testing-15e0532b8b36e5b4",
+      "title": "The Fantastical Foods of Software Testing",
+      "summary": "Note: this is a recreation of a 10-minute talk I gave years ago. Every fantastical shape is a real example I half-remember someone discussing in earnest (some of which are actual tech posts that ex...",
+      "description": "Note: this is a recreation of a 10-minute talk I gave years ago. Every fantastical shape is a real example I half-remember someone discussing in earnest (some of which are actual tech posts that ex...",
+      "url": "https://www.ministryoftesting.com/moments/the-fantastical-foods-of-software-testing",
+      "source": "Ministry of Testing",
+      "category": "qa-practice",
+      "publishedAt": "2026-12-12T21:55:49.000Z",
+      "tags": [
+        "testing"
+      ],
+      "score": 83,
+      "priority": "HIGH",
+      "reason": [
+        "testing",
+        "Ministry of Testing",
+        "recent"
+      ]
+    },
+    {
+      "id": "ministry-of-testing-3eb7d183fc80bcdf",
+      "title": "9 years in MoTaverse - Paveen Khan MoTaverse Quacked",
+      "summary": "Wow, 9 years in the MoTaverse! 🎉 I've really enjoyed being an ambassador this year. It's given me opportunities to contribute in different ways, but I've also gained so much from attending events, .....",
+      "description": "Wow, 9 years in the MoTaverse! 🎉 I've really enjoyed being an ambassador this year. It's given me opportunities to contribute in different ways, but I've also gained so much from attending events, ...",
+      "url": "https://www.ministryoftesting.com/moments/9-years-in-motaverse-paveen-khan-motaverse-quacked",
+      "source": "Ministry of Testing",
+      "category": "ai",
+      "publishedAt": "2026-12-12T18:32:36.000Z",
+      "tags": [
+        "ai"
+      ],
+      "score": 57,
+      "priority": "MEDIUM",
+      "reason": [
+        "Ministry of Testing",
+        "recent"
+      ]
+    },
+    {
+      "id": "ministry-of-testing-3a57ad9c335d0f12",
+      "title": "8 years in the MOTAVERSE - Aj Wilson finally QUACKED!",
+      "summary": "One thing I've learned throughout my career is that great technology outcomes rarely come from technology alone. They come from strong engineering cultures, people who challenge conventional thinki...",
+      "description": "One thing I've learned throughout my career is that great technology outcomes rarely come from technology alone. They come from strong engineering cultures, people who challenge conventional thinki...",
+      "url": "https://www.ministryoftesting.com/moments/8-years-in-the-motaverse-aj-wilson-finally-quacked",
+      "source": "Ministry of Testing",
+      "category": "engineering",
+      "publishedAt": "2026-12-12T11:50:33.000Z",
+      "tags": [],
+      "score": 56,
+      "priority": "MEDIUM",
+      "reason": [
+        "Ministry of Testing",
+        "recent"
+      ]
+    },
+    {
+      "id": "ministry-of-testing-3940dc1f5c69488f",
+      "title": "Ujjwal Kumar Singh MoTaverse Quacked ",
+      "summary": "2026 at the MoTaverse was not about just learning, but also sharing. When the year started, I wanted to be more than just a passive observer. I tried so many new things this year from stepping in a...",
+      "description": "2026 at the MoTaverse was not about just learning, but also sharing. When the year started, I wanted to be more than just a passive observer. I tried so many new things this year from stepping in a...",
+      "url": "https://www.ministryoftesting.com/moments/ujjwal-kumar-singh-motaverse-quacked",
+      "source": "Ministry of Testing",
+      "category": "engineering",
+      "publishedAt": "2026-12-12T11:33:40.000Z",
+      "tags": [],
+      "score": 56,
+      "priority": "MEDIUM",
+      "reason": [
+        "Ministry of Testing",
+        "recent"
+      ]
+    },
     {
       "id": "infoq-ea2b5ceaa707987c",
       "title": "Cloudsmith Launches AI Skills Registry for Agent Skills Governance",
@@ -16,7 +107,7 @@
         "feature",
         "ai"
       ],
-      "score": 74,
+      "score": 71,
       "priority": "HIGH",
       "reason": [
         "agent",
@@ -35,11 +126,9 @@
       "tags": [
         "ai"
       ],
-      "score": 54,
+      "score": 50,
       "priority": "MEDIUM",
-      "reason": [
-        "recent"
-      ]
+      "reason": []
     },
     {
       "id": "infoq-8c0903959544a8f0",
@@ -54,11 +143,9 @@
         "feature",
         "ai"
       ],
-      "score": 52,
+      "score": 50,
       "priority": "MEDIUM",
-      "reason": [
-        "recent"
-      ]
+      "reason": []
     },
     {
       "id": "storybook-releases-6297a832589f2f7c",
@@ -80,11 +167,9 @@
         "ai",
         "release"
       ],
-      "score": 52,
+      "score": 50,
       "priority": "MEDIUM",
-      "reason": [
-        "recent"
-      ]
+      "reason": []
     },
     {
       "id": "developsense-0c7ab28dadd9fe88",
@@ -100,11 +185,10 @@
         "api",
         "bug"
       ],
-      "score": 77,
+      "score": 75,
       "priority": "HIGH",
       "reason": [
-        "testing",
-        "recent"
+        "testing"
       ]
     },
     {
@@ -117,11 +201,9 @@
       "category": "ai",
       "publishedAt": "2026-12-11T19:00:00.000Z",
       "tags": [],
-      "score": 52,
+      "score": 50,
       "priority": "MEDIUM",
-      "reason": [
-        "recent"
-      ]
+      "reason": []
     },
     {
       "id": "ministry-of-testing-e9d4dd78978e1983",
@@ -133,11 +215,10 @@
       "category": "engineering",
       "publishedAt": "2026-12-11T17:25:50.000Z",
       "tags": [],
-      "score": 57,
+      "score": 55,
       "priority": "MEDIUM",
       "reason": [
-        "Ministry of Testing",
-        "recent"
+        "Ministry of Testing"
       ]
     },
     {
@@ -150,11 +231,10 @@
       "category": "engineering",
       "publishedAt": "2026-12-11T17:25:04.000Z",
       "tags": [],
-      "score": 57,
+      "score": 55,
       "priority": "MEDIUM",
       "reason": [
-        "Ministry of Testing",
-        "recent"
+        "Ministry of Testing"
       ]
     },
     {
@@ -177,12 +257,11 @@
         "ai",
         "llm"
       ],
-      "score": 82,
+      "score": 80,
       "priority": "HIGH",
       "reason": [
         "llm",
-        "Netflix",
-        "recent"
+        "Netflix"
       ]
     },
     {
@@ -197,11 +276,9 @@
       "tags": [
         "ai"
       ],
-      "score": 51,
+      "score": 50,
       "priority": "MEDIUM",
-      "reason": [
-        "recent"
-      ]
+      "reason": []
     },
     {
       "id": "infoq-cbbf72c64aa8a8c1",
@@ -215,11 +292,10 @@
       "tags": [
         "ai"
       ],
-      "score": 71,
+      "score": 70,
       "priority": "HIGH",
       "reason": [
-        "release",
-        "recent"
+        "release"
       ]
     },
     {
@@ -235,11 +311,10 @@
         "security",
         "ai"
       ],
-      "score": 76,
+      "score": 75,
       "priority": "HIGH",
       "reason": [
-        "migration",
-        "recent"
+        "migration"
       ]
     },
     {
@@ -254,12 +329,11 @@
       "tags": [
         "ai"
       ],
-      "score": 76,
+      "score": 75,
       "priority": "HIGH",
       "reason": [
         "agent",
-        "Ministry of Testing",
-        "recent"
+        "Ministry of Testing"
       ]
     },
     {
@@ -272,11 +346,10 @@
       "category": "engineering",
       "publishedAt": "2026-12-11T15:16:21.000Z",
       "tags": [],
-      "score": 56,
+      "score": 55,
       "priority": "MEDIUM",
       "reason": [
-        "Ministry of Testing",
-        "recent"
+        "Ministry of Testing"
       ]
     },
     {
@@ -294,11 +367,10 @@
         "ai",
         "release"
       ],
-      "score": 76,
+      "score": 75,
       "priority": "HIGH",
       "reason": [
-        "migration",
-        "recent"
+        "migration"
       ]
     },
     {
@@ -311,11 +383,9 @@
       "category": "engineering",
       "publishedAt": "2026-12-11T14:00:00.000Z",
       "tags": [],
-      "score": 51,
+      "score": 50,
       "priority": "MEDIUM",
-      "reason": [
-        "recent"
-      ]
+      "reason": []
     },
     {
       "id": "ministry-of-testing-41c9937b5703ec07",
@@ -348,14 +418,13 @@
         "security",
         "ai"
       ],
-      "score": 146,
+      "score": 145,
       "priority": "CRITICAL",
       "reason": [
         "automation",
         "security",
         "agent",
-        "release",
-        "recent"
+        "release"
       ]
     },
     {
@@ -8332,390 +8401,6 @@
       "score": 50,
       "priority": "MEDIUM",
       "reason": []
-    },
-    {
-      "id": "openai-a99dfdd20d85acbb",
-      "title": "Shield helps technicians hand off legacy portal work with OpenAI",
-      "summary": "Shield uses OpenAI to help IT technicians hand off work in legacy portals. Its Forge agents navigate systems so technicians can focus on issues needing their judgment.",
-      "description": "Shield uses OpenAI to help IT technicians hand off work in legacy portals. Its Forge agents navigate systems so technicians can focus on issues needing their judgment.",
-      "url": "https://openai.com/business/customer-stories/shield",
-      "source": "OpenAI",
-      "category": "ai",
-      "publishedAt": "2026-11-13T08:00:00.000Z",
-      "tags": [
-        "ai"
-      ],
-      "score": 70,
-      "priority": "HIGH",
-      "reason": [
-        "agent"
-      ]
-    },
-    {
-      "id": "infoq-57afc0ccb7cf2ce2",
-      "title": "Dropbox Shares How Its In-House Cookie Auditor Tests Consent Behaviour Across 200+ Web Surfaces",
-      "summary": "Dropbox engineers described a Playwright-based auditor that checks cookie consent behavior across more than 200 web surfaces. It runs three tests per page: US visitor, EU visitor, and Global Privacy C...",
-      "description": "Dropbox engineers described a Playwright-based auditor that checks cookie consent behavior across more than 200 web surfaces. It runs three tests per page: US visitor, EU visitor, and Global Privacy Control signal. Cookie rules are kept outside the code. A companion tool finds live URLs. Weekly reports separate likely violations from false positives. By Daniel Curtis",
-      "url": "https://www.infoq.com/news/2026/11/dropbox-cookie-auditor/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "source": "InfoQ",
-      "category": "test-automation",
-      "publishedAt": "2026-11-13T06:15:00.000Z",
-      "tags": [
-        "playwright"
-      ],
-      "score": 70,
-      "priority": "HIGH",
-      "reason": [
-        "playwright"
-      ]
-    },
-    {
-      "id": "ministry-of-testing-f16800660386e291",
-      "title": "A Proud Moment for ACCELQ: We’re on the Workday Marketplace!",
-      "summary": "",
-      "url": "https://www.ministryoftesting.com/moments/a-proud-moment-for-accelq-we-re-on-the-workday-marketplace",
-      "source": "Ministry of Testing",
-      "category": "engineering",
-      "publishedAt": "2026-11-13T06:05:20.000Z",
-      "tags": [],
-      "score": 50,
-      "priority": "MEDIUM",
-      "reason": []
-    },
-    {
-      "id": "github-blog-8bc9138e516754eb",
-      "title": "Build once, run on any agent: A practical guide to agent skills",
-      "summary": "Agent skills capture repeatable engineering work in files teams can review and reuse, while tools, project context, and permissions remain specific to the host that runs them. The post Build once, run...",
-      "description": "Agent skills capture repeatable engineering work in files teams can review and reuse, while tools, project context, and permissions remain specific to the host that runs them. The post Build once, run on any agent: A practical guide to agent skills appeared first on The GitHub Blog.",
-      "url": "https://github.blog/ai-and-ml/github-copilot/build-once-run-on-any-agent-a-practical-guide-to-agent-skills/",
-      "source": "GitHub Blog",
-      "category": "ai",
-      "publishedAt": "2026-11-12T22:54:52.000Z",
-      "tags": [
-        "github",
-        "ai"
-      ],
-      "score": 70,
-      "priority": "HIGH",
-      "reason": [
-        "agent"
-      ]
-    },
-    {
-      "id": "github-blog-c3441c4662617c17",
-      "title": "Build once, run on any agent: A practical guide to agent skills",
-      "summary": "Agent skills capture repeatable engineering work in files teams can review and reuse, while tools, project context, and permissions remain specific to the host that runs them. The post Build once, run...",
-      "description": "Agent skills capture repeatable engineering work in files teams can review and reuse, while tools, project context, and permissions remain specific to the host that runs them. The post Build once, run on any agent: A practical guide to agent skills appeared first on The GitHub Blog.",
-      "url": "https://blog.github.com/ai-and-ml/github-copilot/build-once-run-on-any-agent-a-practical-guide-to-agent-skills/",
-      "source": "GitHub Blog",
-      "category": "ai",
-      "publishedAt": "2026-11-12T22:54:52.000Z",
-      "tags": [
-        "github",
-        "ai"
-      ],
-      "score": 70,
-      "priority": "HIGH",
-      "reason": [
-        "agent"
-      ]
-    },
-    {
-      "id": "cypress-a0eb65c9ecedca25",
-      "title": "Multi-tab testing in Cypress: @cypress/puppeteer 1.0 is generally available",
-      "summary": "Cypress runs each test in one tab, so flows that open a new tab or popup have been hard to test. @cypress/puppeteer 1.0 is now generally available, with a stable API, Puppeteer v24, and a new multi-ta...",
-      "description": "Cypress runs each test in one tab, so flows that open a new tab or popup have been hard to test. @cypress/puppeteer 1.0 is now generally available, with a stable API, Puppeteer v24, and a new multi-tab testing guide. See what changed and how to upgrade from 0.1.x.",
-      "url": "https://www.cypress.io/blog/cypress-puppeteer-ga/",
-      "source": "Cypress",
-      "category": "test-automation",
-      "publishedAt": "2026-11-12T20:55:15.000Z",
-      "tags": [
-        "testing",
-        "cypress",
-        "api",
-        "ai"
-      ],
-      "score": 85,
-      "priority": "HIGH",
-      "reason": [
-        "testing",
-        "Cypress"
-      ]
-    },
-    {
-      "id": "openai-67672a694e389b29",
-      "title": "How Amplitude ships product improvements in 1–2 days with OpenAI",
-      "summary": "Built primarily on OpenAI models, Amplitude’s proactive product agent, Wave, identifies what to build, helps teams ship changes with coding agents, and measures the impact.",
-      "description": "Built primarily on OpenAI models, Amplitude’s proactive product agent, Wave, identifies what to build, helps teams ship changes with coding agents, and measures the impact.",
-      "url": "https://openai.com/business/customer-stories/amplitude",
-      "source": "OpenAI",
-      "category": "ai",
-      "publishedAt": "2026-11-12T20:00:00.000Z",
-      "tags": [
-        "ai"
-      ],
-      "score": 70,
-      "priority": "HIGH",
-      "reason": [
-        "agent"
-      ]
-    },
-    {
-      "id": "pragmatic-engineer-153fefdefb20d203",
-      "title": "The Pulse: What can we learn from the Railway hack?",
-      "summary": "Also: native mobile and frontend jobs are disappearing, how trust helps an &#8220;AI-native&#8221; engineering team to succeed, Carta starts selling a coding harness, and more",
-      "description": "Also: native mobile and frontend jobs are disappearing, how trust helps an &#8220;AI-native&#8221; engineering team to succeed, Carta starts selling a coding harness, and more",
-      "url": "https://newsletter.pragmaticengineer.com/p/the-pulse-what-can-we-learn-from-114",
-      "source": "Pragmatic Engineer",
-      "category": "engineering",
-      "publishedAt": "2026-11-12T18:53:19.000Z",
-      "tags": [
-        "ai"
-      ],
-      "score": 60,
-      "priority": "MEDIUM",
-      "reason": [
-        "Pragmatic Engineer"
-      ]
-    },
-    {
-      "id": "cypress-3297db692a3f469d",
-      "title": "Cypress Ambassador Spotlight: Cuong Le",
-      "summary": "Welcome back to our Ambassador Spotlight series! With every blog, we sit down with one of the people who make the Cypress community what it is. We ask where they started, how they think about testing,...",
-      "description": "Welcome back to our Ambassador Spotlight series! With every blog, we sit down with one of the people who make the Cypress community what it is. We ask where they started, how they think about testing, and what they've learned along the way. Want to know more about the Ambassador program? Learn more here.",
-      "url": "https://www.cypress.io/blog/cypress-ambassador-spotlight-cuong-le/",
-      "source": "Cypress",
-      "category": "test-automation",
-      "publishedAt": "2026-11-12T17:08:46.000Z",
-      "tags": [
-        "testing",
-        "cypress",
-        "automation",
-        "feature",
-        "ai"
-      ],
-      "score": 85,
-      "priority": "HIGH",
-      "reason": [
-        "testing",
-        "Cypress"
-      ]
-    },
-    {
-      "id": "ministry-of-testing-5103fef0df82780d",
-      "title": "How to talk to AI",
-      "summary": "",
-      "url": "https://www.ministryoftesting.com/media-sessions/how-to-talk-to-ai",
-      "source": "Ministry of Testing",
-      "category": "ai",
-      "publishedAt": "2026-11-12T17:00:00.000Z",
-      "tags": [
-        "ai"
-      ],
-      "score": 50,
-      "priority": "MEDIUM",
-      "reason": []
-    },
-    {
-      "id": "ministry-of-testing-52811f8d7f7d3d9a",
-      "title": "Learning about how to talk to AI - AI Chapter Event",
-      "summary": "",
-      "url": "https://www.ministryoftesting.com/moments/learning-about-how-to-talk-to-ai-ai-chapter-event",
-      "source": "Ministry of Testing",
-      "category": "ai",
-      "publishedAt": "2026-11-12T16:11:26.000Z",
-      "tags": [
-        "ai"
-      ],
-      "score": 50,
-      "priority": "MEDIUM",
-      "reason": []
-    },
-    {
-      "id": "ministry-of-testing-0f31ee4f2213a27a",
-      "title": "Hello Security World",
-      "summary": "",
-      "url": "https://www.ministryoftesting.com/media-sessions/hello-security-world",
-      "source": "Ministry of Testing",
-      "category": "qa-practice",
-      "publishedAt": "2026-11-12T15:45:52.000Z",
-      "tags": [
-        "security"
-      ],
-      "score": 90,
-      "priority": "CRITICAL",
-      "reason": [
-        "security"
-      ]
-    },
-    {
-      "id": "ministry-of-testing-34df7050ff0afc14",
-      "title": "AI quality orchestration: how testing and quality engineering teams coordinate people, agents, evidence and decisions",
-      "summary": "",
-      "url": "https://www.ministryoftesting.com/insights/ai-quality-orchestration-how-testing-and-quality-engineering-teams-coordinate-people-agents-evidence-and-decisions",
-      "source": "Ministry of Testing",
-      "category": "ai",
-      "publishedAt": "2026-11-12T15:44:00.000Z",
-      "tags": [
-        "testing",
-        "ai"
-      ],
-      "score": 95,
-      "priority": "CRITICAL",
-      "reason": [
-        "testing",
-        "agent"
-      ]
-    },
-    {
-      "id": "martin-fowler-a339a892849fa448",
-      "title": "Bliki: Generated Glossary",
-      "summary": "When we use LLMs in a specialized domain, such as the operations of any reasonably-large organization, there is a lot of specialized vocabulary. Such words and specialized meanings will be foreign to ...",
-      "description": "When we use LLMs in a specialized domain, such as the operations of any reasonably-large organization, there is a lot of specialized vocabulary. Such words and specialized meanings will be foreign to an LLM because they aren't in its training set, making it harder for the LLM to be effective when doing tasks in that domain.",
-      "url": "https://martinfowler.com/bliki/GeneratedGlossary.html",
-      "source": "Martin Fowler",
-      "category": "ai",
-      "publishedAt": "2026-11-12T14:15:00.000Z",
-      "tags": [
-        "rest",
-        "ai",
-        "llm"
-      ],
-      "score": 80,
-      "priority": "HIGH",
-      "reason": [
-        "llm",
-        "Martin Fowler"
-      ]
-    },
-    {
-      "id": "kent-beck-31c956f0cbe6f38f",
-      "title": "“Toil” is Contextual",
-      "summary": "While my kids were growing up they were all in 4-H.",
-      "description": "While my kids were growing up they were all in 4-H.",
-      "url": "https://newsletter.kentbeck.com/p/toil-is-contextual",
-      "source": "Kent Beck",
-      "category": "engineering",
-      "publishedAt": "2026-11-12T14:04:00.000Z",
-      "tags": [],
-      "score": 60,
-      "priority": "MEDIUM",
-      "reason": [
-        "Kent Beck"
-      ]
-    },
-    {
-      "id": "grafana-k6-releases-a2b11e5bf338e8fd",
-      "title": "v2.4.0",
-      "summary": "k6 v2.4.0 is here 🎉! This release includes: Experimental tracing of test runs, scenarios, VUs, and iterations. Ed25519 signatures and X25519 key agreement in WebCrypto. Credential-header redaction fo...",
-      "description": "k6 v2.4.0 is here 🎉! This release includes: Experimental tracing of test runs, scenarios, VUs, and iterations. Ed25519 signatures and X25519 key agreement in WebCrypto. Credential-header redaction for HTTP and gRPC debug logs. Structured gRPC error details. Fixes for browser selectors, JavaScript memory leaks, and asynchronous error reporting.",
-      "url": "https://github.com/grafana/k6/releases/tag/v2.4.0",
-      "source": "Grafana k6 Releases",
-      "category": "tooling",
-      "publishedAt": "2026-11-12T13:27:33.000Z",
-      "tags": [
-        "javascript",
-        "github",
-        "docker",
-        "api",
-        "security",
-        "update",
-        "feature",
-        "bug",
-        "ai",
-        "release"
-      ],
-      "score": 70,
-      "priority": "HIGH",
-      "reason": [
-        "release"
-      ]
-    },
-    {
-      "id": "ministry-of-testing-4bfcb303e084cabe",
-      "title": "How do we scale testing?",
-      "summary": "",
-      "url": "https://www.ministryoftesting.com/moments/how-do-we-scale-testing",
-      "source": "Ministry of Testing",
-      "category": "qa-practice",
-      "publishedAt": "2026-11-12T12:10:05.000Z",
-      "tags": [
-        "testing"
-      ],
-      "score": 75,
-      "priority": "HIGH",
-      "reason": [
-        "testing"
-      ]
-    },
-    {
-      "id": "openai-b9840fd67063a36a",
-      "title": "Gondola doubles revenue as its team builds more with Codex",
-      "summary": "Gondola helps creatives get credit and get hired, with Codex raising its lead engineer’s output by 50% and ChatGPT simplifying daily work.",
-      "description": "Gondola helps creatives get credit and get hired, with Codex raising its lead engineer’s output by 50% and ChatGPT simplifying daily work.",
-      "url": "https://openai.com/business/customer-stories/gondola",
-      "source": "OpenAI",
-      "category": "ai",
-      "publishedAt": "2026-11-12T12:00:00.000Z",
-      "tags": [
-        "ai"
-      ],
-      "score": 50,
-      "priority": "MEDIUM",
-      "reason": []
-    },
-    {
-      "id": "infoq-157413b864e99e0d",
-      "title": "Technical Debt is Social; it is the Price of Learning by Doing",
-      "summary": "Technical debt is not necessarily a sign of poor engineering. It can be the price of learning through software in use. As AI accelerates code production beyond our capacity to understand code and cont...",
-      "description": "Technical debt is not necessarily a sign of poor engineering. It can be the price of learning through software in use. As AI accelerates code production beyond our capacity to understand code and context, technical debt increasingly becomes a sociotechnical challenge. By Ben Linders",
-      "url": "https://www.infoq.com/news/2026/11/tech-debt-learning-doing/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "source": "InfoQ",
-      "category": "engineering",
-      "publishedAt": "2026-11-12T11:05:00.000Z",
-      "tags": [
-        "ai"
-      ],
-      "score": 50,
-      "priority": "MEDIUM",
-      "reason": []
-    },
-    {
-      "id": "infoq-175e8503d370127a",
-      "title": "Presentation: Opening the Black Box: Critical Explainability for AI Agent Tool Selection with Kiji Inspector",
-      "summary": "Hannes Hapke shares how Dataiku’s open-source Kiji Inspector applies Sparse Autoencoders (SAEs) directly to decision tokens to expose why agents pick specific tools. Moving past superficial chain-of-t...",
-      "description": "Hannes Hapke shares how Dataiku’s open-source Kiji Inspector applies Sparse Autoencoders (SAEs) directly to decision tokens to expose why agents pick specific tools. Moving past superficial chain-of-thought narratives, he discusses causal ablation, layer activation extraction via patched vLLM engines, and production monitoring workflows for software architects and senior engineering leaders.",
-      "url": "https://www.infoq.com/presentations/explainable-ai-llm-agent-decisions/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "source": "InfoQ",
-      "category": "ai",
-      "publishedAt": "2026-11-12T11:00:00.000Z",
-      "tags": [
-        "ai",
-        "llm"
-      ],
-      "score": 70,
-      "priority": "HIGH",
-      "reason": [
-        "agent"
-      ]
-    },
-    {
-      "id": "infoq-6f56437957c345b6",
-      "title": "Azure Logic Apps Standard Gets a Local CLI in Preview",
-      "summary": "Microsoft has released a public preview of the logicapp extension for the Azure CLI, adding local project creation, workflow authoring, a runtime lifecycle, connector management, run inspection, and t...",
-      "description": "Microsoft has released a public preview of the logicapp extension for the Azure CLI, adding local project creation, workflow authoring, a runtime lifecycle, connector management, run inspection, and test scaffolding for Logic Apps Standard, work that previously required the VS Code extension. The product team pitches the terminal surface as determinism for AI-assisted development.",
-      "url": "https://www.infoq.com/news/2026/11/logic-apps-local-cli/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "source": "InfoQ",
-      "category": "tooling",
-      "publishedAt": "2026-11-12T10:23:00.000Z",
-      "tags": [
-        "ai"
-      ],
-      "score": 70,
-      "priority": "HIGH",
-      "reason": [
-        "release"
-      ]
     }
   ]
 }

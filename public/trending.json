@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T10:21:51.397Z",
+  "generatedAt": "2026-12-13T08:15:59.179Z",
   "items": [
     {
       "id": "github-fb89575b05f0672d",
@@ -13,7 +13,7 @@
       "tags": [
         "test-automation"
       ],
-      "stars": 4375
+      "stars": 4425
     },
     {
       "id": "github-e21c8f834274070f",
@@ -27,7 +27,7 @@
       "tags": [
         "test-automation"
       ],
-      "stars": 204
+      "stars": 235
     },
     {
       "id": "github-5b11b065ae3bb2e7",
@@ -41,7 +41,7 @@
       "tags": [
         "test-automation"
       ],
-      "stars": 155
+      "stars": 156
     },
     {
       "id": "github-2388603d542f04fc",
@@ -58,6 +58,20 @@
       "stars": 123
     },
     {
+      "id": "github-3f7cd8b5b9dc6155",
+      "title": "DidroAI/sap-ui-mcp",
+      "summary": "MCP server, CLI and SDK that let AI agents see and interact with SAP GUI, Web GUI and Fiori screens.",
+      "description": "MCP server, CLI and SDK that let AI agents see and interact with SAP GUI, Web GUI and Fiori screens.",
+      "url": "https://github.com/DidroAI/sap-ui-mcp",
+      "source": "GitHub",
+      "category": "test-automation",
+      "publishedAt": "2026-11-14T12:58:10Z",
+      "tags": [
+        "test-automation"
+      ],
+      "stars": 85
+    },
+    {
       "id": "github-068c4bcb386429ac",
       "title": "Echoxiawan/echobench",
       "summary": "EchoBench — local-first Android/iOS mobile test studio: recording, replay, locator validation, multi-device sync and AI CSV export; Electron desktop with GitHub Releases updates. 本机优先的 Android/iOS 移动测试工作台：录制、回放、定位器校验、多端同步、AI 用例导出，支持 Electron 桌面版和 GitHub 更新。",
@@ -72,20 +86,6 @@
       "stars": 85
     },
     {
-      "id": "github-3f7cd8b5b9dc6155",
-      "title": "DidroAI/sap-ui-mcp",
-      "summary": "MCP server, CLI and SDK that let AI agents see and interact with SAP GUI, Web GUI and Fiori screens.",
-      "description": "MCP server, CLI and SDK that let AI agents see and interact with SAP GUI, Web GUI and Fiori screens.",
-      "url": "https://github.com/DidroAI/sap-ui-mcp",
-      "source": "GitHub",
-      "category": "test-automation",
-      "publishedAt": "2026-11-14T12:58:10Z",
-      "tags": [
-        "test-automation"
-      ],
-      "stars": 84
-    },
-    {
       "id": "github-48d333686134ab08",
       "title": "nemo-crypto/QA-Automation",
       "summary": "AI-assisted test automation framework with Playwright, Appium and pytest for Web UI, REST APIs and Android/iOS. 自动化测试教学：Agent 工作流、页面对象、接口测试、测试报告与 CI。",
@@ -97,7 +97,7 @@
       "tags": [
         "test-automation"
       ],
-      "stars": 77
+      "stars": 81
     },
     {
       "id": "github-9236adc70c65acec",
