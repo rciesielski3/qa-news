@@ -1,10 +1,101 @@
 {
-  "date": "2026-12-12",
-  "updatedAt": "2026-12-12T10:21:49.576Z",
+  "date": "2026-12-13",
+  "updatedAt": "2026-12-13T08:15:56.345Z",
   "sourcesScanned": 0,
   "storiesSelected": 10,
   "lede": "Daily brief highlighting news and release topics",
   "items": [
+    {
+      "id": "infoq-963e9c0b65eb0de9",
+      "title": "Amazon CloudFront Saw a 4x Traffic Surge During GTA VI Launch",
+      "summary": "AWS recently reported that CloudFront delivered significant portions of the 200+ GB Grand Theft Auto VI download, peaking at 122 Tbps of game downloads plus video traffic on Twitch and Amazon IVS. Clo...",
+      "description": "AWS recently reported that CloudFront delivered significant portions of the 200+ GB Grand Theft Auto VI download, peaking at 122 Tbps of game downloads plus video traffic on Twitch and Amazon IVS. CloudFront download traffic peaked at 4.1 times its normal daily maximum, with cache hit ratios of 98.4% at edge locations and 99.5% within ISP networks. By Renato Losio",
+      "url": "https://www.infoq.com/news/2026/12/cloudfront-gta-vi-launch/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "source": "InfoQ",
+      "category": "ai",
+      "publishedAt": "2026-12-13T06:31:00.000Z",
+      "tags": [
+        "ai"
+      ],
+      "score": 54,
+      "priority": "MEDIUM",
+      "reason": [
+        "recent"
+      ]
+    },
+    {
+      "id": "ministry-of-testing-15e0532b8b36e5b4",
+      "title": "The Fantastical Foods of Software Testing",
+      "summary": "Note: this is a recreation of a 10-minute talk I gave years ago. Every fantastical shape is a real example I half-remember someone discussing in earnest (some of which are actual tech posts that ex...",
+      "description": "Note: this is a recreation of a 10-minute talk I gave years ago. Every fantastical shape is a real example I half-remember someone discussing in earnest (some of which are actual tech posts that ex...",
+      "url": "https://www.ministryoftesting.com/moments/the-fantastical-foods-of-software-testing",
+      "source": "Ministry of Testing",
+      "category": "qa-practice",
+      "publishedAt": "2026-12-12T21:55:49.000Z",
+      "tags": [
+        "testing"
+      ],
+      "score": 83,
+      "priority": "HIGH",
+      "reason": [
+        "testing",
+        "Ministry of Testing",
+        "recent"
+      ]
+    },
+    {
+      "id": "ministry-of-testing-3eb7d183fc80bcdf",
+      "title": "9 years in MoTaverse - Paveen Khan MoTaverse Quacked",
+      "summary": "Wow, 9 years in the MoTaverse! 🎉 I've really enjoyed being an ambassador this year. It's given me opportunities to contribute in different ways, but I've also gained so much from attending events, .....",
+      "description": "Wow, 9 years in the MoTaverse! 🎉 I've really enjoyed being an ambassador this year. It's given me opportunities to contribute in different ways, but I've also gained so much from attending events, ...",
+      "url": "https://www.ministryoftesting.com/moments/9-years-in-motaverse-paveen-khan-motaverse-quacked",
+      "source": "Ministry of Testing",
+      "category": "ai",
+      "publishedAt": "2026-12-12T18:32:36.000Z",
+      "tags": [
+        "ai"
+      ],
+      "score": 57,
+      "priority": "MEDIUM",
+      "reason": [
+        "Ministry of Testing",
+        "recent"
+      ]
+    },
+    {
+      "id": "ministry-of-testing-3a57ad9c335d0f12",
+      "title": "8 years in the MOTAVERSE - Aj Wilson finally QUACKED!",
+      "summary": "One thing I've learned throughout my career is that great technology outcomes rarely come from technology alone. They come from strong engineering cultures, people who challenge conventional thinki...",
+      "description": "One thing I've learned throughout my career is that great technology outcomes rarely come from technology alone. They come from strong engineering cultures, people who challenge conventional thinki...",
+      "url": "https://www.ministryoftesting.com/moments/8-years-in-the-motaverse-aj-wilson-finally-quacked",
+      "source": "Ministry of Testing",
+      "category": "engineering",
+      "publishedAt": "2026-12-12T11:50:33.000Z",
+      "tags": [],
+      "score": 56,
+      "priority": "MEDIUM",
+      "reason": [
+        "Ministry of Testing",
+        "recent"
+      ]
+    },
+    {
+      "id": "ministry-of-testing-3940dc1f5c69488f",
+      "title": "Ujjwal Kumar Singh MoTaverse Quacked ",
+      "summary": "2026 at the MoTaverse was not about just learning, but also sharing. When the year started, I wanted to be more than just a passive observer. I tried so many new things this year from stepping in a...",
+      "description": "2026 at the MoTaverse was not about just learning, but also sharing. When the year started, I wanted to be more than just a passive observer. I tried so many new things this year from stepping in a...",
+      "url": "https://www.ministryoftesting.com/moments/ujjwal-kumar-singh-motaverse-quacked",
+      "source": "Ministry of Testing",
+      "category": "engineering",
+      "publishedAt": "2026-12-12T11:33:40.000Z",
+      "tags": [],
+      "score": 56,
+      "priority": "MEDIUM",
+      "reason": [
+        "Ministry of Testing",
+        "recent"
+      ]
+    },
     {
       "id": "infoq-ea2b5ceaa707987c",
       "title": "Cloudsmith Launches AI Skills Registry for Agent Skills Governance",
@@ -19,7 +110,7 @@
         "feature",
         "ai"
       ],
-      "score": 74,
+      "score": 71,
       "priority": "HIGH",
       "reason": [
         "agent",
@@ -38,11 +129,9 @@
       "tags": [
         "ai"
       ],
-      "score": 54,
+      "score": 50,
       "priority": "MEDIUM",
-      "reason": [
-        "recent"
-      ]
+      "reason": []
     },
     {
       "id": "infoq-8c0903959544a8f0",
@@ -57,11 +146,9 @@
         "feature",
         "ai"
       ],
-      "score": 52,
+      "score": 50,
       "priority": "MEDIUM",
-      "reason": [
-        "recent"
-      ]
+      "reason": []
     },
     {
       "id": "storybook-releases-6297a832589f2f7c",
@@ -83,11 +170,9 @@
         "ai",
         "release"
       ],
-      "score": 52,
+      "score": 50,
       "priority": "MEDIUM",
-      "reason": [
-        "recent"
-      ]
+      "reason": []
     },
     {
       "id": "developsense-0c7ab28dadd9fe88",
@@ -103,107 +188,10 @@
         "api",
         "bug"
       ],
-      "score": 77,
+      "score": 75,
       "priority": "HIGH",
       "reason": [
-        "testing",
-        "recent"
-      ]
-    },
-    {
-      "id": "openai-c530ccf1893932c2",
-      "title": "Introducing GPT‑6.3 Astra",
-      "summary": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
-      "description": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
-      "url": "https://openai.com/index/introducing-gpt-6-3-astra",
-      "source": "OpenAI",
-      "category": "ai",
-      "publishedAt": "2026-12-11T19:00:00.000Z",
-      "tags": [],
-      "score": 52,
-      "priority": "MEDIUM",
-      "reason": [
-        "recent"
-      ]
-    },
-    {
-      "id": "ministry-of-testing-e9d4dd78978e1983",
-      "title": "Nadja Schulz MoTaverse Quacked 2026",
-      "summary": "This makes me want to write up my last year so badly! However, I have to focus on other things right now, so hope to catch up soon!❤️❤️❤️",
-      "description": "This makes me want to write up my last year so badly! However, I have to focus on other things right now, so hope to catch up soon!❤️❤️❤️",
-      "url": "https://www.ministryoftesting.com/moments/nadja-schulz-motaverse-quacked-2026",
-      "source": "Ministry of Testing",
-      "category": "engineering",
-      "publishedAt": "2026-12-11T17:25:50.000Z",
-      "tags": [],
-      "score": 57,
-      "priority": "MEDIUM",
-      "reason": [
-        "Ministry of Testing",
-        "recent"
-      ]
-    },
-    {
-      "id": "ministry-of-testing-7a2332c895a7a18d",
-      "title": "The imposter syndrome label and the hold it has on us can go in the bin",
-      "summary": "Putting something in the bin means to bannish it, to get rid, and to say goodbye. I shared the following during the This Week In Quality In the Bin special, co-hosted with the brilliant Clare...",
-      "description": "Putting something in the bin means to bannish it, to get rid, and to say goodbye. I shared the following during the This Week In Quality In the Bin special, co-hosted with the brilliant Clare...",
-      "url": "https://www.ministryoftesting.com/moments/the-imposter-syndrome-label-and-the-hold-it-has-on-us-can-go-in-the-bin",
-      "source": "Ministry of Testing",
-      "category": "engineering",
-      "publishedAt": "2026-12-11T17:25:04.000Z",
-      "tags": [],
-      "score": 57,
-      "priority": "MEDIUM",
-      "reason": [
-        "Ministry of Testing",
-        "recent"
-      ]
-    },
-    {
-      "id": "netflix-techblog-4d5ffe094bf6ab8a",
-      "title": "Inference in Netflix’s Model Serving: From Classical ML to LLMs",
-      "summary": "How inference evolved from in-process execution to a unified service built on Triton and the Open Inference ProtocolBy Rajat Shah, Fan Yang, Daneo ZhangHistorically, running a model at Netflix looked ...",
-      "description": "How inference evolved from in-process execution to a unified service built on Triton and the Open Inference ProtocolBy Rajat Shah, Fan Yang, Daneo ZhangHistorically, running a model at Netflix looked like a function call. The inference step, which executes the trained model, ran in the same JVM environment as the rest of the model serving workflow, and for a long time, that kept things simple.",
-      "url": "https://netflixtechblog.com/inference-in-netflixs-model-serving-from-classical-ml-to-llms-28ba6b9b08f1?source=rss----2615bd06b42e---4",
-      "source": "Netflix TechBlog",
-      "category": "ai",
-      "publishedAt": "2026-12-11T17:01:03.000Z",
-      "tags": [
-        "python",
-        "testing",
-        "api",
-        "rest",
-        "performance",
-        "update",
-        "feature",
-        "ai",
-        "llm"
-      ],
-      "score": 82,
-      "priority": "HIGH",
-      "reason": [
-        "llm",
-        "Netflix",
-        "recent"
-      ]
-    },
-    {
-      "id": "infoq-5af6eed660cfd04e",
-      "title": "Canva Adds Adaptive Backpressure to Queue Workers to Limit Dependency Overload",
-      "summary": "Canva introduced Worker Backpressure, which adjusts queue worker concurrency based on processing failures. Integrated into its shared queue library, it reduces pressure on unhealthy dependencies witho...",
-      "description": "Canva introduced Worker Backpressure, which adjusts queue worker concurrency based on processing failures. Integrated into its shared queue library, it reduces pressure on unhealthy dependencies without an external coordinator. During a 32.5-hour sustained overload, workers completed 63.3 million messages while 1.8 million processing attempts failed, with just 22 reaching the Dead Letter Queue.",
-      "url": "https://www.infoq.com/news/2026/12/canva-worker-backpressure/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "source": "InfoQ",
-      "category": "tooling",
-      "publishedAt": "2026-12-11T16:19:00.000Z",
-      "tags": [
-        "ai"
-      ],
-      "score": 51,
-      "priority": "MEDIUM",
-      "reason": [
-        "recent"
+        "testing"
       ]
     }
   ]
