@@ -1,7 +1,89 @@
 {
-  "date": "2026-12-13",
-  "updatedAt": "2026-12-13T08:15:56.345Z",
+  "date": "2026-12-14",
+  "updatedAt": "2026-12-14T08:49:57.378Z",
   "articles": [
+    {
+      "id": "infoq-fc458011ebeaffae",
+      "title": "Microsoft Previews Windows Remote Recovery to Repair Unbootable Azure VMs in Place",
+      "summary": "Microsoft has released a public preview of Windows Remote Recovery for Azure VMs, which repairs Windows VMs that fail to boot from the Windows Recovery Environment instead of a separate repair VM. Fix...",
+      "description": "Microsoft has released a public preview of Windows Remote Recovery for Azure VMs, which repairs Windows VMs that fail to boot from the Windows Recovery Environment instead of a separate repair VM. Fixes come from Quick Machine Recovery through Windows Update or from custom scripts in Azure Compute Gallery. By Steef-Jan Wiggers",
+      "url": "https://www.infoq.com/news/2026/12/azure-vm-remote-recovery/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "source": "InfoQ",
+      "category": "ai",
+      "publishedAt": "2026-12-14T08:38:00.000Z",
+      "tags": [
+        "update",
+        "ai"
+      ],
+      "score": 74,
+      "priority": "HIGH",
+      "reason": [
+        "release",
+        "recent"
+      ]
+    },
+    {
+      "id": "simon-willison-e778e8e8502a35e8",
+      "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+      "summary": "It's only been generally available for about 48 hours, but it's quickly becoming apparent that one of the most impressive capabilities of OpenAI's new GPT-6.3 Astra is its talent for 2D and 3D animati...",
+      "description": "It's only been generally available for about 48 hours, but it's quickly becoming apparent that one of the most impressive capabilities of OpenAI's new GPT-6.3 Astra is its talent for 2D and 3D animation and modeling. I'll share some of my own experiments and dig into how it achieved these results.",
+      "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+      "source": "Simon Willison",
+      "category": "ai",
+      "publishedAt": "2026-12-13T22:16:51.000Z",
+      "tags": [
+        "javascript",
+        "python",
+        "github",
+        "feature",
+        "ai",
+        "llm"
+      ],
+      "score": 53,
+      "priority": "MEDIUM",
+      "reason": [
+        "recent"
+      ]
+    },
+    {
+      "id": "infoq-1b871449393dd42a",
+      "title": "DuckLabs Extends DuckDB across Many Nodes with DuckDB Scales",
+      "summary": "DuckLabs has introduced DuckDB Scales, an extension that lets DuckDB run a single analytical query across many nodes while keeping DuckDB’s SQL dialect. It is available as a preview in Amazon Athena, ...",
+      "description": "DuckLabs has introduced DuckDB Scales, an extension that lets DuckDB run a single analytical query across many nodes while keeping DuckDB’s SQL dialect. It is available as a preview in Amazon Athena, with an open-source release planned for the first half of 2027. By Robert Krzaczyński",
+      "url": "https://www.infoq.com/news/2026/12/ducklabs-db-scales/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "source": "InfoQ",
+      "category": "tooling",
+      "publishedAt": "2026-12-13T15:59:00.000Z",
+      "tags": [
+        "sql",
+        "ai"
+      ],
+      "score": 52,
+      "priority": "MEDIUM",
+      "reason": [
+        "recent"
+      ]
+    },
+    {
+      "id": "ministry-of-testing-3fb0380e018cb11c",
+      "title": "Last call for the State of Testing™ 2027 survey",
+      "summary": "Since 2013, the State of Testing™ survey has been one of the ways our community takes stock of where testing really stands: the tools we use, the teams we work in, the skills we're building, and th...",
+      "description": "Since 2013, the State of Testing™ survey has been one of the ways our community takes stock of where testing really stands: the tools we use, the teams we work in, the skills we're building, and th...",
+      "url": "https://www.ministryoftesting.com/moments/last-call-for-the-state-of-testing-2027-survey",
+      "source": "Ministry of Testing",
+      "category": "qa-practice",
+      "publishedAt": "2026-12-13T10:14:48.000Z",
+      "tags": [
+        "testing"
+      ],
+      "score": 81,
+      "priority": "HIGH",
+      "reason": [
+        "testing",
+        "Ministry of Testing",
+        "recent"
+      ]
+    },
     {
       "id": "infoq-963e9c0b65eb0de9",
       "title": "Amazon CloudFront Saw a 4x Traffic Surge During GTA VI Launch",
@@ -14,11 +96,9 @@
       "tags": [
         "ai"
       ],
-      "score": 54,
+      "score": 50,
       "priority": "MEDIUM",
-      "reason": [
-        "recent"
-      ]
+      "reason": []
     },
     {
       "id": "ministry-of-testing-15e0532b8b36e5b4",
@@ -32,12 +112,11 @@
       "tags": [
         "testing"
       ],
-      "score": 83,
+      "score": 80,
       "priority": "HIGH",
       "reason": [
         "testing",
-        "Ministry of Testing",
-        "recent"
+        "Ministry of Testing"
       ]
     },
     {
@@ -52,11 +131,10 @@
       "tags": [
         "ai"
       ],
-      "score": 57,
+      "score": 55,
       "priority": "MEDIUM",
       "reason": [
-        "Ministry of Testing",
-        "recent"
+        "Ministry of Testing"
       ]
     },
     {
@@ -69,11 +147,10 @@
       "category": "engineering",
       "publishedAt": "2026-12-12T11:50:33.000Z",
       "tags": [],
-      "score": 56,
+      "score": 55,
       "priority": "MEDIUM",
       "reason": [
-        "Ministry of Testing",
-        "recent"
+        "Ministry of Testing"
       ]
     },
     {
@@ -86,11 +163,10 @@
       "category": "engineering",
       "publishedAt": "2026-12-12T11:33:40.000Z",
       "tags": [],
-      "score": 56,
+      "score": 55,
       "priority": "MEDIUM",
       "reason": [
-        "Ministry of Testing",
-        "recent"
+        "Ministry of Testing"
       ]
     },
     {
@@ -107,88 +183,10 @@
         "feature",
         "ai"
       ],
-      "score": 71,
+      "score": 70,
       "priority": "HIGH",
       "reason": [
-        "agent",
-        "recent"
-      ]
-    },
-    {
-      "id": "infoq-d2c2d38a5d507ea4",
-      "title": "AWS Launches Elastic Load Balancing for Envoy with Managed Patching and Nitro Isolation",
-      "summary": "AWS has made Elastic Load Balancing for Envoy generally available, a load balancer type that runs open-source Envoy on dedicated Nitro-isolated instances in the customer's VPC. Teams keep their Envoy ...",
-      "description": "AWS has made Elastic Load Balancing for Envoy generally available, a load balancer type that runs open-source Envoy on dedicated Nitro-isolated instances in the customer's VPC. Teams keep their Envoy configuration, extensions, and xDS control planes, while AWS handles scaling, patching, and release qualification. By Steef-Jan Wiggers",
-      "url": "https://www.infoq.com/news/2026/12/elb-envoy-generally-available/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "source": "InfoQ",
-      "category": "ai",
-      "publishedAt": "2026-12-12T07:54:00.000Z",
-      "tags": [
-        "ai"
-      ],
-      "score": 50,
-      "priority": "MEDIUM",
-      "reason": []
-    },
-    {
-      "id": "infoq-8c0903959544a8f0",
-      "title": "C++26 Draft Reopened Over Contracts Objections, Now Finalized Again",
-      "summary": "For the first time in C++ history, the C++ 26 draft, finalized last March, lost the national-body ballot and was sent back to theISO committee for further review. Most objections were centered on Cont...",
-      "description": "For the first time in C++ history, the C++ 26 draft, finalized last March, lost the national-body ballot and was sent back to theISO committee for further review. Most objections were centered on Contracts, which former C++ ISO committee chair Herb Sutter describes as \"the most controversial feature in C++26\". By Sergio De Simone",
-      "url": "https://www.infoq.com/news/2026/12/cpp-26-contracts-objections/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "source": "InfoQ",
-      "category": "ai",
-      "publishedAt": "2026-12-11T22:00:00.000Z",
-      "tags": [
-        "feature",
-        "ai"
-      ],
-      "score": 50,
-      "priority": "MEDIUM",
-      "reason": []
-    },
-    {
-      "id": "storybook-releases-6297a832589f2f7c",
-      "title": "v11.1.0-alpha.1",
-      "summary": "11.1.0-alpha.1 Addon A11y: Always pre-bundle axe-core on Vite - #37950, thanks @ndelangen! Addon Docs: Hide the Stories block when only one story is shown - #37464, thanks @ndelangen! Addon Vitest: Re...",
-      "description": "11.1.0-alpha.1 Addon A11y: Always pre-bundle axe-core on Vite - #37950, thanks @ndelangen! Addon Docs: Hide the Stories block when only one story is shown - #37464, thanks @ndelangen! Addon Vitest: Read the framework from main without evaluating it - #38078, thanks @JReinhold! Addon Vitest: Reset the cursor once per page instead of before every story - #37951, thanks @ndelangen!",
-      "url": "https://github.com/storybookjs/storybook/releases/tag/v11.1.0-alpha.1",
-      "source": "Storybook Releases",
-      "category": "tooling",
-      "publishedAt": "2026-12-11T21:31:56.000Z",
-      "tags": [
-        "typescript",
-        "react",
-        "vitest",
-        "github",
-        "api",
-        "rest",
-        "update",
-        "ai",
-        "release"
-      ],
-      "score": 50,
-      "priority": "MEDIUM",
-      "reason": []
-    },
-    {
-      "id": "developsense-0c7ab28dadd9fe88",
-      "title": "Curioser and Curios",
-      "summary": "When we&#8217;re testing, we discover bugs, risks, issues, and curios. What&#8217;s a curio? You&#8217;ve probably just encountered one. I&#8217;m going to leave the answer unresolved for a bit. Bear ...",
-      "description": "When we&#8217;re testing, we discover bugs, risks, issues, and curios. What&#8217;s a curio? You&#8217;ve probably just encountered one. I&#8217;m going to leave the answer unresolved for a bit. Bear with me. What are we doing when we&#8217;re testing? Jerry Weinberg put it neatly: we&#8217;re gathering information with the intention of informing a decision. What kinds of information, though?",
-      "url": "https://developsense.com/blog/2026/12/curioser-and-curios",
-      "source": "DevelopSense",
-      "category": "qa-practice",
-      "publishedAt": "2026-12-11T20:04:31.000Z",
-      "tags": [
-        "testing",
-        "api",
-        "bug"
-      ],
-      "score": 75,
-      "priority": "HIGH",
-      "reason": [
-        "testing"
+        "agent"
       ]
     }
   ]
