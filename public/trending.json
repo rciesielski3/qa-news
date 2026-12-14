@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T08:15:59.179Z",
+  "generatedAt": "2026-12-14T08:49:59.772Z",
   "items": [
     {
       "id": "github-fb89575b05f0672d",
@@ -13,7 +13,7 @@
       "tags": [
         "test-automation"
       ],
-      "stars": 4425
+      "stars": 4472
     },
     {
       "id": "github-e21c8f834274070f",
@@ -27,7 +27,7 @@
       "tags": [
         "test-automation"
       ],
-      "stars": 235
+      "stars": 256
     },
     {
       "id": "github-5b11b065ae3bb2e7",
@@ -41,7 +41,7 @@
       "tags": [
         "test-automation"
       ],
-      "stars": 156
+      "stars": 157
     },
     {
       "id": "github-2388603d542f04fc",
@@ -111,7 +111,7 @@
       "tags": [
         "test-automation"
       ],
-      "stars": 52
+      "stars": 53
     },
     {
       "id": "github-1014f2220e29c645",
@@ -130,8 +130,8 @@
     {
       "id": "github-6fd7da3b622ae73d",
       "title": "avivgerz-hue/ghost-qa",
-      "summary": "Autonomous headless Playwright QA agent & MCP server. Crawl localhost or staging URLs across Desktop, Tablet & Mobile to catch broken flows, console errors & layout bugs.",
-      "description": "Autonomous headless Playwright QA agent & MCP server. Crawl localhost or staging URLs across Desktop, Tablet & Mobile to catch broken flows, console errors & layout bugs.",
+      "summary": "Playwright QA for local and staging apps. Catch broken flows, console errors and layout bugs across desktop, tablet and mobile. CLI, MCP server and agent skill. Grok Build (manual skill), Claude Code, Codex.",
+      "description": "Playwright QA for local and staging apps. Catch broken flows, console errors and layout bugs across desktop, tablet and mobile. CLI, MCP server and agent skill. Grok Build (manual skill), Claude Code, Codex.",
       "url": "https://github.com/avivgerz-hue/ghost-qa",
       "source": "GitHub",
       "category": "test-automation",
@@ -140,6 +140,20 @@
         "e2e-testing"
       ],
       "stars": 60
+    },
+    {
+      "id": "github-88d3b1df284fd506",
+      "title": "pierridotite/web-agent-testers",
+      "summary": "AI testers use your website like real people, on desktop and phone. Every path becomes a Playwright test.",
+      "description": "AI testers use your website like real people, on desktop and phone. Every path becomes a Playwright test.",
+      "url": "https://github.com/pierridotite/web-agent-testers",
+      "source": "GitHub",
+      "category": "test-automation",
+      "publishedAt": "2026-12-09T12:49:10Z",
+      "tags": [
+        "e2e-testing"
+      ],
+      "stars": 51
     }
   ]
 }
