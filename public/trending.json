@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T08:49:59.772Z",
+  "generatedAt": "2026-12-15T14:52:59.631Z",
   "items": [
     {
       "id": "github-fb89575b05f0672d",
@@ -13,7 +13,7 @@
       "tags": [
         "test-automation"
       ],
-      "stars": 4472
+      "stars": 4673
     },
     {
       "id": "github-e21c8f834274070f",
@@ -27,7 +27,7 @@
       "tags": [
         "test-automation"
       ],
-      "stars": 256
+      "stars": 280
     },
     {
       "id": "github-5b11b065ae3bb2e7",
@@ -41,7 +41,7 @@
       "tags": [
         "test-automation"
       ],
-      "stars": 157
+      "stars": 158
     },
     {
       "id": "github-2388603d542f04fc",
@@ -55,7 +55,7 @@
       "tags": [
         "test-automation"
       ],
-      "stars": 123
+      "stars": 126
     },
     {
       "id": "github-3f7cd8b5b9dc6155",
@@ -72,20 +72,6 @@
       "stars": 85
     },
     {
-      "id": "github-068c4bcb386429ac",
-      "title": "Echoxiawan/echobench",
-      "summary": "EchoBench — local-first Android/iOS mobile test studio: recording, replay, locator validation, multi-device sync and AI CSV export; Electron desktop with GitHub Releases updates. 本机优先的 Android/iOS 移动测试工作台：录制、回放、定位器校验、多端同步、AI 用例导出，支持 Electron 桌面版和 GitHub 更新。",
-      "description": "EchoBench — local-first Android/iOS mobile test studio: recording, replay, locator validation, multi-device sync and AI CSV export; Electron desktop with GitHub Releases updates. 本机优先的 Android/iOS 移动测试工作台：录制、回放、定位器校验、多端同步、AI 用例导出，支持 Electron 桌面版和 GitHub 更新。",
-      "url": "https://github.com/Echoxiawan/echobench",
-      "source": "GitHub",
-      "category": "test-automation",
-      "publishedAt": "2026-11-14T08:28:10Z",
-      "tags": [
-        "test-automation"
-      ],
-      "stars": 85
-    },
-    {
       "id": "github-48d333686134ab08",
       "title": "nemo-crypto/QA-Automation",
       "summary": "AI-assisted test automation framework with Playwright, Appium and pytest for Web UI, REST APIs and Android/iOS. 自动化测试教学：Agent 工作流、页面对象、接口测试、测试报告与 CI。",
@@ -94,6 +80,20 @@
       "source": "GitHub",
       "category": "test-automation",
       "publishedAt": "2026-11-08T04:56:51Z",
+      "tags": [
+        "test-automation"
+      ],
+      "stars": 84
+    },
+    {
+      "id": "github-068c4bcb386429ac",
+      "title": "Echoxiawan/echobench",
+      "summary": "EchoBench — local-first Android/iOS mobile test studio: recording, replay, locator validation, multi-device sync and AI CSV export; Electron desktop with GitHub Releases updates. 本机优先的 Android/iOS 移动测试工作台：录制、回放、定位器校验、多端同步、AI 用例导出，支持 Electron 桌面版和 GitHub 更新。",
+      "description": "EchoBench — local-first Android/iOS mobile test studio: recording, replay, locator validation, multi-device sync and AI CSV export; Electron desktop with GitHub Releases updates. 本机优先的 Android/iOS 移动测试工作台：录制、回放、定位器校验、多端同步、AI 用例导出，支持 Electron 桌面版和 GitHub 更新。",
+      "url": "https://github.com/Echoxiawan/echobench",
+      "source": "GitHub",
+      "category": "test-automation",
+      "publishedAt": "2026-11-14T08:28:10Z",
       "tags": [
         "test-automation"
       ],
@@ -128,6 +128,20 @@
       "stars": 52
     },
     {
+      "id": "github-88d3b1df284fd506",
+      "title": "pierridotite/web-agent-testers",
+      "summary": "AI testers use your website like real people, on desktop and phone. Every path becomes a Playwright test.",
+      "description": "AI testers use your website like real people, on desktop and phone. Every path becomes a Playwright test.",
+      "url": "https://github.com/pierridotite/web-agent-testers",
+      "source": "GitHub",
+      "category": "test-automation",
+      "publishedAt": "2026-12-09T12:49:10Z",
+      "tags": [
+        "e2e-testing"
+      ],
+      "stars": 82
+    },
+    {
       "id": "github-6fd7da3b622ae73d",
       "title": "avivgerz-hue/ghost-qa",
       "summary": "Playwright QA for local and staging apps. Catch broken flows, console errors and layout bugs across desktop, tablet and mobile. CLI, MCP server and agent skill. Grok Build (manual skill), Claude Code, Codex.",
@@ -142,18 +156,18 @@
       "stars": 60
     },
     {
-      "id": "github-88d3b1df284fd506",
-      "title": "pierridotite/web-agent-testers",
-      "summary": "AI testers use your website like real people, on desktop and phone. Every path becomes a Playwright test.",
-      "description": "AI testers use your website like real people, on desktop and phone. Every path becomes a Playwright test.",
-      "url": "https://github.com/pierridotite/web-agent-testers",
+      "id": "github-07a109e2a65bebbe",
+      "title": "srpadmanabhuni/agentest",
+      "summary": "Open-source pytest plugin that checks what AI agents actually did, from recorded traces: offline, deterministic, no LLM judge. Catches unearned \"Done\" claims, unauthorized tool calls, prompt injection, PII leaks. pip install agentest-ai",
+      "description": "Open-source pytest plugin that checks what AI agents actually did, from recorded traces: offline, deterministic, no LLM judge. Catches unearned \"Done\" claims, unauthorized tool calls, prompt injection, PII leaks. pip install agentest-ai",
+      "url": "https://github.com/srpadmanabhuni/agentest",
       "source": "GitHub",
-      "category": "test-automation",
-      "publishedAt": "2026-12-09T12:49:10Z",
+      "category": "ai",
+      "publishedAt": "2026-10-23T16:40:52Z",
       "tags": [
-        "e2e-testing"
+        "ai-testing"
       ],
-      "stars": 51
+      "stars": 83
     }
   ]
 }
