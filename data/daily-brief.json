@@ -1,195 +1,213 @@
 {
-  "date": "2026-12-14",
-  "updatedAt": "2026-12-14T08:49:57.378Z",
+  "date": "2026-12-15",
+  "updatedAt": "2026-12-15T14:52:57.832Z",
   "sourcesScanned": 0,
   "storiesSelected": 10,
-  "lede": "Daily brief highlighting news topics",
+  "lede": "Daily brief highlighting news and release topics",
   "items": [
     {
-      "id": "infoq-fc458011ebeaffae",
-      "title": "Microsoft Previews Windows Remote Recovery to Repair Unbootable Azure VMs in Place",
-      "summary": "Microsoft has released a public preview of Windows Remote Recovery for Azure VMs, which repairs Windows VMs that fail to boot from the Windows Recovery Environment instead of a separate repair VM. Fix...",
-      "description": "Microsoft has released a public preview of Windows Remote Recovery for Azure VMs, which repairs Windows VMs that fail to boot from the Windows Recovery Environment instead of a separate repair VM. Fixes come from Quick Machine Recovery through Windows Update or from custom scripts in Azure Compute Gallery. By Steef-Jan Wiggers",
-      "url": "https://www.infoq.com/news/2026/12/azure-vm-remote-recovery/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "source": "InfoQ",
+      "id": "martin-fowler-69aac4126eb02abd",
+      "title": "Fragments: December 15",
+      "summary": "Last week, we held another Thoughtworks Future of Software Development Retreat event, this time in Rishikesh, India. I was particularly happy to attend an event like this in India, since I haven’t hea...",
+      "description": "Last week, we held another Thoughtworks Future of Software Development Retreat event, this time in Rishikesh, India. I was particularly happy to attend an event like this in India, since I haven’t heard enough Indian perspectives on the rise of agentic engineering. India is a major center of enterprise software development, so their perspective is important.",
+      "url": "https://martinfowler.com/fragments/2026-12-15.html",
+      "source": "Martin Fowler",
       "category": "ai",
-      "publishedAt": "2026-12-14T08:38:00.000Z",
+      "publishedAt": "2026-12-15T14:29:00.000Z",
       "tags": [
-        "update",
-        "ai"
-      ],
-      "score": 74,
-      "priority": "HIGH",
-      "reason": [
-        "release",
-        "recent"
-      ]
-    },
-    {
-      "id": "simon-willison-e778e8e8502a35e8",
-      "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
-      "summary": "It's only been generally available for about 48 hours, but it's quickly becoming apparent that one of the most impressive capabilities of OpenAI's new GPT-6.3 Astra is its talent for 2D and 3D animati...",
-      "description": "It's only been generally available for about 48 hours, but it's quickly becoming apparent that one of the most impressive capabilities of OpenAI's new GPT-6.3 Astra is its talent for 2D and 3D animation and modeling. I'll share some of my own experiments and dig into how it achieved these results.",
-      "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
-      "source": "Simon Willison",
-      "category": "ai",
-      "publishedAt": "2026-12-13T22:16:51.000Z",
-      "tags": [
-        "javascript",
-        "python",
-        "github",
-        "feature",
+        "rest",
+        "security",
         "ai",
         "llm"
       ],
-      "score": 53,
+      "score": 64,
       "priority": "MEDIUM",
       "reason": [
+        "Martin Fowler",
         "recent"
       ]
     },
     {
-      "id": "infoq-1b871449393dd42a",
-      "title": "DuckLabs Extends DuckDB across Many Nodes with DuckDB Scales",
-      "summary": "DuckLabs has introduced DuckDB Scales, an extension that lets DuckDB run a single analytical query across many nodes while keeping DuckDB’s SQL dialect. It is available as a preview in Amazon Athena, ...",
-      "description": "DuckLabs has introduced DuckDB Scales, an extension that lets DuckDB run a single analytical query across many nodes while keeping DuckDB’s SQL dialect. It is available as a preview in Amazon Athena, with an open-source release planned for the first half of 2027. By Robert Krzaczyński",
-      "url": "https://www.infoq.com/news/2026/12/ducklabs-db-scales/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "source": "InfoQ",
-      "category": "tooling",
-      "publishedAt": "2026-12-13T15:59:00.000Z",
+      "id": "ministry-of-testing-ec4662f068ad3842",
+      "title": "Current Meetup bill: $0.",
+      "summary": "As of today, every MoTaverse Meetup group is closed. 🎉Since 2018 we've paid Meetup $87k. At our peak, that was $1,470 a month for 98 groups. Clearly, community is not free. All that money went...",
+      "description": "As of today, every MoTaverse Meetup group is closed. 🎉Since 2018 we've paid Meetup $87k. At our peak, that was $1,470 a month for 98 groups. Clearly, community is not free. All that money went...",
+      "url": "https://www.ministryoftesting.com/moments/current-meetup-bill-0",
+      "source": "Ministry of Testing",
+      "category": "ai",
+      "publishedAt": "2026-12-15T11:51:16.000Z",
       "tags": [
-        "sql",
         "ai"
       ],
-      "score": 52,
+      "score": 59,
       "priority": "MEDIUM",
       "reason": [
-        "recent"
-      ]
-    },
-    {
-      "id": "ministry-of-testing-3fb0380e018cb11c",
-      "title": "Last call for the State of Testing™ 2027 survey",
-      "summary": "Since 2013, the State of Testing™ survey has been one of the ways our community takes stock of where testing really stands: the tools we use, the teams we work in, the skills we're building, and th...",
-      "description": "Since 2013, the State of Testing™ survey has been one of the ways our community takes stock of where testing really stands: the tools we use, the teams we work in, the skills we're building, and th...",
-      "url": "https://www.ministryoftesting.com/moments/last-call-for-the-state-of-testing-2027-survey",
-      "source": "Ministry of Testing",
-      "category": "qa-practice",
-      "publishedAt": "2026-12-13T10:14:48.000Z",
-      "tags": [
-        "testing"
-      ],
-      "score": 81,
-      "priority": "HIGH",
-      "reason": [
-        "testing",
         "Ministry of Testing",
         "recent"
       ]
     },
     {
-      "id": "infoq-963e9c0b65eb0de9",
-      "title": "Amazon CloudFront Saw a 4x Traffic Surge During GTA VI Launch",
-      "summary": "AWS recently reported that CloudFront delivered significant portions of the 200+ GB Grand Theft Auto VI download, peaking at 122 Tbps of game downloads plus video traffic on Twitch and Amazon IVS. Clo...",
-      "description": "AWS recently reported that CloudFront delivered significant portions of the 200+ GB Grand Theft Auto VI download, peaking at 122 Tbps of game downloads plus video traffic on Twitch and Amazon IVS. CloudFront download traffic peaked at 4.1 times its normal daily maximum, with cache hit ratios of 98.4% at edge locations and 99.5% within ISP networks. By Renato Losio",
-      "url": "https://www.infoq.com/news/2026/12/cloudfront-gta-vi-launch/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "source": "InfoQ",
-      "category": "ai",
-      "publishedAt": "2026-12-13T06:31:00.000Z",
+      "id": "storybook-releases-c4f89667e3170c3f",
+      "title": "v11.0.6",
+      "summary": "11.0.6 Addon MCP: Remove MCP Apps support - #38137, thanks @JReinhold! Addon Vitest: Drop React optimizeDeps entries for Preact projects - #38303, thanks @mia03ther! Addon-Vitest: Keep accessibility r...",
+      "description": "11.0.6 Addon MCP: Remove MCP Apps support - #38137, thanks @JReinhold! Addon Vitest: Drop React optimizeDeps entries for Preact projects - #38303, thanks @mia03ther! Addon-Vitest: Keep accessibility run results small enough to reach the browser - #37858, thanks @valentinpalkovic! Angular-Vite: Return a source map for injected preview imports - #38100, thanks @huang-julien!",
+      "url": "https://github.com/storybookjs/storybook/releases/tag/v11.0.6",
+      "source": "Storybook Releases",
+      "category": "tooling",
+      "publishedAt": "2026-12-15T10:14:34.000Z",
       "tags": [
-        "ai"
+        "typescript",
+        "javascript",
+        "react",
+        "testing",
+        "vitest",
+        "github",
+        "api",
+        "update",
+        "ai",
+        "release"
       ],
-      "score": 50,
-      "priority": "MEDIUM",
-      "reason": []
+      "score": 79,
+      "priority": "HIGH",
+      "reason": [
+        "mcp",
+        "recent"
+      ]
     },
     {
-      "id": "ministry-of-testing-15e0532b8b36e5b4",
-      "title": "The Fantastical Foods of Software Testing",
-      "summary": "Note: this is a recreation of a 10-minute talk I gave years ago. Every fantastical shape is a real example I half-remember someone discussing in earnest (some of which are actual tech posts that ex...",
-      "description": "Note: this is a recreation of a 10-minute talk I gave years ago. Every fantastical shape is a real example I half-remember someone discussing in earnest (some of which are actual tech posts that ex...",
-      "url": "https://www.ministryoftesting.com/moments/the-fantastical-foods-of-software-testing",
-      "source": "Ministry of Testing",
-      "category": "qa-practice",
-      "publishedAt": "2026-12-12T21:55:49.000Z",
+      "id": "infoq-d2774ab14b009601",
+      "title": "AWS Previews Aurora PostgreSQL Integration with S3 Tables",
+      "summary": "AWS has introduced a fully managed integration between Amazon Aurora PostgreSQL and Amazon S3 Tables currently in preview. It continuously replicates data from Aurora PostgreSQL to S3 Tables in the op...",
+      "description": "AWS has introduced a fully managed integration between Amazon Aurora PostgreSQL and Amazon S3 Tables currently in preview. It continuously replicates data from Aurora PostgreSQL to S3 Tables in the open Apache Iceberg format, eliminating the need for developers to build and maintain their own data pipelines. By Sergio De Simone",
+      "url": "https://www.infoq.com/news/2026/12/postgresql-s3-tables-integration/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "source": "InfoQ",
+      "category": "tooling",
+      "publishedAt": "2026-12-15T10:00:00.000Z",
       "tags": [
-        "testing"
+        "sql",
+        "ai"
       ],
-      "score": 80,
-      "priority": "HIGH",
+      "score": 54,
+      "priority": "MEDIUM",
+      "reason": [
+        "recent"
+      ]
+    },
+    {
+      "id": "infoq-2b7597bc58e38759",
+      "title": "Article: Building a Mobile Testing Automation Framework with Maestro and MCP",
+      "summary": "This article walks you through a hybrid approach to building a mobile testing automation framework. It uses Maestro flows to check what users actually see, generating those flows from rules through an...",
+      "description": "This article walks you through a hybrid approach to building a mobile testing automation framework. It uses Maestro flows to check what users actually see, generating those flows from rules through an MCP server. However, it keeps native tests for anything that happens below the UI, and adds a few guardrails so a green test result actually means something. By Shoumik Chakravarty",
+      "url": "https://www.infoq.com/articles/building-mobile-test-automation-maestro/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "source": "InfoQ",
+      "category": "qa-practice",
+      "publishedAt": "2026-12-15T09:00:00.000Z",
+      "tags": [
+        "testing",
+        "automation",
+        "ai"
+      ],
+      "score": 129,
+      "priority": "CRITICAL",
       "reason": [
         "testing",
-        "Ministry of Testing"
+        "automation",
+        "mcp",
+        "recent"
       ]
     },
     {
-      "id": "ministry-of-testing-3eb7d183fc80bcdf",
-      "title": "9 years in MoTaverse - Paveen Khan MoTaverse Quacked",
-      "summary": "Wow, 9 years in the MoTaverse! 🎉 I've really enjoyed being an ambassador this year. It's given me opportunities to contribute in different ways, but I've also gained so much from attending events, .....",
-      "description": "Wow, 9 years in the MoTaverse! 🎉 I've really enjoyed being an ambassador this year. It's given me opportunities to contribute in different ways, but I've also gained so much from attending events, ...",
-      "url": "https://www.ministryoftesting.com/moments/9-years-in-motaverse-paveen-khan-motaverse-quacked",
-      "source": "Ministry of Testing",
-      "category": "ai",
-      "publishedAt": "2026-12-12T18:32:36.000Z",
-      "tags": [
-        "ai"
-      ],
-      "score": 55,
-      "priority": "MEDIUM",
-      "reason": [
-        "Ministry of Testing"
-      ]
-    },
-    {
-      "id": "ministry-of-testing-3a57ad9c335d0f12",
-      "title": "8 years in the MOTAVERSE - Aj Wilson finally QUACKED!",
-      "summary": "One thing I've learned throughout my career is that great technology outcomes rarely come from technology alone. They come from strong engineering cultures, people who challenge conventional thinki...",
-      "description": "One thing I've learned throughout my career is that great technology outcomes rarely come from technology alone. They come from strong engineering cultures, people who challenge conventional thinki...",
-      "url": "https://www.ministryoftesting.com/moments/8-years-in-the-motaverse-aj-wilson-finally-quacked",
-      "source": "Ministry of Testing",
-      "category": "engineering",
-      "publishedAt": "2026-12-12T11:50:33.000Z",
-      "tags": [],
-      "score": 55,
-      "priority": "MEDIUM",
-      "reason": [
-        "Ministry of Testing"
-      ]
-    },
-    {
-      "id": "ministry-of-testing-3940dc1f5c69488f",
-      "title": "Ujjwal Kumar Singh MoTaverse Quacked ",
-      "summary": "2026 at the MoTaverse was not about just learning, but also sharing. When the year started, I wanted to be more than just a passive observer. I tried so many new things this year from stepping in a...",
-      "description": "2026 at the MoTaverse was not about just learning, but also sharing. When the year started, I wanted to be more than just a passive observer. I tried so many new things this year from stepping in a...",
-      "url": "https://www.ministryoftesting.com/moments/ujjwal-kumar-singh-motaverse-quacked",
-      "source": "Ministry of Testing",
-      "category": "engineering",
-      "publishedAt": "2026-12-12T11:33:40.000Z",
-      "tags": [],
-      "score": 55,
-      "priority": "MEDIUM",
-      "reason": [
-        "Ministry of Testing"
-      ]
-    },
-    {
-      "id": "infoq-ea2b5ceaa707987c",
-      "title": "Cloudsmith Launches AI Skills Registry for Agent Skills Governance",
-      "summary": "At November KubeCon, Cloudsmith announced an AI Skills registry that hosts, caches, and governs agent skills and Claude plugins as versioned package types. The feature lets platform teams proxy truste...",
-      "description": "At November KubeCon, Cloudsmith announced an AI Skills registry that hosts, caches, and governs agent skills and Claude plugins as versioned package types. The feature lets platform teams proxy trusted GitHub repositories. By Claudio Masolo",
-      "url": "https://www.infoq.com/news/2026/12/cloudsmith-ai-skill-registry/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "id": "infoq-1f3c8de5cdf44ad8",
+      "title": "Azure DevOps Integration Arrives in the GitHub Copilot App",
+      "summary": "Microsoft has announced the public preview of Azure DevOps integration in the GitHub Copilot app, extending the coding agents in GitHub's desktop application to teams whose repositories live in Azure ...",
+      "description": "Microsoft has announced the public preview of Azure DevOps integration in the GitHub Copilot app, extending the coding agents in GitHub's desktop application to teams whose repositories live in Azure Repos. The integration lets agent sessions work directly with Azure DevOps repositories, covering branch creation, code changes, commits and pull requests. By Matt Saunders",
+      "url": "https://www.infoq.com/news/2026/12/azure-devops-copilot/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
       "source": "InfoQ",
-      "category": "ai",
-      "publishedAt": "2026-12-12T09:30:00.000Z",
+      "category": "tooling",
+      "publishedAt": "2026-12-15T09:00:00.000Z",
       "tags": [
         "github",
-        "feature",
-        "ai"
+        "devops"
       ],
-      "score": 70,
+      "score": 74,
       "priority": "HIGH",
       "reason": [
-        "agent"
+        "agent",
+        "recent"
+      ]
+    },
+    {
+      "id": "openai-297804c941d40c1c",
+      "title": "AI use is accelerating. So is the gap between companies.",
+      "summary": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.",
+      "description": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.",
+      "url": "https://openai.com/index/enterprise-ai-in-2027",
+      "source": "OpenAI",
+      "category": "ai",
+      "publishedAt": "2026-12-15T06:00:00.000Z",
+      "tags": [
+        "ai"
+      ],
+      "score": 73,
+      "priority": "HIGH",
+      "reason": [
+        "agent",
+        "recent"
+      ]
+    },
+    {
+      "id": "ministry-of-testing-f25c3fda302501bf",
+      "title": "Can AI run your manual tests? 🤖",
+      "summary": "Katalon TestOps now has a more powerful AI Test Runner that runs your existing manual test cases for you. Anh Chu (Lead Product Manager, Katalon True team) walks through this month’s four updates: ...",
+      "description": "Katalon TestOps now has a more powerful AI Test Runner that runs your existing manual test cases for you. Anh Chu (Lead Product Manager, Katalon True team) walks through this month’s four updates: ...",
+      "url": "https://www.ministryoftesting.com/moments/can-ai-run-your-manual-tests",
+      "source": "Ministry of Testing",
+      "category": "test-automation",
+      "publishedAt": "2026-12-15T04:19:30.000Z",
+      "tags": [
+        "update",
+        "ai"
+      ],
+      "score": 58,
+      "priority": "MEDIUM",
+      "reason": [
+        "Ministry of Testing",
+        "recent"
+      ]
+    },
+    {
+      "id": "ministry-of-testing-ea11152a999c4faf",
+      "title": "Systems thinking for quality engineers: How to find the causes behind software quality problems",
+      "summary": "How to map that system and fix the causes behind recurring defects and slow delivery.",
+      "description": "How to map that system and fix the causes behind recurring defects and slow delivery.",
+      "url": "https://www.ministryoftesting.com/insights/systems-thinking-for-quality-engineers-how-to-find-the-causes-behind-software-quality-problems",
+      "source": "Ministry of Testing",
+      "category": "engineering",
+      "publishedAt": "2026-12-15T01:48:00.000Z",
+      "tags": [],
+      "score": 57,
+      "priority": "MEDIUM",
+      "reason": [
+        "Ministry of Testing",
+        "recent"
+      ]
+    },
+    {
+      "id": "openai-974ad9b2839a5e5f",
+      "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+      "summary": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story.",
+      "description": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story.",
+      "url": "https://openai.com/index/norad-tracks-santa-2026",
+      "source": "OpenAI",
+      "category": "engineering",
+      "publishedAt": "2026-12-14T20:00:00.000Z",
+      "tags": [
+        "ai"
+      ],
+      "score": 51,
+      "priority": "MEDIUM",
+      "reason": [
+        "recent"
       ]
     }
   ]
