@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T14:52:59.631Z",
+  "generatedAt": "2026-12-16T09:03:07.911Z",
   "items": [
     {
       "id": "github-fb89575b05f0672d",
@@ -13,7 +13,7 @@
       "tags": [
         "test-automation"
       ],
-      "stars": 4673
+      "stars": 4776
     },
     {
       "id": "github-e21c8f834274070f",
@@ -27,7 +27,7 @@
       "tags": [
         "test-automation"
       ],
-      "stars": 280
+      "stars": 284
     },
     {
       "id": "github-5b11b065ae3bb2e7",
@@ -41,7 +41,7 @@
       "tags": [
         "test-automation"
       ],
-      "stars": 158
+      "stars": 159
     },
     {
       "id": "github-2388603d542f04fc",
@@ -55,7 +55,21 @@
       "tags": [
         "test-automation"
       ],
-      "stars": 126
+      "stars": 127
+    },
+    {
+      "id": "github-48d333686134ab08",
+      "title": "nemo-crypto/QA-Automation",
+      "summary": "AI-assisted test automation framework with Playwright, Appium and pytest for Web UI, REST APIs and Android/iOS. 自动化测试教学：Agent 工作流、页面对象、接口测试、测试报告与 CI。",
+      "description": "AI-assisted test automation framework with Playwright, Appium and pytest for Web UI, REST APIs and Android/iOS. 自动化测试教学：Agent 工作流、页面对象、接口测试、测试报告与 CI。",
+      "url": "https://github.com/nemo-crypto/QA-Automation",
+      "source": "GitHub",
+      "category": "test-automation",
+      "publishedAt": "2026-11-08T04:56:51Z",
+      "tags": [
+        "test-automation"
+      ],
+      "stars": 86
     },
     {
       "id": "github-3f7cd8b5b9dc6155",
@@ -70,20 +84,6 @@
         "test-automation"
       ],
       "stars": 85
-    },
-    {
-      "id": "github-48d333686134ab08",
-      "title": "nemo-crypto/QA-Automation",
-      "summary": "AI-assisted test automation framework with Playwright, Appium and pytest for Web UI, REST APIs and Android/iOS. 自动化测试教学：Agent 工作流、页面对象、接口测试、测试报告与 CI。",
-      "description": "AI-assisted test automation framework with Playwright, Appium and pytest for Web UI, REST APIs and Android/iOS. 自动化测试教学：Agent 工作流、页面对象、接口测试、测试报告与 CI。",
-      "url": "https://github.com/nemo-crypto/QA-Automation",
-      "source": "GitHub",
-      "category": "test-automation",
-      "publishedAt": "2026-11-08T04:56:51Z",
-      "tags": [
-        "test-automation"
-      ],
-      "stars": 84
     },
     {
       "id": "github-068c4bcb386429ac",
@@ -139,7 +139,7 @@
       "tags": [
         "e2e-testing"
       ],
-      "stars": 82
+      "stars": 106
     },
     {
       "id": "github-6fd7da3b622ae73d",
@@ -167,7 +167,7 @@
       "tags": [
         "ai-testing"
       ],
-      "stars": 83
+      "stars": 86
     }
   ]
 }
