@@ -1,87 +1,43 @@
 {
   "date": "2026-12-17",
-  "updatedAt": "2026-12-17T01:10:06.159Z",
+  "updatedAt": "2026-12-17T23:09:56.194Z",
   "sourcesScanned": 0,
   "storiesSelected": 10,
-  "lede": "Daily brief highlighting news and release topics",
+  "lede": "Daily brief highlighting news topics",
   "items": [
     {
-      "id": "ministry-of-testing-c521ff505f012168",
-      "title": "Social engineering testing: a practical guide for quality engineers",
-      "summary": "Social engineering testing checks how people, processes and controls hold up against manipulation.",
-      "description": "Social engineering testing checks how people, processes and controls hold up against manipulation.",
-      "url": "https://www.ministryoftesting.com/insights/social-engineering-testing-a-practical-guide-for-quality-engineers",
+      "id": "ministry-of-testing-c01c84ea2ddff140",
+      "title": "Alpha testing vs beta testing: differences, sequence, and real examples",
+      "summary": "Alpha testing vs beta testing comes down to who tests and how much control the team has. This guide compares the two, shows how alpha hands off to beta, and helps you decide which your release needs.",
+      "description": "Alpha testing vs beta testing comes down to who tests and how much control the team has. This guide compares the two, shows how alpha hands off to beta, and helps you decide which your release needs.",
+      "url": "https://www.ministryoftesting.com/insights/alpha-testing-vs-beta-testing-differences-sequence-and-real-examples",
       "source": "Ministry of Testing",
       "category": "qa-practice",
-      "publishedAt": "2026-12-16T23:11:00.000Z",
+      "publishedAt": "2026-12-17T20:25:00.000Z",
       "tags": [
-        "testing",
-        "ai"
+        "testing"
       ],
-      "score": 84,
-      "priority": "HIGH",
-      "reason": [
-        "testing",
-        "Ministry of Testing",
-        "recent"
-      ]
-    },
-    {
-      "id": "test-guild-da282f5b0e919aea",
-      "title": "The Proof Gap: The State of Test Automation 2027",
-      "summary": "Explore TestGuild&#8217;s 2027 test automation survey: AI adoption, Playwright selections, maintenance, budgets and the evidence behind AI-generated tests.",
-      "description": "Explore TestGuild&#8217;s 2027 test automation survey: AI adoption, Playwright selections, maintenance, budgets and the evidence behind AI-generated tests.",
-      "url": "https://testguild.com/state-of-test-automation-2027/",
-      "source": "Test Guild",
-      "category": "test-automation",
-      "publishedAt": "2026-12-16T22:57:52.000Z",
-      "tags": [
-        "playwright",
-        "automation",
-        "ai"
-      ],
-      "score": 149,
+      "score": 104,
       "priority": "CRITICAL",
       "reason": [
-        "test automation",
-        "automation",
-        "playwright",
-        "recent"
-      ]
-    },
-    {
-      "id": "ministry-of-testing-413e5d92e067536b",
-      "title": "The DOJ's new AI memo reads a lot like a test plan",
-      "summary": "At LuminosAI, we've been getting a lot of questions about the DOJ's new AI memo, so here's a quick breakdown for anyone testing AI! On December 3, the DOJ put out guidance for prosecutors on how to...",
-      "description": "At LuminosAI, we've been getting a lot of questions about the DOJ's new AI memo, so here's a quick breakdown for anyone testing AI! On December 3, the DOJ put out guidance for prosecutors on how to...",
-      "url": "https://www.ministryoftesting.com/moments/the-doj-s-new-ai-memo-reads-a-lot-like-a-test-plan",
-      "source": "Ministry of Testing",
-      "category": "test-automation",
-      "publishedAt": "2026-12-16T21:53:32.000Z",
-      "tags": [
         "testing",
-        "ai"
-      ],
-      "score": 84,
-      "priority": "HIGH",
-      "reason": [
-        "testing",
+        "release",
         "Ministry of Testing",
         "recent"
       ]
     },
     {
-      "id": "ministry-of-testing-ed93da3933b9b6d8",
-      "title": "AI-assisted testing roundtable 🎤",
-      "summary": "I enjoyed the last roundtable \"How are you actually doing AI-assisted testing?\" It was a real privilege to share the stage with Amy Roberts-Hoad, Parveen Khan, Ash Winter and Rosie Sherry.&nb...",
-      "description": "I enjoyed the last roundtable \"How are you actually doing AI-assisted testing?\" It was a real privilege to share the stage with Amy Roberts-Hoad, Parveen Khan, Ash Winter and Rosie Sherry.&nb...",
-      "url": "https://www.ministryoftesting.com/moments/ai-assisted-testing-roundtable",
+      "id": "ministry-of-testing-da249b00819672b8",
+      "title": "How to practice software testing: a hands-on guide",
+      "summary": "How to practice software testing on your own: run one repeatable loop on one practice app, from exploring and test design to bug reports and reflection, and keep what you make as portfolio material.",
+      "description": "How to practice software testing on your own: run one repeatable loop on one practice app, from exploring and test design to bug reports and reflection, and keep what you make as portfolio material.",
+      "url": "https://www.ministryoftesting.com/insights/how-to-practice-software-testing-a-hands-on-guide",
       "source": "Ministry of Testing",
       "category": "qa-practice",
-      "publishedAt": "2026-12-16T21:13:34.000Z",
+      "publishedAt": "2026-12-17T19:44:00.000Z",
       "tags": [
         "testing",
-        "ai"
+        "bug"
       ],
       "score": 84,
       "priority": "HIGH",
@@ -92,128 +48,160 @@
       ]
     },
     {
-      "id": "github-blog-8b3ae0f2ad6b9568",
-      "title": "How to use evals to make GitHub Copilot more effective",
-      "summary": "This step-by-step guide will help you make and improve the skills you use every day. The post How to use evals to make GitHub Copilot more effective appeared first on The GitHub Blog.",
-      "description": "This step-by-step guide will help you make and improve the skills you use every day. The post How to use evals to make GitHub Copilot more effective appeared first on The GitHub Blog.",
-      "url": "https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/",
-      "source": "GitHub Blog",
-      "category": "ai",
-      "publishedAt": "2026-12-16T17:31:44.000Z",
-      "tags": [
-        "github",
-        "ai"
-      ],
-      "score": 78,
-      "priority": "HIGH",
-      "reason": [
-        "evals",
-        "recent"
-      ]
-    },
-    {
-      "id": "pragmatic-engineer-691cda6ef4b472a7",
-      "title": "Building AI agents with Angie Jones",
-      "summary": "Agentic AI Foundation VP Angie Jones explains why roughly 95% AI adoption barely moved shipping speed at Block, and how engineers can build, test, and secure agents of their own.",
-      "description": "Agentic AI Foundation VP Angie Jones explains why roughly 95% AI adoption barely moved shipping speed at Block, and how engineers can build, test, and secure agents of their own.",
-      "url": "https://newsletter.pragmaticengineer.com/p/building-ai-agents-with-angie-jones",
-      "source": "Pragmatic Engineer",
-      "category": "ai",
-      "publishedAt": "2026-12-16T17:06:32.000Z",
-      "tags": [
-        "ai"
-      ],
-      "score": 83,
-      "priority": "HIGH",
-      "reason": [
-        "agent",
-        "Pragmatic Engineer",
-        "recent"
-      ]
-    },
-    {
-      "id": "storybook-releases-61efe619528dd2c8",
-      "title": "v11.0.7",
-      "summary": "11.0.7 Addon Vitest: Remove story globals and props from the test run tool - #38320, thanks @kasperpeulen! Core: Record setup, upgrades and start-up in storybook.lock - #38347, thanks @JReinhold! Core...",
-      "description": "11.0.7 Addon Vitest: Remove story globals and props from the test run tool - #38320, thanks @kasperpeulen! Core: Record setup, upgrades and start-up in storybook.lock - #38347, thanks @JReinhold! Core: Tell agents not to write storybook.lock with a script - #38353, thanks @JReinhold! Docgen: Document direct props, inherited interfaces and generic type parameters - #38252, thanks @kasperpeulen!",
-      "url": "https://github.com/storybookjs/storybook/releases/tag/v11.0.7",
-      "source": "Storybook Releases",
+      "id": "infoq-0eeec2abd8ee727b",
+      "title": "Google ML Kit Decisions API Brings Fast Text- and Image-Based Decisions to Android",
+      "summary": "Now in alpha, ML Kit Decisions API is designed for fast, structured, on-device decisions rather than open-ended text generation. It is intended for local classification and scoring, with more complex ...",
+      "description": "Now in alpha, ML Kit Decisions API is designed for fast, structured, on-device decisions rather than open-ended text generation. It is intended for local classification and scoring, with more complex tasks delegated to cloud-based Gemini models. By Sergio De Simone",
+      "url": "https://www.infoq.com/news/2026/12/google-ml-kit-decisions-alpha/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "source": "InfoQ",
       "category": "tooling",
-      "publishedAt": "2026-12-16T15:48:27.000Z",
+      "publishedAt": "2026-12-17T19:00:00.000Z",
       "tags": [
-        "vitest",
-        "github",
-        "release"
+        "api"
       ],
-      "score": 53,
+      "score": 54,
       "priority": "MEDIUM",
       "reason": [
         "recent"
       ]
     },
     {
-      "id": "infoq-ad659a5fc29f89bb",
-      "title": "Pixel: A React Toolkit for Pixel-Perfect Graphical Apps That Run Inside the Terminal",
-      "summary": "Zenbu-labs has released Pixel, an open-source toolkit for building graphical terminal applications with a TypeScript React API and a Rust rendering engine using the kitty graphics protocol. It include...",
-      "description": "Zenbu-labs has released Pixel, an open-source toolkit for building graphical terminal applications with a TypeScript React API and a Rust rendering engine using the kitty graphics protocol. It includes a Chromium WebView component and supports macOS and Linux. Windows works through WSL. It also underlies the company's terminal-browser project. By Daniel Curtis",
-      "url": "https://www.infoq.com/news/2026/12/pixel-react-terminal/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "source": "InfoQ",
-      "category": "tooling",
-      "publishedAt": "2026-12-16T15:38:00.000Z",
-      "tags": [
-        "typescript",
-        "react",
-        "api"
-      ],
-      "score": 88,
-      "priority": "HIGH",
-      "reason": [
-        "typescript",
-        "release",
-        "recent"
-      ]
-    },
-    {
-      "id": "ministry-of-testing-1cb9df3c830e858f",
-      "title": "WonderProxy blog post: Automating our HubSpot handoff and why testing did the heavy lifting. ",
-      "summary": "This week's WonderProxy blog article is all about why having AI create the code is only the beginning of the journey. Vikash Raj gupta shares his #AI use case of automation in Automating our HubSpo...",
-      "description": "This week's WonderProxy blog article is all about why having AI create the code is only the beginning of the journey. Vikash Raj gupta shares his #AI use case of automation in Automating our HubSpo...",
-      "url": "https://www.ministryoftesting.com/moments/wonderproxy-blog-post-automating-our-hubspot-handoff-and-why-testing-did-the-heavy-lifting",
-      "source": "Ministry of Testing",
+      "id": "pragmatic-engineer-70abe34753ccddb7",
+      "title": "The Pulse: Why did Outlook Email go down for 24 hours?",
+      "summary": "Inside Microsoft&#8217;s largest-ever outage, the lobbying-fueled war against open models, IBM HashiCorp&#8217;s biggest-ever outage & security incident, and more",
+      "description": "Inside Microsoft&#8217;s largest-ever outage, the lobbying-fueled war against open models, IBM HashiCorp&#8217;s biggest-ever outage & security incident, and more",
+      "url": "https://newsletter.pragmaticengineer.com/p/the-pulse-why-did-outlook-email-go",
+      "source": "Pragmatic Engineer",
       "category": "qa-practice",
-      "publishedAt": "2026-12-16T15:06:03.000Z",
+      "publishedAt": "2026-12-17T18:23:06.000Z",
       "tags": [
-        "testing",
-        "automation",
+        "security",
         "ai"
       ],
-      "score": 108,
+      "score": 114,
       "priority": "CRITICAL",
       "reason": [
-        "testing",
-        "automation",
-        "Ministry of Testing",
+        "security",
+        "incident",
+        "Pragmatic Engineer",
         "recent"
       ]
     },
     {
-      "id": "infoq-aa5ed2059f23b60f",
-      "title": "Github Introduces Agent Host Protocol for Cross-Device AI Agent Sessions",
-      "summary": "GitHub introduced the open Agent Host Protocol (AHP), enabling AI agent sessions to continue across editors, mobile apps, and cloud environments. It uses URI-identified channels and reducer-based stat...",
-      "description": "GitHub introduced the open Agent Host Protocol (AHP), enabling AI agent sessions to continue across editors, mobile apps, and cloud environments. It uses URI-identified channels and reducer-based state to synchronize clients, reconcile interrupted actions, and support TypeScript and Rust implementations. By Leela Kumili",
-      "url": "https://www.infoq.com/news/2026/12/github-agent-host-protocol/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "source": "InfoQ",
+      "id": "openai-87588e29dd0215bb",
+      "title": "Global post-election report",
+      "summary": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.",
+      "description": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.",
+      "url": "https://openai.com/index/global-post-election-report",
+      "source": "OpenAI",
       "category": "ai",
-      "publishedAt": "2026-12-16T14:56:00.000Z",
+      "publishedAt": "2026-12-17T17:00:00.000Z",
       "tags": [
-        "typescript",
-        "github",
         "ai"
       ],
       "score": 73,
       "priority": "HIGH",
       "reason": [
-        "agent",
+        "reliab",
+        "recent"
+      ]
+    },
+    {
+      "id": "ministry-of-testing-4c887158acc2b1d4",
+      "title": "Profile banners are here",
+      "summary": "Professional Members can now add a banner to the top of their MoTaverse profile page",
+      "description": "Professional Members can now add a banner to the top of their MoTaverse profile page",
+      "url": "https://www.ministryoftesting.com/news/profile-banners-are-here",
+      "source": "Ministry of Testing",
+      "category": "engineering",
+      "publishedAt": "2026-12-17T16:51:00.000Z",
+      "tags": [],
+      "score": 58,
+      "priority": "MEDIUM",
+      "reason": [
+        "Ministry of Testing",
+        "recent"
+      ]
+    },
+    {
+      "id": "martin-fowler-08f5432b8e44e3d0",
+      "title": "Owning the story and outsourcing visuals to AI",
+      "summary": "AI can generate your slides and videos, but it does best after you've nailed your narrative. Writing your narrative as a speech or script gives AI a tight specification to design against &#x2014; the ...",
+      "description": "AI can generate your slides and videos, but it does best after you've nailed your narrative. Writing your narrative as a speech or script gives AI a tight specification to design against &#x2014; the same way a voiceover or piece-to-camera constrains AI-generated motion graphics. One-shotting the whole process without that discipline produces generic, wordy slides and plausible-sounding slop.",
+      "url": "https://martinfowler.com/articles/never-send-slides/owning-the-story.html",
+      "source": "Martin Fowler",
+      "category": "engineering",
+      "publishedAt": "2026-12-17T14:36:00.000Z",
+      "tags": [
+        "ai"
+      ],
+      "score": 63,
+      "priority": "MEDIUM",
+      "reason": [
+        "Martin Fowler",
+        "recent"
+      ]
+    },
+    {
+      "id": "kent-beck-bc1658bec261071d",
+      "title": "Human Need: Mastery",
+      "summary": "How would the genie look differently if it enabled users to master the topics it was applying?",
+      "description": "How would the genie look differently if it enabled users to master the topics it was applying?",
+      "url": "https://newsletter.kentbeck.com/p/human-need-mastery",
+      "source": "Kent Beck",
+      "category": "engineering",
+      "publishedAt": "2026-12-17T14:29:29.000Z",
+      "tags": [],
+      "score": 63,
+      "priority": "MEDIUM",
+      "reason": [
+        "Kent Beck",
+        "recent"
+      ]
+    },
+    {
+      "id": "infoq-42c7a51e5c0ee09d",
+      "title": "TanStack Start 1.0 Ships as Stable, Pitching Explicit APIs and 5.5x SSR Throughput Gains",
+      "summary": "TanStack Start, a full-stack framework for React and Solid, reached a stable 1.0 release on 13 October 2026. It requires Vite 8 and includes breaking changes from the RC, such as the removal of useSes...",
+      "description": "TanStack Start, a full-stack framework for React and Solid, reached a stable 1.0 release on 13 October 2026. It requires Vite 8 and includes breaking changes from the RC, such as the removal of useSession. React Server Components remain experimental. Team and third-party benchmarks report throughput gains over earlier builds and React Router. By Daniel Curtis",
+      "url": "https://www.infoq.com/news/2026/12/tanstack-start-v1-stable/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "source": "InfoQ",
+      "category": "tooling",
+      "publishedAt": "2026-12-17T13:21:00.000Z",
+      "tags": [
+        "react",
+        "api",
+        "ai"
+      ],
+      "score": 108,
+      "priority": "CRITICAL",
+      "reason": [
+        "breaking",
+        "release",
+        "recent"
+      ]
+    },
+    {
+      "id": "ministry-of-testing-a5ab6edb9cd1e9fc",
+      "title": "10 AI-assisted test automation practices teams are using today",
+      "summary": "What does AI-assisted testing look like when the suites are real and the pull requests keep coming?",
+      "description": "What does AI-assisted testing look like when the suites are real and the pull requests keep coming?",
+      "url": "https://www.ministryoftesting.com/insights/10-ai-assisted-test-automation-practices-teams-are-using-today",
+      "source": "Ministry of Testing",
+      "category": "test-automation",
+      "publishedAt": "2026-12-17T13:17:00.000Z",
+      "tags": [
+        "testing",
+        "automation",
+        "ai"
+      ],
+      "score": 158,
+      "priority": "CRITICAL",
+      "reason": [
+        "test automation",
+        "testing",
+        "automation",
+        "Ministry of Testing",
         "recent"
       ]
     }
