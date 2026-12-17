@@ -1,205 +1,216 @@
 {
-  "date": "2026-12-16",
-  "updatedAt": "2026-12-16T09:03:04.482Z",
+  "date": "2026-12-17",
+  "updatedAt": "2026-12-17T01:10:06.159Z",
   "articles": [
     {
-      "id": "ministry-of-testing-331d1b80e854de57",
-      "title": "The one and only wrap worth sharing",
-      "summary": "I am very grateful and happy to be able to join, learn and meet amazing people in this space.It's a wrap!https://media.tenor.com/GWHK4WExszoAAAAM/it's-a-wrap-star-wars.gif",
-      "description": "I am very grateful and happy to be able to join, learn and meet amazing people in this space.It's a wrap!https://media.tenor.com/GWHK4WExszoAAAAM/it's-a-wrap-star-wars.gif",
-      "url": "https://www.ministryoftesting.com/moments/the-one-and-only-wrap-worth-sharing",
+      "id": "ministry-of-testing-c521ff505f012168",
+      "title": "Social engineering testing: a practical guide for quality engineers",
+      "summary": "Social engineering testing checks how people, processes and controls hold up against manipulation.",
+      "description": "Social engineering testing checks how people, processes and controls hold up against manipulation.",
+      "url": "https://www.ministryoftesting.com/insights/social-engineering-testing-a-practical-guide-for-quality-engineers",
       "source": "Ministry of Testing",
-      "category": "engineering",
-      "publishedAt": "2026-12-16T08:18:13.000Z",
-      "tags": [],
-      "score": 59,
-      "priority": "MEDIUM",
+      "category": "qa-practice",
+      "publishedAt": "2026-12-16T23:11:00.000Z",
+      "tags": [
+        "testing",
+        "ai"
+      ],
+      "score": 84,
+      "priority": "HIGH",
       "reason": [
+        "testing",
         "Ministry of Testing",
         "recent"
       ]
     },
     {
-      "id": "infoq-c69a5034456cb16f",
-      "title": "Scaling Git for Agents: Inside Cloudflare’s 40 Million Repository Architecture",
-      "summary": "Cloudflare has shared the engineering work behind scaling Artifacts, its Git hosting service, to more than 40 million repositories following a fivefold increase in just 90 days. The company now handle...",
-      "description": "Cloudflare has shared the engineering work behind scaling Artifacts, its Git hosting service, to more than 40 million repositories following a fivefold increase in just 90 days. The company now handles approximately 1.5 billion operations per month, with its growth driven largely by development platforms creating small, short-lived repositories on demand. By Matt Foster",
-      "url": "https://www.infoq.com/news/2026/12/cloudflare-git/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "source": "InfoQ",
-      "category": "engineering",
-      "publishedAt": "2026-12-16T07:00:00.000Z",
-      "tags": [],
-      "score": 89,
+      "id": "test-guild-da282f5b0e919aea",
+      "title": "The Proof Gap: The State of Test Automation 2027",
+      "summary": "Explore TestGuild&#8217;s 2027 test automation survey: AI adoption, Playwright selections, maintenance, budgets and the evidence behind AI-generated tests.",
+      "description": "Explore TestGuild&#8217;s 2027 test automation survey: AI adoption, Playwright selections, maintenance, budgets and the evidence behind AI-generated tests.",
+      "url": "https://testguild.com/state-of-test-automation-2027/",
+      "source": "Test Guild",
+      "category": "test-automation",
+      "publishedAt": "2026-12-16T22:57:52.000Z",
+      "tags": [
+        "playwright",
+        "automation",
+        "ai"
+      ],
+      "score": 149,
+      "priority": "CRITICAL",
+      "reason": [
+        "test automation",
+        "automation",
+        "playwright",
+        "recent"
+      ]
+    },
+    {
+      "id": "ministry-of-testing-413e5d92e067536b",
+      "title": "The DOJ's new AI memo reads a lot like a test plan",
+      "summary": "At LuminosAI, we've been getting a lot of questions about the DOJ's new AI memo, so here's a quick breakdown for anyone testing AI! On December 3, the DOJ put out guidance for prosecutors on how to...",
+      "description": "At LuminosAI, we've been getting a lot of questions about the DOJ's new AI memo, so here's a quick breakdown for anyone testing AI! On December 3, the DOJ put out guidance for prosecutors on how to...",
+      "url": "https://www.ministryoftesting.com/moments/the-doj-s-new-ai-memo-reads-a-lot-like-a-test-plan",
+      "source": "Ministry of Testing",
+      "category": "test-automation",
+      "publishedAt": "2026-12-16T21:53:32.000Z",
+      "tags": [
+        "testing",
+        "ai"
+      ],
+      "score": 84,
+      "priority": "HIGH",
+      "reason": [
+        "testing",
+        "Ministry of Testing",
+        "recent"
+      ]
+    },
+    {
+      "id": "ministry-of-testing-ed93da3933b9b6d8",
+      "title": "AI-assisted testing roundtable 🎤",
+      "summary": "I enjoyed the last roundtable \"How are you actually doing AI-assisted testing?\" It was a real privilege to share the stage with Amy Roberts-Hoad, Parveen Khan, Ash Winter and Rosie Sherry.&nb...",
+      "description": "I enjoyed the last roundtable \"How are you actually doing AI-assisted testing?\" It was a real privilege to share the stage with Amy Roberts-Hoad, Parveen Khan, Ash Winter and Rosie Sherry.&nb...",
+      "url": "https://www.ministryoftesting.com/moments/ai-assisted-testing-roundtable",
+      "source": "Ministry of Testing",
+      "category": "qa-practice",
+      "publishedAt": "2026-12-16T21:13:34.000Z",
+      "tags": [
+        "testing",
+        "ai"
+      ],
+      "score": 84,
+      "priority": "HIGH",
+      "reason": [
+        "testing",
+        "Ministry of Testing",
+        "recent"
+      ]
+    },
+    {
+      "id": "github-blog-8b3ae0f2ad6b9568",
+      "title": "How to use evals to make GitHub Copilot more effective",
+      "summary": "This step-by-step guide will help you make and improve the skills you use every day. The post How to use evals to make GitHub Copilot more effective appeared first on The GitHub Blog.",
+      "description": "This step-by-step guide will help you make and improve the skills you use every day. The post How to use evals to make GitHub Copilot more effective appeared first on The GitHub Blog.",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/",
+      "source": "GitHub Blog",
+      "category": "ai",
+      "publishedAt": "2026-12-16T17:31:44.000Z",
+      "tags": [
+        "github",
+        "ai"
+      ],
+      "score": 78,
+      "priority": "HIGH",
+      "reason": [
+        "evals",
+        "recent"
+      ]
+    },
+    {
+      "id": "pragmatic-engineer-691cda6ef4b472a7",
+      "title": "Building AI agents with Angie Jones",
+      "summary": "Agentic AI Foundation VP Angie Jones explains why roughly 95% AI adoption barely moved shipping speed at Block, and how engineers can build, test, and secure agents of their own.",
+      "description": "Agentic AI Foundation VP Angie Jones explains why roughly 95% AI adoption barely moved shipping speed at Block, and how engineers can build, test, and secure agents of their own.",
+      "url": "https://newsletter.pragmaticengineer.com/p/building-ai-agents-with-angie-jones",
+      "source": "Pragmatic Engineer",
+      "category": "ai",
+      "publishedAt": "2026-12-16T17:06:32.000Z",
+      "tags": [
+        "ai"
+      ],
+      "score": 83,
       "priority": "HIGH",
       "reason": [
         "agent",
-        "architecture",
+        "Pragmatic Engineer",
         "recent"
       ]
     },
     {
-      "id": "ministry-of-testing-36c0f925dc0c18ad",
-      "title": "My Motaverse 2026 Reflections !!",
-      "summary": "My Motaverse 2026 journey has been amazing. It’s a wonderful example of how we grow within the community when we are surrounded by like-minded people, talented minds and fellow testers who always e...",
-      "description": "My Motaverse 2026 journey has been amazing. It’s a wonderful example of how we grow within the community when we are surrounded by like-minded people, talented minds and fellow testers who always e...",
-      "url": "https://www.ministryoftesting.com/moments/my-motaverse-2026-reflections",
-      "source": "Ministry of Testing",
-      "category": "qa-practice",
-      "publishedAt": "2026-12-15T22:34:44.000Z",
-      "tags": [],
-      "score": 58,
+      "id": "storybook-releases-61efe619528dd2c8",
+      "title": "v11.0.7",
+      "summary": "11.0.7 Addon Vitest: Remove story globals and props from the test run tool - #38320, thanks @kasperpeulen! Core: Record setup, upgrades and start-up in storybook.lock - #38347, thanks @JReinhold! Core...",
+      "description": "11.0.7 Addon Vitest: Remove story globals and props from the test run tool - #38320, thanks @kasperpeulen! Core: Record setup, upgrades and start-up in storybook.lock - #38347, thanks @JReinhold! Core: Tell agents not to write storybook.lock with a script - #38353, thanks @JReinhold! Docgen: Document direct props, inherited interfaces and generic type parameters - #38252, thanks @kasperpeulen!",
+      "url": "https://github.com/storybookjs/storybook/releases/tag/v11.0.7",
+      "source": "Storybook Releases",
+      "category": "tooling",
+      "publishedAt": "2026-12-16T15:48:27.000Z",
+      "tags": [
+        "vitest",
+        "github",
+        "release"
+      ],
+      "score": 53,
       "priority": "MEDIUM",
       "reason": [
-        "Ministry of Testing",
         "recent"
       ]
     },
     {
-      "id": "test-guild-3414e4e26150fba5",
-      "title": "Playwright MCP vs AI Testing Agents: The Runner Is Only the Hands with Dan Belcher",
-      "summary": "About This Episode: This episode is sponsored by mabl. ▶ TRY mabl FREE FOR 14 DAYS: testgld.link/FreeTrail If an AI [&hellip;]",
-      "description": "About This Episode: This episode is sponsored by mabl. ▶ TRY mabl FREE FOR 14 DAYS: testgld.link/FreeTrail If an AI [&hellip;]",
-      "url": "https://testguild.com/podcast/a616-dan/",
-      "source": "Test Guild",
-      "category": "ai",
-      "publishedAt": "2026-12-15T19:21:32.000Z",
+      "id": "infoq-ad659a5fc29f89bb",
+      "title": "Pixel: A React Toolkit for Pixel-Perfect Graphical Apps That Run Inside the Terminal",
+      "summary": "Zenbu-labs has released Pixel, an open-source toolkit for building graphical terminal applications with a TypeScript React API and a Rust rendering engine using the kitty graphics protocol. It include...",
+      "description": "Zenbu-labs has released Pixel, an open-source toolkit for building graphical terminal applications with a TypeScript React API and a Rust rendering engine using the kitty graphics protocol. It includes a Chromium WebView component and supports macOS and Linux. Windows works through WSL. It also underlies the company's terminal-browser project. By Daniel Curtis",
+      "url": "https://www.infoq.com/news/2026/12/pixel-react-terminal/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "source": "InfoQ",
+      "category": "tooling",
+      "publishedAt": "2026-12-16T15:38:00.000Z",
+      "tags": [
+        "typescript",
+        "react",
+        "api"
+      ],
+      "score": 88,
+      "priority": "HIGH",
+      "reason": [
+        "typescript",
+        "release",
+        "recent"
+      ]
+    },
+    {
+      "id": "ministry-of-testing-1cb9df3c830e858f",
+      "title": "WonderProxy blog post: Automating our HubSpot handoff and why testing did the heavy lifting. ",
+      "summary": "This week's WonderProxy blog article is all about why having AI create the code is only the beginning of the journey. Vikash Raj gupta shares his #AI use case of automation in Automating our HubSpo...",
+      "description": "This week's WonderProxy blog article is all about why having AI create the code is only the beginning of the journey. Vikash Raj gupta shares his #AI use case of automation in Automating our HubSpo...",
+      "url": "https://www.ministryoftesting.com/moments/wonderproxy-blog-post-automating-our-hubspot-handoff-and-why-testing-did-the-heavy-lifting",
+      "source": "Ministry of Testing",
+      "category": "qa-practice",
+      "publishedAt": "2026-12-16T15:06:03.000Z",
       "tags": [
         "testing",
-        "playwright",
+        "automation",
         "ai"
       ],
-      "score": 182,
+      "score": 108,
       "priority": "CRITICAL",
       "reason": [
         "testing",
-        "playwright",
-        "mcp",
-        "agent",
-        "ai testing",
-        "recent"
-      ]
-    },
-    {
-      "id": "netflix-techblog-411285c0e8241ccf",
-      "title": "Isolating, observing and controlling AI agents",
-      "summary": "How Netflix sandboxed agents without slowing developers downAlex Burnos, Ian Haken, Josh Leder, Justice Cassel, Scott BehrensAt Netflix we embrace AI agents for tasks ranging from internal productivit...",
-      "description": "How Netflix sandboxed agents without slowing developers downAlex Burnos, Ian Haken, Josh Leder, Justice Cassel, Scott BehrensAt Netflix we embrace AI agents for tasks ranging from internal productivity to member-facing workflows. Our infrastructure trusts developers.",
-      "url": "https://netflixtechblog.com/isolating-observing-and-controlling-ai-agents-c8f6e4c505e7?source=rss----2615bd06b42e---4",
-      "source": "Netflix TechBlog",
-      "category": "qa-practice",
-      "publishedAt": "2026-12-15T18:05:53.000Z",
-      "tags": [
-        "github",
-        "rest",
-        "graphql",
-        "security",
-        "bug",
-        "ai"
-      ],
-      "score": 82,
-      "priority": "HIGH",
-      "reason": [
-        "agent",
-        "Netflix",
-        "recent"
-      ]
-    },
-    {
-      "id": "netflix-techblog-9c271923c23c6231",
-      "title": "How Netflix Sees Inside GenAI Requests",
-      "summary": "By Dharamendra Kumar, Luis Pollo and David Leen.IntroductionAt Netflix, understanding a GenAI interaction requires more than its latency or status code. Engineers need to inspect what an application s...",
-      "description": "By Dharamendra Kumar, Luis Pollo and David Leen.IntroductionAt Netflix, understanding a GenAI interaction requires more than its latency or status code. Engineers need to inspect what an application sent to a model or tool and what came back.",
-      "url": "https://netflixtechblog.com/how-netflix-sees-inside-genai-requests-09a835d6335a?source=rss----2615bd06b42e---4",
-      "source": "Netflix TechBlog",
-      "category": "qa-practice",
-      "publishedAt": "2026-12-15T18:05:43.000Z",
-      "tags": [
-        "github",
-        "api",
-        "rest",
-        "security",
-        "ai"
-      ],
-      "score": 62,
-      "priority": "MEDIUM",
-      "reason": [
-        "Netflix",
-        "recent"
-      ]
-    },
-    {
-      "id": "openai-e86aae62215a24bc",
-      "title": "Dynamic Weird Machine Programming",
-      "summary": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
-      "description": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
-      "url": "https://openai.com/index/dynamic-weird-machine-programming",
-      "source": "OpenAI",
-      "category": "ai",
-      "publishedAt": "2026-12-15T18:00:00.000Z",
-      "tags": [
-        "ai"
-      ],
-      "score": 72,
-      "priority": "HIGH",
-      "reason": [
-        "reliab",
-        "recent"
-      ]
-    },
-    {
-      "id": "openai-4e15380ee7ce05b5",
-      "title": "The judgement bubble",
-      "summary": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
-      "description": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
-      "url": "https://openai.com/index/the-judgement-bubble",
-      "source": "OpenAI",
-      "category": "ai",
-      "publishedAt": "2026-12-15T18:00:00.000Z",
-      "tags": [
-        "ai"
-      ],
-      "score": 52,
-      "priority": "MEDIUM",
-      "reason": [
-        "recent"
-      ]
-    },
-    {
-      "id": "ministry-of-testing-ad4636dfee1209db",
-      "title": "The AI doom and gloom mindset can go in the bin",
-      "summary": "Putting something in the bin means to bannish it, to get rid, and to say goodbye. I shared the following during the This Week In Quality In the Bin special (podcast episode coming soon), co-hosted ...",
-      "description": "Putting something in the bin means to bannish it, to get rid, and to say goodbye. I shared the following during the This Week In Quality In the Bin special (podcast episode coming soon), co-hosted ...",
-      "url": "https://www.ministryoftesting.com/moments/the-ai-doom-and-gloom-mindset-can-go-in-the-bin",
-      "source": "Ministry of Testing",
-      "category": "ai",
-      "publishedAt": "2026-12-15T17:53:52.000Z",
-      "tags": [
-        "ai"
-      ],
-      "score": 57,
-      "priority": "MEDIUM",
-      "reason": [
+        "automation",
         "Ministry of Testing",
         "recent"
       ]
     },
     {
-      "id": "pragmatic-engineer-a07ea9273c66a06c",
-      "title": "One dev, a new language, three months: the story of Exact",
-      "summary": "The creator of Expo built a new &#8220;AI-native&#8221; language and framework to address issues with React Native. A near-impossible project only last year, it has been pulled off (almost) solo in ju...",
-      "description": "The creator of Expo built a new &#8220;AI-native&#8221; language and framework to address issues with React Native. A near-impossible project only last year, it has been pulled off (almost) solo in just 3 months.",
-      "url": "https://newsletter.pragmaticengineer.com/p/exact-deepdive",
-      "source": "Pragmatic Engineer",
-      "category": "tooling",
-      "publishedAt": "2026-12-15T17:37:25.000Z",
+      "id": "infoq-aa5ed2059f23b60f",
+      "title": "Github Introduces Agent Host Protocol for Cross-Device AI Agent Sessions",
+      "summary": "GitHub introduced the open Agent Host Protocol (AHP), enabling AI agent sessions to continue across editors, mobile apps, and cloud environments. It uses URI-identified channels and reducer-based stat...",
+      "description": "GitHub introduced the open Agent Host Protocol (AHP), enabling AI agent sessions to continue across editors, mobile apps, and cloud environments. It uses URI-identified channels and reducer-based state to synchronize clients, reconcile interrupted actions, and support TypeScript and Rust implementations. By Leela Kumili",
+      "url": "https://www.infoq.com/news/2026/12/github-agent-host-protocol/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "source": "InfoQ",
+      "category": "ai",
+      "publishedAt": "2026-12-16T14:56:00.000Z",
       "tags": [
-        "react",
+        "typescript",
+        "github",
         "ai"
       ],
-      "score": 62,
-      "priority": "MEDIUM",
+      "score": 73,
+      "priority": "HIGH",
       "reason": [
-        "Pragmatic Engineer",
+        "agent",
         "recent"
       ]
     }
