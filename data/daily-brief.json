@@ -1,120 +1,73 @@
 {
-  "date": "2026-12-17",
-  "updatedAt": "2026-12-17T23:09:56.194Z",
+  "date": "2026-12-18",
+  "updatedAt": "2026-12-18T23:10:09.239Z",
   "sourcesScanned": 0,
   "storiesSelected": 10,
-  "lede": "Daily brief highlighting news topics",
+  "lede": "Daily brief highlighting news and release topics",
   "items": [
     {
-      "id": "ministry-of-testing-c01c84ea2ddff140",
-      "title": "Alpha testing vs beta testing: differences, sequence, and real examples",
-      "summary": "Alpha testing vs beta testing comes down to who tests and how much control the team has. This guide compares the two, shows how alpha hands off to beta, and helps you decide which your release needs.",
-      "description": "Alpha testing vs beta testing comes down to who tests and how much control the team has. This guide compares the two, shows how alpha hands off to beta, and helps you decide which your release needs.",
-      "url": "https://www.ministryoftesting.com/insights/alpha-testing-vs-beta-testing-differences-sequence-and-real-examples",
-      "source": "Ministry of Testing",
-      "category": "qa-practice",
-      "publishedAt": "2026-12-17T20:25:00.000Z",
-      "tags": [
-        "testing"
-      ],
-      "score": 104,
-      "priority": "CRITICAL",
-      "reason": [
-        "testing",
-        "release",
-        "Ministry of Testing",
-        "recent"
-      ]
-    },
-    {
-      "id": "ministry-of-testing-da249b00819672b8",
-      "title": "How to practice software testing: a hands-on guide",
-      "summary": "How to practice software testing on your own: run one repeatable loop on one practice app, from exploring and test design to bug reports and reflection, and keep what you make as portfolio material.",
-      "description": "How to practice software testing on your own: run one repeatable loop on one practice app, from exploring and test design to bug reports and reflection, and keep what you make as portfolio material.",
-      "url": "https://www.ministryoftesting.com/insights/how-to-practice-software-testing-a-hands-on-guide",
-      "source": "Ministry of Testing",
-      "category": "qa-practice",
-      "publishedAt": "2026-12-17T19:44:00.000Z",
-      "tags": [
-        "testing",
-        "bug"
-      ],
-      "score": 84,
-      "priority": "HIGH",
-      "reason": [
-        "testing",
-        "Ministry of Testing",
-        "recent"
-      ]
-    },
-    {
-      "id": "infoq-0eeec2abd8ee727b",
-      "title": "Google ML Kit Decisions API Brings Fast Text- and Image-Based Decisions to Android",
-      "summary": "Now in alpha, ML Kit Decisions API is designed for fast, structured, on-device decisions rather than open-ended text generation. It is intended for local classification and scoring, with more complex ...",
-      "description": "Now in alpha, ML Kit Decisions API is designed for fast, structured, on-device decisions rather than open-ended text generation. It is intended for local classification and scoring, with more complex tasks delegated to cloud-based Gemini models. By Sergio De Simone",
-      "url": "https://www.infoq.com/news/2026/12/google-ml-kit-decisions-alpha/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "source": "InfoQ",
-      "category": "tooling",
-      "publishedAt": "2026-12-17T19:00:00.000Z",
-      "tags": [
-        "api"
-      ],
-      "score": 54,
+      "id": "cloudflare-60f468f820b84ff8",
+      "title": "Observing BGP during an RPKI outage",
+      "summary": "On November 18, 2026, the RIPE NCC published a renewed RPKI Trust Anchor certificate that caused an RPKI outage for some networks. Here we take a look at how this RPKI outage impacted BGP, and suggest...",
+      "description": "On November 18, 2026, the RIPE NCC published a renewed RPKI Trust Anchor certificate that caused an RPKI outage for some networks. Here we take a look at how this RPKI outage impacted BGP, and suggest mitigations for the future.",
+      "url": "https://blog.cloudflare.com/bgp-during-rpki-outage/",
+      "source": "Cloudflare",
+      "category": "engineering",
+      "publishedAt": "2026-12-18T16:45:08.000Z",
+      "tags": [],
+      "score": 53,
       "priority": "MEDIUM",
       "reason": [
         "recent"
       ]
     },
     {
-      "id": "pragmatic-engineer-70abe34753ccddb7",
-      "title": "The Pulse: Why did Outlook Email go down for 24 hours?",
-      "summary": "Inside Microsoft&#8217;s largest-ever outage, the lobbying-fueled war against open models, IBM HashiCorp&#8217;s biggest-ever outage & security incident, and more",
-      "description": "Inside Microsoft&#8217;s largest-ever outage, the lobbying-fueled war against open models, IBM HashiCorp&#8217;s biggest-ever outage & security incident, and more",
-      "url": "https://newsletter.pragmaticengineer.com/p/the-pulse-why-did-outlook-email-go",
-      "source": "Pragmatic Engineer",
-      "category": "qa-practice",
-      "publishedAt": "2026-12-17T18:23:06.000Z",
-      "tags": [
-        "security",
-        "ai"
-      ],
-      "score": 114,
-      "priority": "CRITICAL",
-      "reason": [
-        "security",
-        "incident",
-        "Pragmatic Engineer",
-        "recent"
-      ]
-    },
-    {
-      "id": "openai-87588e29dd0215bb",
-      "title": "Global post-election report",
-      "summary": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.",
-      "description": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.",
-      "url": "https://openai.com/index/global-post-election-report",
-      "source": "OpenAI",
+      "id": "infoq-4b6f7c243dfb79ed",
+      "title": "QCon AI NY 2026 - When Software Becomes a User: Identity and Authorization for Agents in Production",
+      "summary": "At QCon AI New York 2026, Nancy Wang, who leads Cyber Products at OpenAI, opened the conference arguing that authorization, not authentication, is the hard problem for agents in production. The keynot...",
+      "description": "At QCon AI New York 2026, Nancy Wang, who leads Cyber Products at OpenAI, opened the conference arguing that authorization, not authentication, is the hard problem for agents in production. The keynote covered task-scoped grants that narrow as they are delegated, revocation that services actually check and verified loops in which an agent earns each permission with evidence. By Andrew Hoblitzell",
+      "url": "https://www.infoq.com/news/2026/12/agent-identity-authorization/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "source": "InfoQ",
       "category": "ai",
-      "publishedAt": "2026-12-17T17:00:00.000Z",
+      "publishedAt": "2026-12-18T16:18:00.000Z",
       "tags": [
         "ai"
       ],
       "score": 73,
       "priority": "HIGH",
       "reason": [
-        "reliab",
+        "agent",
         "recent"
       ]
     },
     {
-      "id": "ministry-of-testing-4c887158acc2b1d4",
-      "title": "Profile banners are here",
-      "summary": "Professional Members can now add a banner to the top of their MoTaverse profile page",
-      "description": "Professional Members can now add a banner to the top of their MoTaverse profile page",
-      "url": "https://www.ministryoftesting.com/news/profile-banners-are-here",
+      "id": "github-blog-335585030f1da7f4",
+      "title": "Adding custom CodeQL queries to Code Scanning",
+      "summary": "Learn how to configure options in the advanced setup and add custom CodeQL queries. The post Adding custom CodeQL queries to Code Scanning appeared first on The GitHub Blog.",
+      "description": "Learn how to configure options in the advanced setup and add custom CodeQL queries. The post Adding custom CodeQL queries to Code Scanning appeared first on The GitHub Blog.",
+      "url": "https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning/",
+      "source": "GitHub Blog",
+      "category": "qa-practice",
+      "publishedAt": "2026-12-18T16:00:00.000Z",
+      "tags": [
+        "github",
+        "security"
+      ],
+      "score": 53,
+      "priority": "MEDIUM",
+      "reason": [
+        "recent"
+      ]
+    },
+    {
+      "id": "ministry-of-testing-8e59650ab180608d",
+      "title": "This Year in Quality: conversations, care, and confidence",
+      "summary": "A celebration of the MoTaverse's growth in 2026, reflecting on community achievements, personal milestones, and new opportunities for learning and connection in 2027.",
+      "description": "A celebration of the MoTaverse's growth in 2026, reflecting on community achievements, personal milestones, and new opportunities for learning and connection in 2027.",
+      "url": "https://www.ministryoftesting.com/media-sessions/this-year-in-quality-conversations-care-and-confidence",
       "source": "Ministry of Testing",
       "category": "engineering",
-      "publishedAt": "2026-12-17T16:51:00.000Z",
+      "publishedAt": "2026-12-18T15:47:12.000Z",
       "tags": [],
       "score": 58,
       "priority": "MEDIUM",
@@ -124,83 +77,117 @@
       ]
     },
     {
-      "id": "martin-fowler-08f5432b8e44e3d0",
-      "title": "Owning the story and outsourcing visuals to AI",
-      "summary": "AI can generate your slides and videos, but it does best after you've nailed your narrative. Writing your narrative as a speech or script gives AI a tight specification to design against &#x2014; the ...",
-      "description": "AI can generate your slides and videos, but it does best after you've nailed your narrative. Writing your narrative as a speech or script gives AI a tight specification to design against &#x2014; the same way a voiceover or piece-to-camera constrains AI-generated motion graphics. One-shotting the whole process without that discipline produces generic, wordy slides and plausible-sounding slop.",
-      "url": "https://martinfowler.com/articles/never-send-slides/owning-the-story.html",
-      "source": "Martin Fowler",
-      "category": "engineering",
-      "publishedAt": "2026-12-17T14:36:00.000Z",
-      "tags": [
-        "ai"
-      ],
-      "score": 63,
-      "priority": "MEDIUM",
-      "reason": [
-        "Martin Fowler",
-        "recent"
-      ]
-    },
-    {
-      "id": "kent-beck-bc1658bec261071d",
-      "title": "Human Need: Mastery",
-      "summary": "How would the genie look differently if it enabled users to master the topics it was applying?",
-      "description": "How would the genie look differently if it enabled users to master the topics it was applying?",
-      "url": "https://newsletter.kentbeck.com/p/human-need-mastery",
-      "source": "Kent Beck",
-      "category": "engineering",
-      "publishedAt": "2026-12-17T14:29:29.000Z",
-      "tags": [],
-      "score": 63,
-      "priority": "MEDIUM",
-      "reason": [
-        "Kent Beck",
-        "recent"
-      ]
-    },
-    {
-      "id": "infoq-42c7a51e5c0ee09d",
-      "title": "TanStack Start 1.0 Ships as Stable, Pitching Explicit APIs and 5.5x SSR Throughput Gains",
-      "summary": "TanStack Start, a full-stack framework for React and Solid, reached a stable 1.0 release on 13 October 2026. It requires Vite 8 and includes breaking changes from the RC, such as the removal of useSes...",
-      "description": "TanStack Start, a full-stack framework for React and Solid, reached a stable 1.0 release on 13 October 2026. It requires Vite 8 and includes breaking changes from the RC, such as the removal of useSession. React Server Components remain experimental. Team and third-party benchmarks report throughput gains over earlier builds and React Router. By Daniel Curtis",
-      "url": "https://www.infoq.com/news/2026/12/tanstack-start-v1-stable/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "id": "infoq-0eeb90125f305631",
+      "title": "LinkedIn Uses Database PIN to Preserve Consistency During Live Database Migrations",
+      "summary": "LinkedIn introduced Database Pin, a per-entity routing mechanism for migrating financial systems from Oracle to MySQL without downtime. The approach uses short-lived records, bidirectional replication...",
+      "description": "LinkedIn introduced Database Pin, a per-entity routing mechanism for migrating financial systems from Oracle to MySQL without downtime. The approach uses short-lived records, bidirectional replication, and feature flags to preserve read-after-write consistency while gradually moving live traffic. By Leela Kumili",
+      "url": "https://www.infoq.com/news/2026/12/linkedin-database-pin-migration/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
       "source": "InfoQ",
-      "category": "tooling",
-      "publishedAt": "2026-12-17T13:21:00.000Z",
+      "category": "engineering",
+      "publishedAt": "2026-12-18T14:16:00.000Z",
       "tags": [
-        "react",
-        "api",
-        "ai"
+        "database",
+        "sql",
+        "feature"
       ],
-      "score": 108,
-      "priority": "CRITICAL",
+      "score": 78,
+      "priority": "HIGH",
       "reason": [
-        "breaking",
-        "release",
+        "migration",
         "recent"
       ]
     },
     {
-      "id": "ministry-of-testing-a5ab6edb9cd1e9fc",
-      "title": "10 AI-assisted test automation practices teams are using today",
-      "summary": "What does AI-assisted testing look like when the suites are real and the pull requests keep coming?",
-      "description": "What does AI-assisted testing look like when the suites are real and the pull requests keep coming?",
-      "url": "https://www.ministryoftesting.com/insights/10-ai-assisted-test-automation-practices-teams-are-using-today",
+      "id": "ministry-of-testing-90ccca7aefa96b38",
+      "title": "Rodin’s The non-thinker",
+      "summary": "From this months Private Eye magazine. Thought it was very apt to share and discuss.",
+      "description": "From this months Private Eye magazine. Thought it was very apt to share and discuss.",
+      "url": "https://www.ministryoftesting.com/moments/rodin-s-the-non-thinker",
       "source": "Ministry of Testing",
-      "category": "test-automation",
-      "publishedAt": "2026-12-17T13:17:00.000Z",
+      "category": "engineering",
+      "publishedAt": "2026-12-18T12:24:37.000Z",
+      "tags": [],
+      "score": 58,
+      "priority": "MEDIUM",
+      "reason": [
+        "Ministry of Testing",
+        "recent"
+      ]
+    },
+    {
+      "id": "infoq-f1a8e337dcb5452a",
+      "title": "GitLab Demonstrates Governed Agentic Engineering Across the Software Development Lifecycle",
+      "summary": "GitLab is demonstrating how organisations can introduce AI agents across the software development lifecycle while retaining control over security, quality, and delivery governance. By Craig Risi",
+      "description": "GitLab is demonstrating how organisations can introduce AI agents across the software development lifecycle while retaining control over security, quality, and delivery governance. By Craig Risi",
+      "url": "https://www.infoq.com/news/2026/12/gitlab-agentic-engineering-sdlc/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "source": "InfoQ",
+      "category": "ai",
+      "publishedAt": "2026-12-18T12:00:00.000Z",
       "tags": [
-        "testing",
-        "automation",
+        "security",
         "ai"
       ],
-      "score": 158,
+      "score": 103,
       "priority": "CRITICAL",
       "reason": [
-        "test automation",
-        "testing",
-        "automation",
+        "security",
+        "agent",
+        "recent"
+      ]
+    },
+    {
+      "id": "openai-88f5bfc0a828ea1a",
+      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+      "summary": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
+      "description": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
+      "url": "https://openai.com/index/human-oversight-of-ai-research",
+      "source": "OpenAI",
+      "category": "ai",
+      "publishedAt": "2026-12-18T11:30:00.000Z",
+      "tags": [
+        "ai"
+      ],
+      "score": 73,
+      "priority": "HIGH",
+      "reason": [
+        "agent",
+        "recent"
+      ]
+    },
+    {
+      "id": "infoq-c0590719a95cbecf",
+      "title": "Grafana Cloud Agent Observability Reaches GA",
+      "summary": "Grafana Labs has made Agent Observability generally available in Grafana Cloud. The service monitors and evaluates AI agents. It also provides guards and pre-release experiments. It accepts spans that...",
+      "description": "Grafana Labs has made Agent Observability generally available in Grafana Cloud. The service monitors and evaluates AI agents. It also provides guards and pre-release experiments. It accepts spans that follow OpenTelemetry’s generative AI semantic conventions, so teams with existing instrumentation do not need a proprietary SDK. By Claudio Masolo",
+      "url": "https://www.infoq.com/news/2026/12/grafana-ai-agent-observability/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "source": "InfoQ",
+      "category": "ai",
+      "publishedAt": "2026-12-18T10:00:00.000Z",
+      "tags": [
+        "ai"
+      ],
+      "score": 112,
+      "priority": "CRITICAL",
+      "reason": [
+        "agent",
+        "release",
+        "observability",
+        "recent"
+      ]
+    },
+    {
+      "id": "ministry-of-testing-c430583f29bedbae",
+      "title": "Am I burnt out? The signs Chris Chant missed for three years",
+      "summary": "Quality coach Chris Chant shares how burnout hid for three years after redundancy, how to spot it in others, and tools that helped him recover.",
+      "description": "Quality coach Chris Chant shares how burnout hid for three years after redundancy, how to spot it in others, and tools that helped him recover.",
+      "url": "https://www.ministryoftesting.com/media-sessions/am-i-burnt-out-the-signs-chris-chant-missed-for-three-years",
+      "source": "Ministry of Testing",
+      "category": "engineering",
+      "publishedAt": "2026-12-18T09:28:28.000Z",
+      "tags": [],
+      "score": 57,
+      "priority": "MEDIUM",
+      "reason": [
         "Ministry of Testing",
         "recent"
       ]
