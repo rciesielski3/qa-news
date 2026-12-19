@@ -1,7 +1,68 @@
 {
-  "date": "2026-12-18",
-  "updatedAt": "2026-12-18T23:10:10.856Z",
+  "date": "2026-12-19",
+  "updatedAt": "2026-12-19T22:36:31.962Z",
   "articles": [
+    {
+      "id": "infoq-b6d283f909c38f88",
+      "title": "OpenAI at QCon AI NY 2026: How AI Reshapes Organizations",
+      "summary": "At QCon AI New York 2026, Jason Zhou of OpenAI explained how the company's software factory moved the bottleneck from writing code to requirements, review, source control and testing. OpenAI needed ab...",
+      "description": "At QCon AI New York 2026, Jason Zhou of OpenAI explained how the company's software factory moved the bottleneck from writing code to requirements, review, source control and testing. OpenAI needed about six years to reach one million pull requests and about six months to reach two million, and Zhou asked engineering leaders to help customer-facing teams keep pace. By Andrew Hoblitzell",
+      "url": "https://www.infoq.com/news/2026/12/openai-software-factory/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "source": "InfoQ",
+      "category": "qa-practice",
+      "publishedAt": "2026-12-19T14:17:00.000Z",
+      "tags": [
+        "testing",
+        "ai"
+      ],
+      "score": 78,
+      "priority": "HIGH",
+      "reason": [
+        "testing",
+        "recent"
+      ]
+    },
+    {
+      "id": "netflix-techblog-7e614c1b00856993",
+      "title": "Generative Recommendation at Netflix with Semantic IDs",
+      "summary": "By Sejoon Oh, Fernando Amat Gil, Evan Smothers, Dan Iter, Mark Thornburg, Dawit Mureja Argaw, Sourabh Medapati, Thea Wang, Ria Verma, Qiuling Xu, Harshit Syal, Ehsan Gholami, Moumita Bhattacharya, and...",
+      "description": "By Sejoon Oh, Fernando Amat Gil, Evan Smothers, Dan Iter, Mark Thornburg, Dawit Mureja Argaw, Sourabh Medapati, Thea Wang, Ria Verma, Qiuling Xu, Harshit Syal, Ehsan Gholami, Moumita Bhattacharya, and Ashish RastogiA newly released show arrives with a synopsis, a cast, and plenty of information about its story. What it does not yet have is much viewing history.",
+      "url": "https://netflixtechblog.com/generative-recommendation-at-netflix-with-semantic-ids-8626c8d802f4?source=rss----2615bd06b42e---4",
+      "source": "Netflix TechBlog",
+      "category": "ai",
+      "publishedAt": "2026-12-19T11:16:31.000Z",
+      "tags": [
+        "testing",
+        "update",
+        "ai",
+        "llm"
+      ],
+      "score": 63,
+      "priority": "MEDIUM",
+      "reason": [
+        "Netflix",
+        "recent"
+      ]
+    },
+    {
+      "id": "infoq-1e3308a8ef3a4c8c",
+      "title": "Cloudflare Introduces Spending Limits for Workers and Durable Objects",
+      "summary": "Cloudflare has recently introduced Spend Management in beta, allowing pay-as-you-go customers to set spending limits and receive alerts when usage approaches predefined thresholds. Initially available...",
+      "description": "Cloudflare has recently introduced Spend Management in beta, allowing pay-as-you-go customers to set spending limits and receive alerts when usage approaches predefined thresholds. Initially available for Workers and Durable Objects, the feature can automatically pause billable activity once a limit is reached, helping prevent unexpected costs. By Renato Losio",
+      "url": "https://www.infoq.com/news/2026/12/cloudflare-spending-limits/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "source": "InfoQ",
+      "category": "ai",
+      "publishedAt": "2026-12-19T10:29:00.000Z",
+      "tags": [
+        "feature",
+        "ai"
+      ],
+      "score": 52,
+      "priority": "MEDIUM",
+      "reason": [
+        "recent"
+      ]
+    },
     {
       "id": "cloudflare-60f468f820b84ff8",
       "title": "Observing BGP during an RPKI outage",
@@ -12,11 +73,9 @@
       "category": "engineering",
       "publishedAt": "2026-12-18T16:45:08.000Z",
       "tags": [],
-      "score": 53,
+      "score": 50,
       "priority": "MEDIUM",
-      "reason": [
-        "recent"
-      ]
+      "reason": []
     },
     {
       "id": "infoq-4b6f7c243dfb79ed",
@@ -30,11 +89,10 @@
       "tags": [
         "ai"
       ],
-      "score": 73,
+      "score": 70,
       "priority": "HIGH",
       "reason": [
-        "agent",
-        "recent"
+        "agent"
       ]
     },
     {
@@ -50,11 +108,9 @@
         "github",
         "security"
       ],
-      "score": 53,
+      "score": 50,
       "priority": "MEDIUM",
-      "reason": [
-        "recent"
-      ]
+      "reason": []
     },
     {
       "id": "ministry-of-testing-8e59650ab180608d",
@@ -66,11 +122,10 @@
       "category": "engineering",
       "publishedAt": "2026-12-18T15:47:12.000Z",
       "tags": [],
-      "score": 58,
+      "score": 55,
       "priority": "MEDIUM",
       "reason": [
-        "Ministry of Testing",
-        "recent"
+        "Ministry of Testing"
       ]
     },
     {
@@ -87,11 +142,10 @@
         "sql",
         "feature"
       ],
-      "score": 78,
+      "score": 75,
       "priority": "HIGH",
       "reason": [
-        "migration",
-        "recent"
+        "migration"
       ]
     },
     {
@@ -104,11 +158,10 @@
       "category": "engineering",
       "publishedAt": "2026-12-18T12:24:37.000Z",
       "tags": [],
-      "score": 58,
+      "score": 55,
       "priority": "MEDIUM",
       "reason": [
-        "Ministry of Testing",
-        "recent"
+        "Ministry of Testing"
       ]
     },
     {
@@ -124,12 +177,11 @@
         "security",
         "ai"
       ],
-      "score": 103,
+      "score": 100,
       "priority": "CRITICAL",
       "reason": [
         "security",
-        "agent",
-        "recent"
+        "agent"
       ]
     },
     {
@@ -144,11 +196,10 @@
       "tags": [
         "ai"
       ],
-      "score": 73,
+      "score": 70,
       "priority": "HIGH",
       "reason": [
-        "agent",
-        "recent"
+        "agent"
       ]
     },
     {
@@ -163,13 +214,12 @@
       "tags": [
         "ai"
       ],
-      "score": 112,
+      "score": 110,
       "priority": "CRITICAL",
       "reason": [
         "agent",
         "release",
-        "observability",
-        "recent"
+        "observability"
       ]
     },
     {
@@ -182,11 +232,10 @@
       "category": "engineering",
       "publishedAt": "2026-12-18T09:28:28.000Z",
       "tags": [],
-      "score": 57,
+      "score": 55,
       "priority": "MEDIUM",
       "reason": [
-        "Ministry of Testing",
-        "recent"
+        "Ministry of Testing"
       ]
     },
     {
@@ -203,14 +252,13 @@
         "performance",
         "ai"
       ],
-      "score": 160,
+      "score": 158,
       "priority": "CRITICAL",
       "reason": [
         "testing",
         "performance testing",
         "load testing",
-        "migration",
-        "recent"
+        "migration"
       ]
     },
     {
@@ -225,11 +273,10 @@
       "tags": [
         "feature"
       ],
-      "score": 72,
+      "score": 70,
       "priority": "HIGH",
       "reason": [
-        "release",
-        "recent"
+        "release"
       ]
     },
     {
@@ -244,11 +291,9 @@
       "tags": [
         "ai"
       ],
-      "score": 52,
+      "score": 50,
       "priority": "MEDIUM",
-      "reason": [
-        "recent"
-      ]
+      "reason": []
     },
     {
       "id": "openai-59a3bc9939b05d6b",
@@ -263,11 +308,9 @@
         "api",
         "ai"
       ],
-      "score": 52,
+      "score": 50,
       "priority": "MEDIUM",
-      "reason": [
-        "recent"
-      ]
+      "reason": []
     },
     {
       "id": "playwright-68e0b372d64b2372",
@@ -287,11 +330,10 @@
         "ai",
         "release"
       ],
-      "score": 61,
+      "score": 60,
       "priority": "MEDIUM",
       "reason": [
-        "Playwright",
-        "recent"
+        "Playwright"
       ]
     },
     {
@@ -307,11 +349,9 @@
         "performance",
         "ai"
       ],
-      "score": 51,
+      "score": 50,
       "priority": "MEDIUM",
-      "reason": [
-        "recent"
-      ]
+      "reason": []
     },
     {
       "id": "openai-d83a856607b58afd",
@@ -325,11 +365,9 @@
       "tags": [
         "ai"
       ],
-      "score": 51,
+      "score": 50,
       "priority": "MEDIUM",
-      "reason": [
-        "recent"
-      ]
+      "reason": []
     },
     {
       "id": "on-test-automation-6f3bba09f05aedcd",
@@ -345,11 +383,42 @@
         "automation",
         "ai"
       ],
-      "score": 51,
+      "score": 50,
       "priority": "MEDIUM",
-      "reason": [
-        "recent"
-      ]
+      "reason": []
+    },
+    {
+      "id": "openai-5bd559d3620895a8",
+      "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+      "summary": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.",
+      "description": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.",
+      "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+      "source": "OpenAI",
+      "category": "tooling",
+      "publishedAt": "2026-12-18T00:00:00.000Z",
+      "tags": [
+        "ai"
+      ],
+      "score": 50,
+      "priority": "MEDIUM",
+      "reason": []
+    },
+    {
+      "id": "openai-cafa28babd98a68f",
+      "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+      "summary": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.",
+      "description": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.",
+      "url": "https://openai.com/business/customer-stories/qodo",
+      "source": "OpenAI",
+      "category": "ai",
+      "publishedAt": "2026-12-18T00:00:00.000Z",
+      "tags": [
+        "bug",
+        "ai"
+      ],
+      "score": 50,
+      "priority": "MEDIUM",
+      "reason": []
     },
     {
       "id": "github-blog-ef9e4bc38abeaba4",
@@ -365,12 +434,11 @@
         "github",
         "ai"
       ],
-      "score": 96,
+      "score": 95,
       "priority": "CRITICAL",
       "reason": [
         "automation",
-        "code review",
-        "recent"
+        "code review"
       ]
     },
     {
@@ -8128,326 +8196,6 @@
       "tags": [
         "ai"
       ],
-      "score": 50,
-      "priority": "MEDIUM",
-      "reason": []
-    },
-    {
-      "id": "ministry-of-testing-2f243b801b172927",
-      "title": "Errand-driven exploratory testing: staying in control of AI",
-      "summary": "",
-      "url": "https://www.ministryoftesting.com/insights/errand-driven-exploratory-testing-staying-in-control-of-ai",
-      "source": "Ministry of Testing",
-      "category": "qa-practice",
-      "publishedAt": "2026-11-19T18:12:00.000Z",
-      "tags": [
-        "testing",
-        "ai"
-      ],
-      "score": 75,
-      "priority": "HIGH",
-      "reason": [
-        "testing"
-      ]
-    },
-    {
-      "id": "pragmatic-engineer-6bdd117d6a37820d",
-      "title": "The Pulse: Is Amazon’s writing culture collapsing because of AI?",
-      "summary": "Also: Anthropic goes public with the largest-ever IPO, Meta frantically reverses shutdown of popular AI coding harness Conductor, and more",
-      "description": "Also: Anthropic goes public with the largest-ever IPO, Meta frantically reverses shutdown of popular AI coding harness Conductor, and more",
-      "url": "https://newsletter.pragmaticengineer.com/p/the-pulse-is-amazons-writing-culture",
-      "source": "Pragmatic Engineer",
-      "category": "ai",
-      "publishedAt": "2026-11-19T17:08:59.000Z",
-      "tags": [
-        "ai"
-      ],
-      "score": 60,
-      "priority": "MEDIUM",
-      "reason": [
-        "Pragmatic Engineer"
-      ]
-    },
-    {
-      "id": "github-blog-5f364a8612fd0351",
-      "title": "The best things in open source are built together",
-      "summary": "Introducing Replica and the Open Source Accessibility Framework, new open source projects for collaboration and inclusion. The post The best things in open source are built together appeared first on ...",
-      "description": "Introducing Replica and the Open Source Accessibility Framework, new open source projects for collaboration and inclusion. The post The best things in open source are built together appeared first on The GitHub Blog.",
-      "url": "https://github.blog/open-source/maintainers/the-best-things-in-open-source-are-built-together/",
-      "source": "GitHub Blog",
-      "category": "qa-practice",
-      "publishedAt": "2026-11-19T16:00:00.000Z",
-      "tags": [
-        "github",
-        "ai"
-      ],
-      "score": 50,
-      "priority": "MEDIUM",
-      "reason": []
-    },
-    {
-      "id": "github-blog-bb116fd88398543a",
-      "title": "The best things in open source are built together",
-      "summary": "Introducing Replica and the Open Source Accessibility Framework, new open source projects for collaboration and inclusion. The post The best things in open source are built together appeared first on ...",
-      "description": "Introducing Replica and the Open Source Accessibility Framework, new open source projects for collaboration and inclusion. The post The best things in open source are built together appeared first on The GitHub Blog.",
-      "url": "https://blog.github.com/open-source/maintainers/the-best-things-in-open-source-are-built-together/",
-      "source": "GitHub Blog",
-      "category": "qa-practice",
-      "publishedAt": "2026-11-19T16:00:00.000Z",
-      "tags": [
-        "github",
-        "ai"
-      ],
-      "score": 50,
-      "priority": "MEDIUM",
-      "reason": []
-    },
-    {
-      "id": "infoq-c4f2102747e85686",
-      "title": "Presentation: AI-Assisted Software Delivery: From Code to Production",
-      "summary": "The panelists explore how engineering teams adapt delivery architectures, pipelines, security, and governance for AI-assisted development. They share practical strategies for verifying AI-generated co...",
-      "description": "The panelists explore how engineering teams adapt delivery architectures, pipelines, security, and governance for AI-assisted development. They share practical strategies for verifying AI-generated code, solving testing and deployment bottlenecks, maintaining human oversight, and measuring AI’s true impact on software velocity, quality, reliability, and operational cost.",
-      "url": "https://www.infoq.com/presentations/ai-assisted-software-delivery/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "source": "InfoQ",
-      "category": "qa-practice",
-      "publishedAt": "2026-11-19T14:30:00.000Z",
-      "tags": [
-        "testing",
-        "security",
-        "ai"
-      ],
-      "score": 90,
-      "priority": "CRITICAL",
-      "reason": [
-        "security"
-      ]
-    },
-    {
-      "id": "ministry-of-testing-1f6dd99dd78f54fc",
-      "title": "Want to be a DevRel? Start doing the work in the MoTaverse",
-      "summary": "",
-      "url": "https://www.ministryoftesting.com/insights/want-to-be-a-devrel-start-doing-the-work-in-the-motaverse",
-      "source": "Ministry of Testing",
-      "category": "engineering",
-      "publishedAt": "2026-11-19T14:18:00.000Z",
-      "tags": [],
-      "score": 50,
-      "priority": "MEDIUM",
-      "reason": []
-    },
-    {
-      "id": "cloudflare-32c1e05692d04a88",
-      "title": "Internet traffic and attacks during the 2026 U.S. midterm elections",
-      "summary": "On November 3, 2026 U.S. voters headed to the polls. Here’s what Cloudflare data across more than 1,400 protected sites tells us about Election Day Internet traffic and cyberattacks.",
-      "description": "On November 3, 2026 U.S. voters headed to the polls. Here’s what Cloudflare data across more than 1,400 protected sites tells us about Election Day Internet traffic and cyberattacks.",
-      "url": "https://blog.cloudflare.com/internet-traffic-2026-us-election/",
-      "source": "Cloudflare",
-      "category": "engineering",
-      "publishedAt": "2026-11-19T14:00:00.000Z",
-      "tags": [],
-      "score": 50,
-      "priority": "MEDIUM",
-      "reason": []
-    },
-    {
-      "id": "infoq-87bbd93e76ab28a5",
-      "title": "QCon San Francisco 2026: Use AI to Multiply Your Team as a Staff Engineer",
-      "summary": "At QCon San Francisco 2026, Jordan Cutler, Senior Staff Engineer and Web Platform Tech Lead at Pinterest, presented how the role of a staff engineer changes when every engineer has access to the same ...",
-      "description": "At QCon San Francisco 2026, Jordan Cutler, Senior Staff Engineer and Web Platform Tech Lead at Pinterest, presented how the role of a staff engineer changes when every engineer has access to the same AI tools. By Daniel Dominguez",
-      "url": "https://www.infoq.com/news/2026/11/ai-staff-engineer/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "source": "InfoQ",
-      "category": "ai",
-      "publishedAt": "2026-11-19T13:00:00.000Z",
-      "tags": [
-        "rest",
-        "ai"
-      ],
-      "score": 50,
-      "priority": "MEDIUM",
-      "reason": []
-    },
-    {
-      "id": "infoq-c748fe6a548cf0b7",
-      "title": ".NET 11 : ASP.NET Core: Union Type Support, OpenAPI 3.2 by Default and Blazor AI Components",
-      "summary": "Microsoft has released ASP.NET Core in .NET 11. The update adds C# union type support in JSON bodies, asynchronous validation for Minimal APIs, OpenAPI 3.2 by default, and SignalR authentication refre...",
-      "description": "Microsoft has released ASP.NET Core in .NET 11. The update adds C# union type support in JSON bodies, asynchronous validation for Minimal APIs, OpenAPI 3.2 by default, and SignalR authentication refresh. Blazor gains a CacheView component, client-side validation for static SSR forms, opt-in circuit pause for inactive tabs, and experimental AI components. Zstandard compression is on by default.",
-      "url": "https://www.infoq.com/news/2026/11/asp-net-11-release/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "source": "InfoQ",
-      "category": "tooling",
-      "publishedAt": "2026-11-19T11:27:00.000Z",
-      "tags": [
-        "api",
-        "update",
-        "ai"
-      ],
-      "score": 70,
-      "priority": "HIGH",
-      "reason": [
-        "release"
-      ]
-    },
-    {
-      "id": "infoq-921e49ff41fbe8c7",
-      "title": "Producing Healthy Code with Artificial Intelligence Costs Fewer Tokens",
-      "summary": "Agentic AI can speed up velocity, but the gains vanish within months as code complexity grows. Healthy code makes AI perform better and costs fewer tokens. Safeguarding means keeping code health high ...",
-      "description": "Agentic AI can speed up velocity, but the gains vanish within months as code complexity grows. Healthy code makes AI perform better and costs fewer tokens. Safeguarding means keeping code health high through agentic refactoring, with an MCP supplying code health data, so AI can maintain the code it generates. By Ben Linders",
-      "url": "https://www.infoq.com/news/2026/11/healthy-code-AI-tokens/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "source": "InfoQ",
-      "category": "ai",
-      "publishedAt": "2026-11-19T11:09:00.000Z",
-      "tags": [
-        "ai"
-      ],
-      "score": 70,
-      "priority": "HIGH",
-      "reason": [
-        "agent"
-      ]
-    },
-    {
-      "id": "infoq-23ed9d216e1f43c5",
-      "title": "Presentation: RIIIR: Rewrite It In *Idiomatic* Rust (with AI)",
-      "summary": "Nicholas Matsakis shares why AI makes Rust the ideal choice for modern production systems, skipping steep adoption hurdles via compiler guardrails. He discusses Symposium - an open-source, agent-orien...",
-      "description": "Nicholas Matsakis shares why AI makes Rust the ideal choice for modern production systems, skipping steep adoption hurdles via compiler guardrails. He discusses Symposium - an open-source, agent-oriented toolchain from the Rust Foundation - and demonstrates how the Agent Client Protocol (ACP) standardizes agent-to-tool extensibility across diverse enterprise developer workflows. By Niko Matsakis",
-      "url": "https://www.infoq.com/presentations/rust-ai-symposium-agent-client-protocol/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "source": "InfoQ",
-      "category": "ai",
-      "publishedAt": "2026-11-19T11:00:00.000Z",
-      "tags": [
-        "ai"
-      ],
-      "score": 70,
-      "priority": "HIGH",
-      "reason": [
-        "agent"
-      ]
-    },
-    {
-      "id": "ministry-of-testing-dc5e586e1d4a52dc",
-      "title": "🖖 MoTaCon 2027 Call for Contributions is open, with the help of Boach!",
-      "summary": "",
-      "url": "https://www.ministryoftesting.com/news/motacon-2027-call-for-contributions-is-open-with-the-help-of-boach",
-      "source": "Ministry of Testing",
-      "category": "engineering",
-      "publishedAt": "2026-11-19T10:06:00.000Z",
-      "tags": [],
-      "score": 50,
-      "priority": "MEDIUM",
-      "reason": []
-    },
-    {
-      "id": "infoq-27659d92542c3253",
-      "title": "NetWasm 0.10 Speeds Up C# on WebAssembly, Now Faster Than Mono AOT",
-      "summary": "Summary: NetWasm, an ahead-of-time compiler from C# to WebAssembly, has reworked exception handling, bounds-check elimination, SIMD and division in its 0.10 series. Across more than 2000 benchmark cas...",
-      "description": "Summary: NetWasm, an ahead-of-time compiler from C# to WebAssembly, has reworked exception handling, bounds-check elimination, SIMD and division in its 0.10 series. Across more than 2000 benchmark cases, the project reports running in 0.41 times the time of Mono AOT’s WASI build. By Edin Kapić",
-      "url": "https://www.infoq.com/news/2026/11/NetWasm-0-10-Faster/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "source": "InfoQ",
-      "category": "tooling",
-      "publishedAt": "2026-11-19T09:00:00.000Z",
-      "tags": [
-        "api"
-      ],
-      "score": 50,
-      "priority": "MEDIUM",
-      "reason": []
-    },
-    {
-      "id": "openai-9342dbf934e428aa",
-      "title": "How OpenAI’s Performance Factory keeps ChatGPT fast",
-      "summary": "Learn how OpenAI built the Performance Factory, a system of Codex-powered workflows that finds and fixes performance issues to help keep ChatGPT fast.",
-      "description": "Learn how OpenAI built the Performance Factory, a system of Codex-powered workflows that finds and fixes performance issues to help keep ChatGPT fast.",
-      "url": "https://openai.com/index/how-openai-performance-factory-keeps-chatgpt-fast",
-      "source": "OpenAI",
-      "category": "engineering",
-      "publishedAt": "2026-11-19T08:00:00.000Z",
-      "tags": [
-        "performance",
-        "ai"
-      ],
-      "score": 50,
-      "priority": "MEDIUM",
-      "reason": []
-    },
-    {
-      "id": "on-test-automation-c040f2d74940c1b1",
-      "title": "Why I prefer on-site over online training",
-      "summary": "I’ve been running workshops and training courses for close to 10 years now, and in that time, I have had the pleasure of working with teams on pretty much every continent, both on technical, hands-on ...",
-      "description": "I’ve been running workshops and training courses for close to 10 years now, and in that time, I have had the pleasure of working with teams on pretty much every continent, both on technical, hands-on programming courses as well as more strategical workshops.",
-      "url": "https://www.ontestautomation.com/why-i-prefer-on-site-over-online-training/",
-      "source": "On Test Automation",
-      "category": "qa-practice",
-      "publishedAt": "2026-11-19T00:00:00.000Z",
-      "tags": [
-        "testing",
-        "automation",
-        "rest",
-        "ai"
-      ],
-      "score": 50,
-      "priority": "MEDIUM",
-      "reason": []
-    },
-    {
-      "id": "openai-a890a236270cc5e3",
-      "title": "Deploying Daybreak Red",
-      "summary": "Explore a reference architecture for supervised security investigations with Daybreak Red, including safety controls, setup, and monitoring.",
-      "description": "Explore a reference architecture for supervised security investigations with Daybreak Red, including safety controls, setup, and monitoring.",
-      "url": "https://openai.com/business/learn/deploying-daybreak-red",
-      "source": "OpenAI",
-      "category": "engineering",
-      "publishedAt": "2026-11-19T00:00:00.000Z",
-      "tags": [
-        "security"
-      ],
-      "score": 95,
-      "priority": "CRITICAL",
-      "reason": [
-        "security",
-        "architecture"
-      ]
-    },
-    {
-      "id": "openai-82fe289fe466dcc1",
-      "title": "Explore the Codex Security Plugin",
-      "summary": "Watch a demo of the Codex Security Plugin and see the workflow in action, from getting started to reviewing the results shown in the recording.",
-      "description": "Watch a demo of the Codex Security Plugin and see the workflow in action, from getting started to reviewing the results shown in the recording.",
-      "url": "https://openai.com/business/learn/codex-security-plugin-demo",
-      "source": "OpenAI",
-      "category": "qa-practice",
-      "publishedAt": "2026-11-19T00:00:00.000Z",
-      "tags": [
-        "security"
-      ],
-      "score": 80,
-      "priority": "HIGH",
-      "reason": [
-        "security"
-      ]
-    },
-    {
-      "id": "openai-17b7a2b39f098895",
-      "title": "See PR scans in action",
-      "summary": "Watch a walkthrough of PR scans and see how the presenter reviews scan results in a pull request workflow.",
-      "description": "Watch a walkthrough of PR scans and see how the presenter reviews scan results in a pull request workflow.",
-      "url": "https://openai.com/business/learn/pr-scans-demo",
-      "source": "OpenAI",
-      "category": "ai",
-      "publishedAt": "2026-11-19T00:00:00.000Z",
-      "tags": [],
-      "score": 50,
-      "priority": "MEDIUM",
-      "reason": []
-    },
-    {
-      "id": "openai-da30645137037f00",
-      "title": "Get started with Daybreak Blue",
-      "summary": "Watch a walkthrough of onboarding to Daybreak Blue, with a closer look at the setup experience and how to get started.",
-      "description": "Watch a walkthrough of onboarding to Daybreak Blue, with a closer look at the setup experience and how to get started.",
-      "url": "https://openai.com/business/learn/daybreak-blue-onboarding-demo",
-      "source": "OpenAI",
-      "category": "ai",
-      "publishedAt": "2026-11-19T00:00:00.000Z",
-      "tags": [],
       "score": 50,
       "priority": "MEDIUM",
       "reason": []

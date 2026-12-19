@@ -1,10 +1,71 @@
 {
-  "date": "2026-12-18",
-  "updatedAt": "2026-12-18T23:10:09.239Z",
+  "date": "2026-12-19",
+  "updatedAt": "2026-12-19T22:36:30.971Z",
   "sourcesScanned": 0,
   "storiesSelected": 10,
-  "lede": "Daily brief highlighting news and release topics",
+  "lede": "Daily brief highlighting news and article topics",
   "items": [
+    {
+      "id": "infoq-b6d283f909c38f88",
+      "title": "OpenAI at QCon AI NY 2026: How AI Reshapes Organizations",
+      "summary": "At QCon AI New York 2026, Jason Zhou of OpenAI explained how the company's software factory moved the bottleneck from writing code to requirements, review, source control and testing. OpenAI needed ab...",
+      "description": "At QCon AI New York 2026, Jason Zhou of OpenAI explained how the company's software factory moved the bottleneck from writing code to requirements, review, source control and testing. OpenAI needed about six years to reach one million pull requests and about six months to reach two million, and Zhou asked engineering leaders to help customer-facing teams keep pace. By Andrew Hoblitzell",
+      "url": "https://www.infoq.com/news/2026/12/openai-software-factory/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "source": "InfoQ",
+      "category": "qa-practice",
+      "publishedAt": "2026-12-19T14:17:00.000Z",
+      "tags": [
+        "testing",
+        "ai"
+      ],
+      "score": 78,
+      "priority": "HIGH",
+      "reason": [
+        "testing",
+        "recent"
+      ]
+    },
+    {
+      "id": "netflix-techblog-7e614c1b00856993",
+      "title": "Generative Recommendation at Netflix with Semantic IDs",
+      "summary": "By Sejoon Oh, Fernando Amat Gil, Evan Smothers, Dan Iter, Mark Thornburg, Dawit Mureja Argaw, Sourabh Medapati, Thea Wang, Ria Verma, Qiuling Xu, Harshit Syal, Ehsan Gholami, Moumita Bhattacharya, and...",
+      "description": "By Sejoon Oh, Fernando Amat Gil, Evan Smothers, Dan Iter, Mark Thornburg, Dawit Mureja Argaw, Sourabh Medapati, Thea Wang, Ria Verma, Qiuling Xu, Harshit Syal, Ehsan Gholami, Moumita Bhattacharya, and Ashish RastogiA newly released show arrives with a synopsis, a cast, and plenty of information about its story. What it does not yet have is much viewing history.",
+      "url": "https://netflixtechblog.com/generative-recommendation-at-netflix-with-semantic-ids-8626c8d802f4?source=rss----2615bd06b42e---4",
+      "source": "Netflix TechBlog",
+      "category": "ai",
+      "publishedAt": "2026-12-19T11:16:31.000Z",
+      "tags": [
+        "testing",
+        "update",
+        "ai",
+        "llm"
+      ],
+      "score": 63,
+      "priority": "MEDIUM",
+      "reason": [
+        "Netflix",
+        "recent"
+      ]
+    },
+    {
+      "id": "infoq-1e3308a8ef3a4c8c",
+      "title": "Cloudflare Introduces Spending Limits for Workers and Durable Objects",
+      "summary": "Cloudflare has recently introduced Spend Management in beta, allowing pay-as-you-go customers to set spending limits and receive alerts when usage approaches predefined thresholds. Initially available...",
+      "description": "Cloudflare has recently introduced Spend Management in beta, allowing pay-as-you-go customers to set spending limits and receive alerts when usage approaches predefined thresholds. Initially available for Workers and Durable Objects, the feature can automatically pause billable activity once a limit is reached, helping prevent unexpected costs. By Renato Losio",
+      "url": "https://www.infoq.com/news/2026/12/cloudflare-spending-limits/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "source": "InfoQ",
+      "category": "ai",
+      "publishedAt": "2026-12-19T10:29:00.000Z",
+      "tags": [
+        "feature",
+        "ai"
+      ],
+      "score": 52,
+      "priority": "MEDIUM",
+      "reason": [
+        "recent"
+      ]
+    },
     {
       "id": "cloudflare-60f468f820b84ff8",
       "title": "Observing BGP during an RPKI outage",
@@ -15,11 +76,9 @@
       "category": "engineering",
       "publishedAt": "2026-12-18T16:45:08.000Z",
       "tags": [],
-      "score": 53,
+      "score": 50,
       "priority": "MEDIUM",
-      "reason": [
-        "recent"
-      ]
+      "reason": []
     },
     {
       "id": "infoq-4b6f7c243dfb79ed",
@@ -33,11 +92,10 @@
       "tags": [
         "ai"
       ],
-      "score": 73,
+      "score": 70,
       "priority": "HIGH",
       "reason": [
-        "agent",
-        "recent"
+        "agent"
       ]
     },
     {
@@ -53,11 +111,9 @@
         "github",
         "security"
       ],
-      "score": 53,
+      "score": 50,
       "priority": "MEDIUM",
-      "reason": [
-        "recent"
-      ]
+      "reason": []
     },
     {
       "id": "ministry-of-testing-8e59650ab180608d",
@@ -69,11 +125,10 @@
       "category": "engineering",
       "publishedAt": "2026-12-18T15:47:12.000Z",
       "tags": [],
-      "score": 58,
+      "score": 55,
       "priority": "MEDIUM",
       "reason": [
-        "Ministry of Testing",
-        "recent"
+        "Ministry of Testing"
       ]
     },
     {
@@ -90,11 +145,10 @@
         "sql",
         "feature"
       ],
-      "score": 78,
+      "score": 75,
       "priority": "HIGH",
       "reason": [
-        "migration",
-        "recent"
+        "migration"
       ]
     },
     {
@@ -107,11 +161,10 @@
       "category": "engineering",
       "publishedAt": "2026-12-18T12:24:37.000Z",
       "tags": [],
-      "score": 58,
+      "score": 55,
       "priority": "MEDIUM",
       "reason": [
-        "Ministry of Testing",
-        "recent"
+        "Ministry of Testing"
       ]
     },
     {
@@ -127,69 +180,11 @@
         "security",
         "ai"
       ],
-      "score": 103,
+      "score": 100,
       "priority": "CRITICAL",
       "reason": [
         "security",
-        "agent",
-        "recent"
-      ]
-    },
-    {
-      "id": "openai-88f5bfc0a828ea1a",
-      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
-      "summary": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
-      "description": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
-      "url": "https://openai.com/index/human-oversight-of-ai-research",
-      "source": "OpenAI",
-      "category": "ai",
-      "publishedAt": "2026-12-18T11:30:00.000Z",
-      "tags": [
-        "ai"
-      ],
-      "score": 73,
-      "priority": "HIGH",
-      "reason": [
-        "agent",
-        "recent"
-      ]
-    },
-    {
-      "id": "infoq-c0590719a95cbecf",
-      "title": "Grafana Cloud Agent Observability Reaches GA",
-      "summary": "Grafana Labs has made Agent Observability generally available in Grafana Cloud. The service monitors and evaluates AI agents. It also provides guards and pre-release experiments. It accepts spans that...",
-      "description": "Grafana Labs has made Agent Observability generally available in Grafana Cloud. The service monitors and evaluates AI agents. It also provides guards and pre-release experiments. It accepts spans that follow OpenTelemetry’s generative AI semantic conventions, so teams with existing instrumentation do not need a proprietary SDK. By Claudio Masolo",
-      "url": "https://www.infoq.com/news/2026/12/grafana-ai-agent-observability/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "source": "InfoQ",
-      "category": "ai",
-      "publishedAt": "2026-12-18T10:00:00.000Z",
-      "tags": [
-        "ai"
-      ],
-      "score": 112,
-      "priority": "CRITICAL",
-      "reason": [
-        "agent",
-        "release",
-        "observability",
-        "recent"
-      ]
-    },
-    {
-      "id": "ministry-of-testing-c430583f29bedbae",
-      "title": "Am I burnt out? The signs Chris Chant missed for three years",
-      "summary": "Quality coach Chris Chant shares how burnout hid for three years after redundancy, how to spot it in others, and tools that helped him recover.",
-      "description": "Quality coach Chris Chant shares how burnout hid for three years after redundancy, how to spot it in others, and tools that helped him recover.",
-      "url": "https://www.ministryoftesting.com/media-sessions/am-i-burnt-out-the-signs-chris-chant-missed-for-three-years",
-      "source": "Ministry of Testing",
-      "category": "engineering",
-      "publishedAt": "2026-12-18T09:28:28.000Z",
-      "tags": [],
-      "score": 57,
-      "priority": "MEDIUM",
-      "reason": [
-        "Ministry of Testing",
-        "recent"
+        "agent"
       ]
     }
   ]
