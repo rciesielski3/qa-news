@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T22:36:32.909Z",
+  "generatedAt": "2026-12-20T22:55:27.457Z",
   "items": [
     {
       "id": "github-fb89575b05f0672d",
@@ -13,7 +13,7 @@
       "tags": [
         "test-automation"
       ],
-      "stars": 5048
+      "stars": 5090
     },
     {
       "id": "github-e21c8f834274070f",
@@ -27,7 +27,7 @@
       "tags": [
         "test-automation"
       ],
-      "stars": 289
+      "stars": 291
     },
     {
       "id": "github-5b11b065ae3bb2e7",
@@ -69,7 +69,7 @@
       "tags": [
         "test-automation"
       ],
-      "stars": 99
+      "stars": 100
     },
     {
       "id": "github-48d333686134ab08",
@@ -83,7 +83,7 @@
       "tags": [
         "test-automation"
       ],
-      "stars": 90
+      "stars": 92
     },
     {
       "id": "github-068c4bcb386429ac",
@@ -125,7 +125,7 @@
       "tags": [
         "e2e-testing"
       ],
-      "stars": 184
+      "stars": 220
     },
     {
       "id": "github-6fd7da3b622ae73d",
@@ -153,7 +153,7 @@
       "tags": [
         "ai-testing"
       ],
-      "stars": 92
+      "stars": 97
     }
   ]
 }

@@ -1,7 +1,83 @@
 {
-  "date": "2026-12-19",
-  "updatedAt": "2026-12-19T22:36:30.971Z",
+  "date": "2026-12-20",
+  "updatedAt": "2026-12-20T22:55:24.348Z",
   "articles": [
+    {
+      "id": "infoq-c0faa8b01117c109",
+      "title": "Copilot Fusion Optimizes Each Turn of an Agentic Coding Task to Reduce Costs",
+      "summary": "Copilot Fusion combines multi-model orchestration, turn-based adaptive reasoning effort, intelligent routing, and prompt-cache optimization to provide higher coding-agent performance at substantially ...",
+      "description": "Copilot Fusion combines multi-model orchestration, turn-based adaptive reasoning effort, intelligent routing, and prompt-cache optimization to provide higher coding-agent performance at substantially lower cost, says GitHub. By Sergio De Simone",
+      "url": "https://www.infoq.com/news/2026/12/copilot-fusion-orchestration/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "source": "InfoQ",
+      "category": "ai",
+      "publishedAt": "2026-12-20T18:00:00.000Z",
+      "tags": [
+        "github",
+        "performance"
+      ],
+      "score": 74,
+      "priority": "HIGH",
+      "reason": [
+        "agent",
+        "recent"
+      ]
+    },
+    {
+      "id": "ministry-of-testing-567cf9a5bd3025d1",
+      "title": "Building QA from zero - How a rigorous STLC stopped a platform from crashing",
+      "summary": "Before we had a QA function, we had crashes. When I joined a contact center SaaS company in June 2019, I inherited a product with a problem: the platform was crashing. Not occasionally — regularly ...",
+      "description": "Before we had a QA function, we had crashes. When I joined a contact center SaaS company in June 2019, I inherited a product with a problem: the platform was crashing. Not occasionally — regularly ...",
+      "url": "https://www.ministryoftesting.com/moments/building-qa-from-zero-how-a-rigorous-stlc-stopped-a-platform-from-crashing",
+      "source": "Ministry of Testing",
+      "category": "qa-practice",
+      "publishedAt": "2026-12-20T13:49:10.000Z",
+      "tags": [],
+      "score": 78,
+      "priority": "HIGH",
+      "reason": [
+        "qa",
+        "Ministry of Testing",
+        "recent"
+      ]
+    },
+    {
+      "id": "ministry-of-testing-0d3f73ebb9466b84",
+      "title": "6,666 Community Stars ",
+      "summary": "This is 6,667, but I captured the moment as I reached all the 6's.",
+      "description": "This is 6,667, but I captured the moment as I reached all the 6's.",
+      "url": "https://www.ministryoftesting.com/moments/6-666-community-stars",
+      "source": "Ministry of Testing",
+      "category": "engineering",
+      "publishedAt": "2026-12-20T11:01:42.000Z",
+      "tags": [],
+      "score": 58,
+      "priority": "MEDIUM",
+      "reason": [
+        "Ministry of Testing",
+        "recent"
+      ]
+    },
+    {
+      "id": "ministry-of-testing-49b03bcc26e0c287",
+      "title": "What are AI guardrails? A beginner’s guide for software testers",
+      "summary": "AI guardrails are the checks around a large language model that stop harmful requests getting in and harmful answers getting out. Here is what they are and how to start testing them.",
+      "description": "AI guardrails are the checks around a large language model that stop harmful requests getting in and harmful answers getting out. Here is what they are and how to start testing them.",
+      "url": "https://www.ministryoftesting.com/insights/what-are-ai-guardrails-a-beginner-s-guide-for-software-testers",
+      "source": "Ministry of Testing",
+      "category": "ai",
+      "publishedAt": "2026-12-19T23:30:00.000Z",
+      "tags": [
+        "testing",
+        "ai"
+      ],
+      "score": 81,
+      "priority": "HIGH",
+      "reason": [
+        "testing",
+        "Ministry of Testing",
+        "recent"
+      ]
+    },
     {
       "id": "infoq-b6d283f909c38f88",
       "title": "OpenAI at QCon AI NY 2026: How AI Reshapes Organizations",
@@ -15,11 +91,10 @@
         "testing",
         "ai"
       ],
-      "score": 78,
+      "score": 75,
       "priority": "HIGH",
       "reason": [
-        "testing",
-        "recent"
+        "testing"
       ]
     },
     {
@@ -37,11 +112,10 @@
         "ai",
         "llm"
       ],
-      "score": 63,
+      "score": 60,
       "priority": "MEDIUM",
       "reason": [
-        "Netflix",
-        "recent"
+        "Netflix"
       ]
     },
     {
@@ -57,11 +131,9 @@
         "feature",
         "ai"
       ],
-      "score": 52,
+      "score": 50,
       "priority": "MEDIUM",
-      "reason": [
-        "recent"
-      ]
+      "reason": []
     },
     {
       "id": "cloudflare-60f468f820b84ff8",
@@ -111,78 +183,6 @@
       "score": 50,
       "priority": "MEDIUM",
       "reason": []
-    },
-    {
-      "id": "ministry-of-testing-8e59650ab180608d",
-      "title": "This Year in Quality: conversations, care, and confidence",
-      "summary": "A celebration of the MoTaverse's growth in 2026, reflecting on community achievements, personal milestones, and new opportunities for learning and connection in 2027.",
-      "description": "A celebration of the MoTaverse's growth in 2026, reflecting on community achievements, personal milestones, and new opportunities for learning and connection in 2027.",
-      "url": "https://www.ministryoftesting.com/media-sessions/this-year-in-quality-conversations-care-and-confidence",
-      "source": "Ministry of Testing",
-      "category": "engineering",
-      "publishedAt": "2026-12-18T15:47:12.000Z",
-      "tags": [],
-      "score": 55,
-      "priority": "MEDIUM",
-      "reason": [
-        "Ministry of Testing"
-      ]
-    },
-    {
-      "id": "infoq-0eeb90125f305631",
-      "title": "LinkedIn Uses Database PIN to Preserve Consistency During Live Database Migrations",
-      "summary": "LinkedIn introduced Database Pin, a per-entity routing mechanism for migrating financial systems from Oracle to MySQL without downtime. The approach uses short-lived records, bidirectional replication...",
-      "description": "LinkedIn introduced Database Pin, a per-entity routing mechanism for migrating financial systems from Oracle to MySQL without downtime. The approach uses short-lived records, bidirectional replication, and feature flags to preserve read-after-write consistency while gradually moving live traffic. By Leela Kumili",
-      "url": "https://www.infoq.com/news/2026/12/linkedin-database-pin-migration/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "source": "InfoQ",
-      "category": "engineering",
-      "publishedAt": "2026-12-18T14:16:00.000Z",
-      "tags": [
-        "database",
-        "sql",
-        "feature"
-      ],
-      "score": 75,
-      "priority": "HIGH",
-      "reason": [
-        "migration"
-      ]
-    },
-    {
-      "id": "ministry-of-testing-90ccca7aefa96b38",
-      "title": "Rodin’s The non-thinker",
-      "summary": "From this months Private Eye magazine. Thought it was very apt to share and discuss.",
-      "description": "From this months Private Eye magazine. Thought it was very apt to share and discuss.",
-      "url": "https://www.ministryoftesting.com/moments/rodin-s-the-non-thinker",
-      "source": "Ministry of Testing",
-      "category": "engineering",
-      "publishedAt": "2026-12-18T12:24:37.000Z",
-      "tags": [],
-      "score": 55,
-      "priority": "MEDIUM",
-      "reason": [
-        "Ministry of Testing"
-      ]
-    },
-    {
-      "id": "infoq-f1a8e337dcb5452a",
-      "title": "GitLab Demonstrates Governed Agentic Engineering Across the Software Development Lifecycle",
-      "summary": "GitLab is demonstrating how organisations can introduce AI agents across the software development lifecycle while retaining control over security, quality, and delivery governance. By Craig Risi",
-      "description": "GitLab is demonstrating how organisations can introduce AI agents across the software development lifecycle while retaining control over security, quality, and delivery governance. By Craig Risi",
-      "url": "https://www.infoq.com/news/2026/12/gitlab-agentic-engineering-sdlc/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "source": "InfoQ",
-      "category": "ai",
-      "publishedAt": "2026-12-18T12:00:00.000Z",
-      "tags": [
-        "security",
-        "ai"
-      ],
-      "score": 100,
-      "priority": "CRITICAL",
-      "reason": [
-        "security",
-        "agent"
-      ]
     }
   ]
 }
