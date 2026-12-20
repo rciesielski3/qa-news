@@ -1,7 +1,83 @@
 {
-  "date": "2026-12-19",
-  "updatedAt": "2026-12-19T22:36:31.962Z",
+  "date": "2026-12-20",
+  "updatedAt": "2026-12-20T22:55:25.910Z",
   "items": [
+    {
+      "id": "infoq-c0faa8b01117c109",
+      "title": "Copilot Fusion Optimizes Each Turn of an Agentic Coding Task to Reduce Costs",
+      "summary": "Copilot Fusion combines multi-model orchestration, turn-based adaptive reasoning effort, intelligent routing, and prompt-cache optimization to provide higher coding-agent performance at substantially ...",
+      "description": "Copilot Fusion combines multi-model orchestration, turn-based adaptive reasoning effort, intelligent routing, and prompt-cache optimization to provide higher coding-agent performance at substantially lower cost, says GitHub. By Sergio De Simone",
+      "url": "https://www.infoq.com/news/2026/12/copilot-fusion-orchestration/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "source": "InfoQ",
+      "category": "ai",
+      "publishedAt": "2026-12-20T18:00:00.000Z",
+      "tags": [
+        "github",
+        "performance"
+      ],
+      "score": 74,
+      "priority": "HIGH",
+      "reason": [
+        "agent",
+        "recent"
+      ]
+    },
+    {
+      "id": "ministry-of-testing-567cf9a5bd3025d1",
+      "title": "Building QA from zero - How a rigorous STLC stopped a platform from crashing",
+      "summary": "Before we had a QA function, we had crashes. When I joined a contact center SaaS company in June 2019, I inherited a product with a problem: the platform was crashing. Not occasionally — regularly ...",
+      "description": "Before we had a QA function, we had crashes. When I joined a contact center SaaS company in June 2019, I inherited a product with a problem: the platform was crashing. Not occasionally — regularly ...",
+      "url": "https://www.ministryoftesting.com/moments/building-qa-from-zero-how-a-rigorous-stlc-stopped-a-platform-from-crashing",
+      "source": "Ministry of Testing",
+      "category": "qa-practice",
+      "publishedAt": "2026-12-20T13:49:10.000Z",
+      "tags": [],
+      "score": 78,
+      "priority": "HIGH",
+      "reason": [
+        "qa",
+        "Ministry of Testing",
+        "recent"
+      ]
+    },
+    {
+      "id": "ministry-of-testing-0d3f73ebb9466b84",
+      "title": "6,666 Community Stars ",
+      "summary": "This is 6,667, but I captured the moment as I reached all the 6's.",
+      "description": "This is 6,667, but I captured the moment as I reached all the 6's.",
+      "url": "https://www.ministryoftesting.com/moments/6-666-community-stars",
+      "source": "Ministry of Testing",
+      "category": "engineering",
+      "publishedAt": "2026-12-20T11:01:42.000Z",
+      "tags": [],
+      "score": 58,
+      "priority": "MEDIUM",
+      "reason": [
+        "Ministry of Testing",
+        "recent"
+      ]
+    },
+    {
+      "id": "ministry-of-testing-49b03bcc26e0c287",
+      "title": "What are AI guardrails? A beginner’s guide for software testers",
+      "summary": "AI guardrails are the checks around a large language model that stop harmful requests getting in and harmful answers getting out. Here is what they are and how to start testing them.",
+      "description": "AI guardrails are the checks around a large language model that stop harmful requests getting in and harmful answers getting out. Here is what they are and how to start testing them.",
+      "url": "https://www.ministryoftesting.com/insights/what-are-ai-guardrails-a-beginner-s-guide-for-software-testers",
+      "source": "Ministry of Testing",
+      "category": "ai",
+      "publishedAt": "2026-12-19T23:30:00.000Z",
+      "tags": [
+        "testing",
+        "ai"
+      ],
+      "score": 81,
+      "priority": "HIGH",
+      "reason": [
+        "testing",
+        "Ministry of Testing",
+        "recent"
+      ]
+    },
     {
       "id": "infoq-b6d283f909c38f88",
       "title": "OpenAI at QCon AI NY 2026: How AI Reshapes Organizations",
@@ -15,11 +91,10 @@
         "testing",
         "ai"
       ],
-      "score": 78,
+      "score": 75,
       "priority": "HIGH",
       "reason": [
-        "testing",
-        "recent"
+        "testing"
       ]
     },
     {
@@ -37,11 +112,10 @@
         "ai",
         "llm"
       ],
-      "score": 63,
+      "score": 60,
       "priority": "MEDIUM",
       "reason": [
-        "Netflix",
-        "recent"
+        "Netflix"
       ]
     },
     {
@@ -57,11 +131,9 @@
         "feature",
         "ai"
       ],
-      "score": 52,
+      "score": 50,
       "priority": "MEDIUM",
-      "reason": [
-        "recent"
-      ]
+      "reason": []
     },
     {
       "id": "cloudflare-60f468f820b84ff8",
@@ -166,7 +238,7 @@
     },
     {
       "id": "infoq-f1a8e337dcb5452a",
-      "title": "GitLab Demonstrates Governed Agentic Engineering Across the Software Development Lifecycle",
+      "title": "GitLab Demonstrates Governed Agentic Engineering across the Software Development Lifecycle",
       "summary": "GitLab is demonstrating how organisations can introduce AI agents across the software development lifecycle while retaining control over security, quality, and delivery governance. By Craig Risi",
       "description": "GitLab is demonstrating how organisations can introduce AI agents across the software development lifecycle while retaining control over security, quality, and delivery governance. By Craig Risi",
       "url": "https://www.infoq.com/news/2026/12/gitlab-agentic-engineering-sdlc/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
@@ -7810,389 +7882,6 @@
       "source": "Ministry of Testing",
       "category": "ai",
       "publishedAt": "2026-11-21T01:00:00.000Z",
-      "tags": [
-        "ai"
-      ],
-      "score": 50,
-      "priority": "MEDIUM",
-      "reason": []
-    },
-    {
-      "id": "ministry-of-testing-3fcafcc541704c75",
-      "title": "Howden's QA Day with Zühlke's Aid-X Lab",
-      "summary": "",
-      "url": "https://www.ministryoftesting.com/moments/howden-s-qa-day-with-zuhlke-s-aid-x-lab",
-      "source": "Ministry of Testing",
-      "category": "qa-practice",
-      "publishedAt": "2026-11-20T21:10:37.000Z",
-      "tags": [
-        "ai"
-      ],
-      "score": 70,
-      "priority": "HIGH",
-      "reason": [
-        "qa"
-      ]
-    },
-    {
-      "id": "cloudflare-dee94a929dea9fb9",
-      "title": "How Cloudflare WAF helps protect against phpAfterShell and other critical PHP flaws",
-      "summary": "phpAfterShell is a critical flaw in PHP's default session handler that can lead to code execution. Cloudflare WAF blocks it for all customers, including Free plans, and adds new rules for other PHP fl...",
-      "description": "phpAfterShell is a critical flaw in PHP's default session handler that can lead to code execution. Cloudflare WAF blocks it for all customers, including Free plans, and adds new rules for other PHP flaws fixed in the same release.",
-      "url": "https://blog.cloudflare.com/phpaftershell-waf-protection/",
-      "source": "Cloudflare",
-      "category": "ai",
-      "publishedAt": "2026-11-20T20:00:45.000Z",
-      "tags": [
-        "ai"
-      ],
-      "score": 50,
-      "priority": "MEDIUM",
-      "reason": []
-    },
-    {
-      "id": "ministry-of-testing-0ef00ad313cb425d",
-      "title": "The Strawberry Thief",
-      "summary": "",
-      "url": "https://www.ministryoftesting.com/moments/the-strawberry-thief",
-      "source": "Ministry of Testing",
-      "category": "engineering",
-      "publishedAt": "2026-11-20T19:31:58.000Z",
-      "tags": [],
-      "score": 50,
-      "priority": "MEDIUM",
-      "reason": []
-    },
-    {
-      "id": "ministry-of-testing-1b9c6e916640a7a4",
-      "title": "Well how correct do we need it to be?",
-      "summary": "",
-      "url": "https://www.ministryoftesting.com/moments/well-how-correct-do-we-need-it-to-be",
-      "source": "Ministry of Testing",
-      "category": "engineering",
-      "publishedAt": "2026-11-20T19:18:37.000Z",
-      "tags": [],
-      "score": 50,
-      "priority": "MEDIUM",
-      "reason": []
-    },
-    {
-      "id": "martin-fowler-a2a8be579621ccf2",
-      "title": "Fragments: November 20",
-      "summary": "Marcus Borg recounts an experiment to investigate if healthy code was cheaper for agents to review. Between a typical unhealthy pull request (CodeHealth 2.8) and a typical healthy one (9.7), that adds...",
-      "description": "Marcus Borg recounts an experiment to investigate if healthy code was cheaper for agents to review. Between a typical unhealthy pull request (CodeHealth 2.8) and a typical healthy one (9.7), that adds up to 22 to 35%. The measures of health come from CodeScene. The experiment looked at three LLMs, 465 pull requests on 246 open source repositories.",
-      "url": "https://martinfowler.com/fragments/2026-11-20.html",
-      "source": "Martin Fowler",
-      "category": "ai",
-      "publishedAt": "2026-11-20T18:38:00.000Z",
-      "tags": [
-        "api",
-        "rest",
-        "ai",
-        "llm"
-      ],
-      "score": 80,
-      "priority": "HIGH",
-      "reason": [
-        "agent",
-        "Martin Fowler"
-      ]
-    },
-    {
-      "id": "ministry-of-testing-cf56b6fffbe30ab7",
-      "title": "Got 90 seconds? Watch an AI agent get tested start to finish ⏱️",
-      "summary": "",
-      "url": "https://www.ministryoftesting.com/moments/got-90-seconds-watch-an-ai-agent-get-tested-start-to-finish",
-      "source": "Ministry of Testing",
-      "category": "ai",
-      "publishedAt": "2026-11-20T16:33:34.000Z",
-      "tags": [
-        "ai"
-      ],
-      "score": 70,
-      "priority": "HIGH",
-      "reason": [
-        "agent"
-      ]
-    },
-    {
-      "id": "ministry-of-testing-277b6ebf6bbed015",
-      "title": "What if you didn’t have to write AI test cases from scratch?",
-      "summary": "",
-      "url": "https://www.ministryoftesting.com/moments/what-if-you-didn-t-have-to-write-ai-test-cases-from-scratch",
-      "source": "Ministry of Testing",
-      "category": "test-automation",
-      "publishedAt": "2026-11-20T16:17:36.000Z",
-      "tags": [
-        "ai"
-      ],
-      "score": 50,
-      "priority": "MEDIUM",
-      "reason": []
-    },
-    {
-      "id": "ministry-of-testing-f3e50c84bcdeb5f2",
-      "title": "Boach, Bugbergs and bottlenecks: going deeper with AI, not just faster",
-      "summary": "",
-      "url": "https://www.ministryoftesting.com/media-sessions/boach-bugbergs-and-bottlenecks-going-deeper-with-ai-not-just-faster",
-      "source": "Ministry of Testing",
-      "category": "qa-practice",
-      "publishedAt": "2026-11-20T16:04:07.000Z",
-      "tags": [
-        "bug",
-        "ai"
-      ],
-      "score": 50,
-      "priority": "MEDIUM",
-      "reason": []
-    },
-    {
-      "id": "ministry-of-testing-ef777c4d36d10af3",
-      "title": "Curiosity is the key",
-      "summary": "",
-      "url": "https://www.ministryoftesting.com/media-sessions/curiosity-is-the-key",
-      "source": "Ministry of Testing",
-      "category": "engineering",
-      "publishedAt": "2026-11-20T14:57:38.000Z",
-      "tags": [],
-      "score": 50,
-      "priority": "MEDIUM",
-      "reason": []
-    },
-    {
-      "id": "ministry-of-testing-305ffdd521a1d58d",
-      "title": "MoTaverse match, the accessibility connection",
-      "summary": "",
-      "url": "https://www.ministryoftesting.com/moments/motaverse-match-the-accessibility-connection",
-      "source": "Ministry of Testing",
-      "category": "qa-practice",
-      "publishedAt": "2026-11-20T14:13:48.000Z",
-      "tags": [],
-      "score": 50,
-      "priority": "MEDIUM",
-      "reason": []
-    },
-    {
-      "id": "ministry-of-testing-86cf6b51c4a9acc0",
-      "title": "Luke's talk at MoT London",
-      "summary": "",
-      "url": "https://www.ministryoftesting.com/moments/luke-s-talk-at-mot-london",
-      "source": "Ministry of Testing",
-      "category": "engineering",
-      "publishedAt": "2026-11-20T14:08:52.000Z",
-      "tags": [],
-      "score": 50,
-      "priority": "MEDIUM",
-      "reason": []
-    },
-    {
-      "id": "ministry-of-testing-4b2a9e4b6a4e29ee",
-      "title": "A great talk by Tunde at MoT London",
-      "summary": "",
-      "url": "https://www.ministryoftesting.com/moments/a-great-talk-by-tunde-at-mot-london",
-      "source": "Ministry of Testing",
-      "category": "engineering",
-      "publishedAt": "2026-11-20T14:04:56.000Z",
-      "tags": [],
-      "score": 50,
-      "priority": "MEDIUM",
-      "reason": []
-    },
-    {
-      "id": "ministry-of-testing-2ef044d0756c3920",
-      "title": "Intro to Accessibility - Heywood's approach & an interactive prototype test",
-      "summary": "",
-      "url": "https://www.ministryoftesting.com/media-sessions/intro-to-accessibility-heywood-s-approach-an-interactive-prototype-test",
-      "source": "Ministry of Testing",
-      "category": "test-automation",
-      "publishedAt": "2026-11-20T13:51:23.000Z",
-      "tags": [],
-      "score": 50,
-      "priority": "MEDIUM",
-      "reason": []
-    },
-    {
-      "id": "infoq-5cbba7d778731961",
-      "title": "Google Donates Agent Substrate and gVisor to the CNCF to Secure AI Agents at Scale",
-      "summary": "Google has announced it is donating Agent Substrate and gVisor to the Cloud Native Computing Foundation (CNCF), placing two important components of its AI agent infrastructure under vendor-neutral ope...",
-      "description": "Google has announced it is donating Agent Substrate and gVisor to the Cloud Native Computing Foundation (CNCF), placing two important components of its AI agent infrastructure under vendor-neutral open-source governance. By Craig Risi",
-      "url": "https://www.infoq.com/news/2026/11/google-substrate-gvisor-cncf/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "source": "InfoQ",
-      "category": "ai",
-      "publishedAt": "2026-11-20T12:00:00.000Z",
-      "tags": [
-        "ai"
-      ],
-      "score": 70,
-      "priority": "HIGH",
-      "reason": [
-        "agent"
-      ]
-    },
-    {
-      "id": "ministry-of-testing-481dda86144dba75",
-      "title": "Is going to in-person testing events worth it?",
-      "summary": "",
-      "url": "https://www.ministryoftesting.com/moments/is-going-to-in-person-testing-events-worth-it",
-      "source": "Ministry of Testing",
-      "category": "qa-practice",
-      "publishedAt": "2026-11-20T11:35:40.000Z",
-      "tags": [
-        "testing"
-      ],
-      "score": 75,
-      "priority": "HIGH",
-      "reason": [
-        "testing"
-      ]
-    },
-    {
-      "id": "infoq-f99e47b7e407792f",
-      "title": "Presentation: Modernising Retail at Scale: Architecting a Cloud‑to‑Edge Platform for a Global Enterprise",
-      "summary": "Jayesh Bhayani discusses Tesco’s decade-long enterprise transformation from fragmented legacy systems to a unified cloud-edge platform. He explains how aligning system, talent, and process modernizati...",
-      "description": "Jayesh Bhayani discusses Tesco’s decade-long enterprise transformation from fragmented legacy systems to a unified cloud-edge platform. He explains how aligning system, talent, and process modernizations allowed Tesco to scale mission-critical retail operations to millions of customers, while sharing practical lessons on build vs. buy, cloud cost management, and preparing for agentic commerce.",
-      "url": "https://www.infoq.com/presentations/tesco-enterprise-tech-transformation/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "source": "InfoQ",
-      "category": "engineering",
-      "publishedAt": "2026-11-20T11:00:00.000Z",
-      "tags": [
-        "ai"
-      ],
-      "score": 50,
-      "priority": "MEDIUM",
-      "reason": []
-    },
-    {
-      "id": "ministry-of-testing-3251476e8d0d49fa",
-      "title": "The quality gap and ai-assisted test automation at MoT Brighton Chapter",
-      "summary": "",
-      "url": "https://www.ministryoftesting.com/moments/the-quality-gap-and-ai-assisted-test-automation-at-mot-brighton-chapter",
-      "source": "Ministry of Testing",
-      "category": "test-automation",
-      "publishedAt": "2026-11-20T10:49:36.000Z",
-      "tags": [
-        "automation",
-        "ai"
-      ],
-      "score": 125,
-      "priority": "CRITICAL",
-      "reason": [
-        "test automation",
-        "automation"
-      ]
-    },
-    {
-      "id": "openai-7ad44f990f0c53ef",
-      "title": "Combatting adversarial distillation",
-      "summary": "OpenAI’s layered approach to adversarial distillation combines model training, safeguards, detection, and enforcement to protect against capability extraction.",
-      "description": "OpenAI’s layered approach to adversarial distillation combines model training, safeguards, detection, and enforcement to protect against capability extraction.",
-      "url": "https://openai.com/index/combatting-adversarial-distillation",
-      "source": "OpenAI",
-      "category": "ai",
-      "publishedAt": "2026-11-20T10:00:00.000Z",
-      "tags": [
-        "ai"
-      ],
-      "score": 50,
-      "priority": "MEDIUM",
-      "reason": []
-    },
-    {
-      "id": "infoq-c7c8e2c5de6ff793",
-      "title": "QCon San Francisco 2026: The Future of Apache Iceberg",
-      "summary": "Apache Iceberg V4 proposes a redesign of table metadata to improve scalability and support more frequent writes, alongside new capabilities for data management and schema evolution. Daniel Weeks, co-c...",
-      "description": "Apache Iceberg V4 proposes a redesign of table metadata to improve scalability and support more frequent writes, alongside new capabilities for data management and schema evolution. Daniel Weeks, co-creator of Apache Iceberg and member of technical staff at Databricks, presented a session at QCon San Francisco on the fourth version of the Apache Iceberg open table format specification.",
-      "url": "https://www.infoq.com/news/2026/11/iceberg-v4-metadata/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "source": "InfoQ",
-      "category": "engineering",
-      "publishedAt": "2026-11-20T09:17:00.000Z",
-      "tags": [],
-      "score": 50,
-      "priority": "MEDIUM",
-      "reason": []
-    },
-    {
-      "id": "infoq-b5f22c754f720770",
-      "title": "Article: Building Reliability Into the Cloud: Observability as the Control Plane for Multi-Region Failover",
-      "summary": "Cloud SLAs promise uptime statistically, not absolutely. This article shows how to treat observability as a control plane that detects regional degradation, triggers automated failover, and confirms r...",
-      "description": "Cloud SLAs promise uptime statistically, not absolutely. This article shows how to treat observability as a control plane that detects regional degradation, triggers automated failover, and confirms recovery rather than paging a human. Covers active-active architecture, DNS TTL pitfalls, composite Prometheus alerting, Route 53 weighted routing, and confirmation loops backed by a real S3 outage.",
-      "url": "https://www.infoq.com/articles/observability-control-plane-failover/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "source": "InfoQ",
-      "category": "engineering",
-      "publishedAt": "2026-11-20T09:00:00.000Z",
-      "tags": [
-        "ai"
-      ],
-      "score": 50,
-      "priority": "MEDIUM",
-      "reason": []
-    },
-    {
-      "id": "storybook-releases-0682ef7ecf712764",
-      "title": "v10.6.8",
-      "summary": "10.6.8 Builder-Vite: Write the full bundler graph to preview-stats.json - #36345, thanks @codykaup! Manager: Improve performance of story preloading - #37389, thanks @Sidnioulz!",
-      "description": "10.6.8 Builder-Vite: Write the full bundler graph to preview-stats.json - #36345, thanks @codykaup! Manager: Improve performance of story preloading - #37389, thanks @Sidnioulz!",
-      "url": "https://github.com/storybookjs/storybook/releases/tag/v10.6.8",
-      "source": "Storybook Releases",
-      "category": "tooling",
-      "publishedAt": "2026-11-20T08:15:54.000Z",
-      "tags": [
-        "github",
-        "performance",
-        "release"
-      ],
-      "score": 50,
-      "priority": "MEDIUM",
-      "reason": []
-    },
-    {
-      "id": "infoq-d19203a0259d9da3",
-      "title": "AWS Releases a Free Local Emulator of AWS Built Entirely by Agents",
-      "summary": "AWS has released AWS Emulator, a free, CC0-licensed local stand-in for more than 200 of its services, generated from its public API models and aimed at the test loops of coding agents. AWS says agents...",
-      "description": "AWS has released AWS Emulator, a free, CC0-licensed local stand-in for more than 200 of its services, generated from its public API models and aimed at the test loops of coding agents. AWS says agents wrote and maintain all of the code and publishes per-release fidelity scores. The docs say it does not evaluate IAM, and practitioners are split on trusting an emulator nobody reviewed.",
-      "url": "https://www.infoq.com/news/2026/11/aws-emulator-local-testing/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "source": "InfoQ",
-      "category": "ai",
-      "publishedAt": "2026-11-20T06:53:00.000Z",
-      "tags": [
-        "testing",
-        "api",
-        "ai"
-      ],
-      "score": 90,
-      "priority": "CRITICAL",
-      "reason": [
-        "agent",
-        "release"
-      ]
-    },
-    {
-      "id": "openai-8145fefb47ff1ca9",
-      "title": "Hebbia sees improvements in financial research with GPT-6 Astra",
-      "summary": "Hebbia tested GPT-6 Astra for financial research. Its prerelease evaluations found gains in source coverage, citation relevance, and presentation quality.",
-      "description": "Hebbia tested GPT-6 Astra for financial research. Its prerelease evaluations found gains in source coverage, citation relevance, and presentation quality.",
-      "url": "https://openai.com/business/customer-stories/hebbia",
-      "source": "OpenAI",
-      "category": "ai",
-      "publishedAt": "2026-11-20T00:00:00.000Z",
-      "tags": [
-        "ai"
-      ],
-      "score": 70,
-      "priority": "HIGH",
-      "reason": [
-        "release"
-      ]
-    },
-    {
-      "id": "openai-c1a2af93db54bfcf",
-      "title": "Can AI help scientists identify promising drug candidates?",
-      "summary": "MedChemBench evaluates how well AI models interpret molecular structures, reason from experimental evidence, and select compounds in early drug discovery.",
-      "description": "MedChemBench evaluates how well AI models interpret molecular structures, reason from experimental evidence, and select compounds in early drug discovery.",
-      "url": "https://openai.com/index/introducing-medchembench",
-      "source": "OpenAI",
-      "category": "ai",
-      "publishedAt": "2026-11-20T00:00:00.000Z",
       "tags": [
         "ai"
       ],
