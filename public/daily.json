@@ -1,188 +1,218 @@
 {
-  "date": "2026-12-20",
-  "updatedAt": "2026-12-20T22:55:24.348Z",
+  "date": "2026-12-22",
+  "updatedAt": "2026-12-22T01:57:06.940Z",
   "articles": [
     {
-      "id": "infoq-c0faa8b01117c109",
-      "title": "Copilot Fusion Optimizes Each Turn of an Agentic Coding Task to Reduce Costs",
-      "summary": "Copilot Fusion combines multi-model orchestration, turn-based adaptive reasoning effort, intelligent routing, and prompt-cache optimization to provide higher coding-agent performance at substantially ...",
-      "description": "Copilot Fusion combines multi-model orchestration, turn-based adaptive reasoning effort, intelligent routing, and prompt-cache optimization to provide higher coding-agent performance at substantially lower cost, says GitHub. By Sergio De Simone",
-      "url": "https://www.infoq.com/news/2026/12/copilot-fusion-orchestration/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "source": "InfoQ",
+      "id": "simon-willison-c4be88a329f7690a",
+      "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+      "summary": "Anthropic released two new models today, presumably their last releases before Christmas. Claude Sonnet 5.6 and Claude Opus 5.6 are priced the same as their predecessors but appear to be major upgrade...",
+      "description": "Anthropic released two new models today, presumably their last releases before Christmas. Claude Sonnet 5.6 and Claude Opus 5.6 are priced the same as their predecessors but appear to be major upgrades in terms of capabilities. They're accompanied by a 2x usage limit and a free reset for Anthropic subscribers to use during the holiday period.",
+      "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+      "source": "Simon Willison",
       "category": "ai",
-      "publishedAt": "2026-12-20T18:00:00.000Z",
+      "publishedAt": "2026-12-21T23:47:39.000Z",
       "tags": [
+        "javascript",
         "github",
-        "performance"
+        "rest",
+        "ai",
+        "llm"
       ],
       "score": 74,
       "priority": "HIGH",
       "reason": [
-        "agent",
+        "release",
         "recent"
       ]
     },
     {
-      "id": "ministry-of-testing-567cf9a5bd3025d1",
-      "title": "Building QA from zero - How a rigorous STLC stopped a platform from crashing",
-      "summary": "Before we had a QA function, we had crashes. When I joined a contact center SaaS company in June 2019, I inherited a product with a problem: the platform was crashing. Not occasionally — regularly ...",
-      "description": "Before we had a QA function, we had crashes. When I joined a contact center SaaS company in June 2019, I inherited a product with a problem: the platform was crashing. Not occasionally — regularly ...",
-      "url": "https://www.ministryoftesting.com/moments/building-qa-from-zero-how-a-rigorous-stlc-stopped-a-platform-from-crashing",
-      "source": "Ministry of Testing",
-      "category": "qa-practice",
-      "publishedAt": "2026-12-20T13:49:10.000Z",
-      "tags": [],
-      "score": 78,
-      "priority": "HIGH",
+      "id": "infoq-aa9d3607ff7ce37f",
+      "title": "groundcover Launches Investigations for On-Call Engineers and AI Agents",
+      "summary": "groundcover Investigations gives on-call engineers and AI agents a shared record of production incidents. A moderator checks agent conclusions against the evidence, while engineers can inspect finding...",
+      "description": "groundcover Investigations gives on-call engineers and AI agents a shared record of production incidents. A moderator checks agent conclusions against the evidence, while engineers can inspect findings and steer the investigation from Slack. By Mark Silvester",
+      "url": "https://www.infoq.com/news/2026/12/groundcover-investigations/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "source": "InfoQ",
+      "category": "ai",
+      "publishedAt": "2026-12-21T22:12:00.000Z",
+      "tags": [
+        "ai"
+      ],
+      "score": 94,
+      "priority": "CRITICAL",
       "reason": [
-        "qa",
-        "Ministry of Testing",
+        "agent",
+        "incident",
         "recent"
       ]
     },
     {
-      "id": "ministry-of-testing-0d3f73ebb9466b84",
-      "title": "6,666 Community Stars ",
-      "summary": "This is 6,667, but I captured the moment as I reached all the 6's.",
-      "description": "This is 6,667, but I captured the moment as I reached all the 6's.",
-      "url": "https://www.ministryoftesting.com/moments/6-666-community-stars",
-      "source": "Ministry of Testing",
-      "category": "engineering",
-      "publishedAt": "2026-12-20T11:01:42.000Z",
-      "tags": [],
-      "score": 58,
+      "id": "cypress-48b694f56ba20c84",
+      "title": "Test Replay now shows native popovers and modal dialogs as your browser does",
+      "summary": "Test Replay now shows native popovers and modal dialogs open, layered in the right order, and above the rest of the page. Cypress Accessibility and UI Coverage see the same view, so your reports match...",
+      "description": "Test Replay now shows native popovers and modal dialogs open, layered in the right order, and above the rest of the page. Cypress Accessibility and UI Coverage see the same view, so your reports match what users saw.",
+      "url": "https://www.cypress.io/blog/test-replay-now-shows-native-popovers-and-modal-dialogs-as-your-browser-does/",
+      "source": "Cypress",
+      "category": "test-automation",
+      "publishedAt": "2026-12-21T22:11:24.000Z",
+      "tags": [
+        "cypress",
+        "rest"
+      ],
+      "score": 64,
       "priority": "MEDIUM",
       "reason": [
-        "Ministry of Testing",
+        "Cypress",
         "recent"
       ]
     },
     {
-      "id": "ministry-of-testing-49b03bcc26e0c287",
-      "title": "What are AI guardrails? A beginner’s guide for software testers",
-      "summary": "AI guardrails are the checks around a large language model that stop harmful requests getting in and harmful answers getting out. Here is what they are and how to start testing them.",
-      "description": "AI guardrails are the checks around a large language model that stop harmful requests getting in and harmful answers getting out. Here is what they are and how to start testing them.",
-      "url": "https://www.ministryoftesting.com/insights/what-are-ai-guardrails-a-beginner-s-guide-for-software-testers",
-      "source": "Ministry of Testing",
+      "id": "developsense-be4f3d95106e3827",
+      "title": "“All Code Is a Liability.” No It Isn’t, Dammit.",
+      "summary": "For the last many years, certain pundits have been claiming falsely that all code is a liability, not an asset. Most alarmingly, as I&#8217;ve just noticed, Cory Doctorow, a man I deeply respect and a...",
+      "description": "For the last many years, certain pundits have been claiming falsely that all code is a liability, not an asset. Most alarmingly, as I&#8217;ve just noticed, Cory Doctorow, a man I deeply respect and admire, made the same argument in January 2026. I love pretty much everything about this essay except the false claim. If you&#8217;re doing something with it, code is an asset.",
+      "url": "https://developsense.com/blog/2026/12/all-code-is-a-liability-no-it-isnt-dammit",
+      "source": "DevelopSense",
       "category": "ai",
-      "publishedAt": "2026-12-19T23:30:00.000Z",
+      "publishedAt": "2026-12-21T20:45:26.000Z",
       "tags": [
-        "testing",
         "ai"
       ],
-      "score": 81,
-      "priority": "HIGH",
+      "score": 54,
+      "priority": "MEDIUM",
       "reason": [
-        "testing",
-        "Ministry of Testing",
         "recent"
       ]
     },
     {
-      "id": "infoq-b6d283f909c38f88",
-      "title": "OpenAI at QCon AI NY 2026: How AI Reshapes Organizations",
-      "summary": "At QCon AI New York 2026, Jason Zhou of OpenAI explained how the company's software factory moved the bottleneck from writing code to requirements, review, source control and testing. OpenAI needed ab...",
-      "description": "At QCon AI New York 2026, Jason Zhou of OpenAI explained how the company's software factory moved the bottleneck from writing code to requirements, review, source control and testing. OpenAI needed about six years to reach one million pull requests and about six months to reach two million, and Zhou asked engineering leaders to help customer-facing teams keep pace. By Andrew Hoblitzell",
-      "url": "https://www.infoq.com/news/2026/12/openai-software-factory/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "source": "InfoQ",
+      "id": "martin-fowler-d8489b1ca6c31f74",
+      "title": "Fragments: December 21",
+      "summary": "Here’s a second batch of notes from the Thoughtworks Future of Software Development Retreat in Rishikesh. In one conversation about AI my interlocutor observed that the limit on how fast you can make ...",
+      "description": "Here’s a second batch of notes from the Thoughtworks Future of Software Development Retreat in Rishikesh. In one conversation about AI my interlocutor observed that the limit on how fast you can make a car go is its brakes. That brought to mind a rare thing for me - a sporting analogy. In the 60’s and 70’s Formula 1 cars had powerful engines, but the safety measures didn’t keep up.",
+      "url": "https://martinfowler.com/fragments/2026-12-21.html",
+      "source": "Martin Fowler",
       "category": "qa-practice",
-      "publishedAt": "2026-12-19T14:17:00.000Z",
+      "publishedAt": "2026-12-21T20:38:00.000Z",
       "tags": [
+        "react",
         "testing",
-        "ai"
-      ],
-      "score": 75,
-      "priority": "HIGH",
-      "reason": [
-        "testing"
-      ]
-    },
-    {
-      "id": "netflix-techblog-7e614c1b00856993",
-      "title": "Generative Recommendation at Netflix with Semantic IDs",
-      "summary": "By Sejoon Oh, Fernando Amat Gil, Evan Smothers, Dan Iter, Mark Thornburg, Dawit Mureja Argaw, Sourabh Medapati, Thea Wang, Ria Verma, Qiuling Xu, Harshit Syal, Ehsan Gholami, Moumita Bhattacharya, and...",
-      "description": "By Sejoon Oh, Fernando Amat Gil, Evan Smothers, Dan Iter, Mark Thornburg, Dawit Mureja Argaw, Sourabh Medapati, Thea Wang, Ria Verma, Qiuling Xu, Harshit Syal, Ehsan Gholami, Moumita Bhattacharya, and Ashish RastogiA newly released show arrives with a synopsis, a cast, and plenty of information about its story. What it does not yet have is much viewing history.",
-      "url": "https://netflixtechblog.com/generative-recommendation-at-netflix-with-semantic-ids-8626c8d802f4?source=rss----2615bd06b42e---4",
-      "source": "Netflix TechBlog",
-      "category": "ai",
-      "publishedAt": "2026-12-19T11:16:31.000Z",
-      "tags": [
-        "testing",
-        "update",
+        "api",
+        "rest",
+        "feature",
+        "bug",
         "ai",
         "llm"
       ],
-      "score": 60,
+      "score": 64,
       "priority": "MEDIUM",
       "reason": [
-        "Netflix"
+        "Martin Fowler",
+        "recent"
       ]
     },
     {
-      "id": "infoq-1e3308a8ef3a4c8c",
-      "title": "Cloudflare Introduces Spending Limits for Workers and Durable Objects",
-      "summary": "Cloudflare has recently introduced Spend Management in beta, allowing pay-as-you-go customers to set spending limits and receive alerts when usage approaches predefined thresholds. Initially available...",
-      "description": "Cloudflare has recently introduced Spend Management in beta, allowing pay-as-you-go customers to set spending limits and receive alerts when usage approaches predefined thresholds. Initially available for Workers and Durable Objects, the feature can automatically pause billable activity once a limit is reached, helping prevent unexpected costs. By Renato Losio",
-      "url": "https://www.infoq.com/news/2026/12/cloudflare-spending-limits/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "id": "netflix-techblog-544996e1773809cf",
+      "title": "Building a Real-Time Ads Entity Graph",
+      "summary": "By: Gerard Taylor, George Pesmazoglou, Alejandro Quesada and Nathaniel NavarroEverything in Netflix Ads today hangs off a chain of ~100M relationships between 245 entity types and ~65M entity instance...",
+      "description": "By: Gerard Taylor, George Pesmazoglou, Alejandro Quesada and Nathaniel NavarroEverything in Netflix Ads today hangs off a chain of ~100M relationships between 245 entity types and ~65M entity instances.",
+      "url": "https://netflixtechblog.com/building-a-real-time-ads-entity-graph-68e747e53371?source=rss----2615bd06b42e---4",
+      "source": "Netflix TechBlog",
+      "category": "tooling",
+      "publishedAt": "2026-12-21T18:20:37.000Z",
+      "tags": [
+        "github",
+        "api",
+        "rest",
+        "graphql",
+        "update",
+        "ai"
+      ],
+      "score": 63,
+      "priority": "MEDIUM",
+      "reason": [
+        "Netflix",
+        "recent"
+      ]
+    },
+    {
+      "id": "infoq-5801496edec1b5c7",
+      "title": "Java News Roundup: Oracle CSPUs, jitNN, JNoSQL, Grails, LangChain4j CDI, Eclipse Conatia",
+      "summary": "This week's Java roundup for December 14th, 2026, features news highlighting: the December 2026 edition of Oracle CSPUs; introducing jitNN, Eclipse Conatia and Grails Micronaut; point releases of Lang...",
+      "description": "This week's Java roundup for December 14th, 2026, features news highlighting: the December 2026 edition of Oracle CSPUs; introducing jitNN, Eclipse Conatia and Grails Micronaut; point releases of LangChain4j CDI, Apache Grails, JNoSQL and Eclipse Store/Serializer; the second milestone release of JNoSQL 2.0; and the second release candidate of Hibernate Reactive 5.1. By Michael Redlich",
+      "url": "https://www.infoq.com/news/2026/12/java-news-roundup-dec14-2026/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
       "source": "InfoQ",
       "category": "ai",
-      "publishedAt": "2026-12-19T10:29:00.000Z",
+      "publishedAt": "2026-12-21T18:20:00.000Z",
       "tags": [
+        "react",
+        "sql",
         "feature",
         "ai"
       ],
-      "score": 50,
-      "priority": "MEDIUM",
-      "reason": []
-    },
-    {
-      "id": "cloudflare-60f468f820b84ff8",
-      "title": "Observing BGP during an RPKI outage",
-      "summary": "On November 18, 2026, the RIPE NCC published a renewed RPKI Trust Anchor certificate that caused an RPKI outage for some networks. Here we take a look at how this RPKI outage impacted BGP, and suggest...",
-      "description": "On November 18, 2026, the RIPE NCC published a renewed RPKI Trust Anchor certificate that caused an RPKI outage for some networks. Here we take a look at how this RPKI outage impacted BGP, and suggest mitigations for the future.",
-      "url": "https://blog.cloudflare.com/bgp-during-rpki-outage/",
-      "source": "Cloudflare",
-      "category": "engineering",
-      "publishedAt": "2026-12-18T16:45:08.000Z",
-      "tags": [],
-      "score": 50,
-      "priority": "MEDIUM",
-      "reason": []
-    },
-    {
-      "id": "infoq-4b6f7c243dfb79ed",
-      "title": "QCon AI NY 2026 - When Software Becomes a User: Identity and Authorization for Agents in Production",
-      "summary": "At QCon AI New York 2026, Nancy Wang, who leads Cyber Products at OpenAI, opened the conference arguing that authorization, not authentication, is the hard problem for agents in production. The keynot...",
-      "description": "At QCon AI New York 2026, Nancy Wang, who leads Cyber Products at OpenAI, opened the conference arguing that authorization, not authentication, is the hard problem for agents in production. The keynote covered task-scoped grants that narrow as they are delegated, revocation that services actually check and verified loops in which an agent earns each permission with evidence. By Andrew Hoblitzell",
-      "url": "https://www.infoq.com/news/2026/12/agent-identity-authorization/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "source": "InfoQ",
-      "category": "ai",
-      "publishedAt": "2026-12-18T16:18:00.000Z",
-      "tags": [
-        "ai"
-      ],
-      "score": 70,
+      "score": 73,
       "priority": "HIGH",
       "reason": [
-        "agent"
+        "release",
+        "recent"
       ]
     },
     {
-      "id": "github-blog-335585030f1da7f4",
-      "title": "Adding custom CodeQL queries to Code Scanning",
-      "summary": "Learn how to configure options in the advanced setup and add custom CodeQL queries. The post Adding custom CodeQL queries to Code Scanning appeared first on The GitHub Blog.",
-      "description": "Learn how to configure options in the advanced setup and add custom CodeQL queries. The post Adding custom CodeQL queries to Code Scanning appeared first on The GitHub Blog.",
-      "url": "https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning/",
+      "id": "github-blog-48857fa8de9b8c02",
+      "title": "Highlights from Git 2.98",
+      "summary": "Git 2.98 speeds up pushes into large repositories and improves performance for repositories sharing objects through alternates, while the project prepares for Git 3.0. The post Highlights from Git 2.9...",
+      "description": "Git 2.98 speeds up pushes into large repositories and improves performance for repositories sharing objects through alternates, while the project prepares for Git 3.0. The post Highlights from Git 2.98 appeared first on The GitHub Blog.",
+      "url": "https://blog.github.com/open-source/git/highlights-from-git-2-98/",
       "source": "GitHub Blog",
-      "category": "qa-practice",
-      "publishedAt": "2026-12-18T16:00:00.000Z",
+      "category": "tooling",
+      "publishedAt": "2026-12-21T17:30:16.000Z",
       "tags": [
         "github",
-        "security"
+        "performance"
       ],
-      "score": 50,
+      "score": 53,
       "priority": "MEDIUM",
-      "reason": []
+      "reason": [
+        "recent"
+      ]
+    },
+    {
+      "id": "github-blog-7b4968b29b556a7c",
+      "title": "These are the Copilot skills GitHub employees use every day",
+      "summary": "Five GitHub employees share how they work, what they automate, and how you can build a skill of your own. The post These are the Copilot skills GitHub employees use every day appeared first on The Git...",
+      "description": "Five GitHub employees share how they work, what they automate, and how you can build a skill of your own. The post These are the Copilot skills GitHub employees use every day appeared first on The GitHub Blog.",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day/",
+      "source": "GitHub Blog",
+      "category": "tooling",
+      "publishedAt": "2026-12-21T16:00:00.000Z",
+      "tags": [
+        "github",
+        "ai"
+      ],
+      "score": 53,
+      "priority": "MEDIUM",
+      "reason": [
+        "recent"
+      ]
+    },
+    {
+      "id": "infoq-591aea79eadaf62d",
+      "title": "Storybook Releases Version 11 with Agent Skills, CSF 4 Factories and a Headless CLI",
+      "summary": "Chromatic has released Storybook 11, which adds support for AI coding agents. It includes four agent skills, a headless CLI, stable CSF 4 type-safe stories, and improved docgen across major frameworks...",
+      "description": "Chromatic has released Storybook 11, which adds support for AI coding agents. It includes four agent skills, a headless CLI, stable CSF 4 type-safe stories, and improved docgen across major frameworks. A vendor benchmark reported faster tasks and fewer tokens, but results may not generalize. Upgrading requires replacing @storybook/test-runner with the Vitest addon. By Daniel Curtis",
+      "url": "https://www.infoq.com/news/2026/12/storybook-11-agent-skills/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "source": "InfoQ",
+      "category": "ai",
+      "publishedAt": "2026-12-21T15:39:00.000Z",
+      "tags": [
+        "vitest",
+        "ai"
+      ],
+      "score": 93,
+      "priority": "CRITICAL",
+      "reason": [
+        "agent",
+        "release",
+        "recent"
+      ]
     }
   ]
 }

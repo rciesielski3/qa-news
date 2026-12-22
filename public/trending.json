@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T22:55:27.457Z",
+  "generatedAt": "2026-12-22T01:57:08.821Z",
   "items": [
     {
       "id": "github-fb89575b05f0672d",
@@ -13,7 +13,7 @@
       "tags": [
         "test-automation"
       ],
-      "stars": 5090
+      "stars": 5180
     },
     {
       "id": "github-e21c8f834274070f",
@@ -41,7 +41,7 @@
       "tags": [
         "test-automation"
       ],
-      "stars": 162
+      "stars": 164
     },
     {
       "id": "github-2388603d542f04fc",
@@ -69,7 +69,7 @@
       "tags": [
         "test-automation"
       ],
-      "stars": 100
+      "stars": 104
     },
     {
       "id": "github-48d333686134ab08",
@@ -83,7 +83,7 @@
       "tags": [
         "test-automation"
       ],
-      "stars": 92
+      "stars": 94
     },
     {
       "id": "github-068c4bcb386429ac",
@@ -125,7 +125,7 @@
       "tags": [
         "e2e-testing"
       ],
-      "stars": 220
+      "stars": 232
     },
     {
       "id": "github-6fd7da3b622ae73d",
@@ -140,20 +140,6 @@
         "e2e-testing"
       ],
       "stars": 61
-    },
-    {
-      "id": "github-07a109e2a65bebbe",
-      "title": "srpadmanabhuni/agentest",
-      "summary": "Open-source pytest plugin that checks what AI agents actually did, from recorded traces: offline, deterministic, no LLM judge. Catches unearned \"Done\" claims, unauthorized tool calls, prompt injection, PII leaks. pip install agentest-ai",
-      "description": "Open-source pytest plugin that checks what AI agents actually did, from recorded traces: offline, deterministic, no LLM judge. Catches unearned \"Done\" claims, unauthorized tool calls, prompt injection, PII leaks. pip install agentest-ai",
-      "url": "https://github.com/srpadmanabhuni/agentest",
-      "source": "GitHub",
-      "category": "ai",
-      "publishedAt": "2026-10-23T16:40:52Z",
-      "tags": [
-        "ai-testing"
-      ],
-      "stars": 97
     }
   ]
 }
