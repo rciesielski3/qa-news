@@ -1,7 +1,441 @@
 {
-  "date": "2026-12-22",
-  "updatedAt": "2026-12-22T01:57:07.885Z",
+  "date": "2026-12-23",
+  "updatedAt": "2026-12-23T00:01:44.727Z",
   "items": [
+    {
+      "id": "storybook-releases-9fc1fd19c29367f7",
+      "title": "v11.2.0-alpha.1",
+      "summary": "11.2.0-alpha.1 Addon: Prevent Pseudo-State Prefix Matches - #38364, thanks @TataGabriel! Angular: Write preview-stats.json for a bare --stats-json flag - #38380, thanks @jnr-rodrigues! Builder-vite: F...",
+      "description": "11.2.0-alpha.1 Addon: Prevent Pseudo-State Prefix Matches - #38364, thanks @TataGabriel! Angular: Write preview-stats.json for a bare --stats-json flag - #38380, thanks @jnr-rodrigues! Builder-vite: Fix story imports when started from a lowercase Windows drive letter - #38065, thanks @mia03ther!",
+      "url": "https://github.com/storybookjs/storybook/releases/tag/v11.2.0-alpha.1",
+      "source": "Storybook Releases",
+      "category": "tooling",
+      "publishedAt": "2026-12-22T22:03:15.000Z",
+      "tags": [
+        "react",
+        "vitest",
+        "github",
+        "ai",
+        "release"
+      ],
+      "score": 54,
+      "priority": "MEDIUM",
+      "reason": [
+        "recent"
+      ]
+    },
+    {
+      "id": "cloudflare-e12c09c1f45ab133",
+      "title": "Introducing Autonomous WAF: The attack is in the pattern",
+      "summary": "AI agents probe applications with requests that look harmless one at a time. Autonomous WAF watches how a zone's traffic behaves over minutes, spots attack campaigns and anomalies, and recommends a ru...",
+      "description": "AI agents probe applications with requests that look harmless one at a time. Autonomous WAF watches how a zone's traffic behaves over minutes, spots attack campaigns and anomalies, and recommends a rule to stop them. It’s available in closed beta and will be an optional feature of Cloudflare WAF.",
+      "url": "https://blog.cloudflare.com/autonomous-waf/",
+      "source": "Cloudflare",
+      "category": "ai",
+      "publishedAt": "2026-12-22T20:50:57.000Z",
+      "tags": [
+        "feature",
+        "ai"
+      ],
+      "score": 74,
+      "priority": "HIGH",
+      "reason": [
+        "agent",
+        "recent"
+      ]
+    },
+    {
+      "id": "openai-485b3725f878d0a2",
+      "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+      "summary": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
+      "description": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
+      "url": "https://openai.com/index/chatgpt-financial-services-updates",
+      "source": "OpenAI",
+      "category": "ai",
+      "publishedAt": "2026-12-22T19:00:00.000Z",
+      "tags": [],
+      "score": 54,
+      "priority": "MEDIUM",
+      "reason": [
+        "recent"
+      ]
+    },
+    {
+      "id": "cloudflare-e758e34902196725",
+      "title": "How we built UDP flood protection for Cloudflare Realtime",
+      "summary": "Cloudflare Realtime powers global, high-performance real-time products. After a traffic burst caused an incident in 2025, we built our own anti-DoS protection using eBPF socket filters at the edge.",
+      "description": "Cloudflare Realtime powers global, high-performance real-time products. After a traffic burst caused an incident in 2025, we built our own anti-DoS protection using eBPF socket filters at the edge.",
+      "url": "https://blog.cloudflare.com/dos-protection-stun-turn/",
+      "source": "Cloudflare",
+      "category": "engineering",
+      "publishedAt": "2026-12-22T18:28:16.000Z",
+      "tags": [
+        "performance"
+      ],
+      "score": 74,
+      "priority": "HIGH",
+      "reason": [
+        "incident",
+        "recent"
+      ]
+    },
+    {
+      "id": "cloudflare-4d01301b1d80e278",
+      "title": "Lessons from the front lines: Defending against AI-powered cyber attacks",
+      "summary": "Incident response calls have jumped 3,000% since December 1 as attackers deploy agentic frameworks against non-production sites, APIs, and stolen tokens. Here is how those attacks unfold and how to bl...",
+      "description": "Incident response calls have jumped 3,000% since December 1 as attackers deploy agentic frameworks against non-production sites, APIs, and stolen tokens. Here is how those attacks unfold and how to block them.",
+      "url": "https://blog.cloudflare.com/defending-against-ai-powered-cyber-attacks/",
+      "source": "Cloudflare",
+      "category": "tooling",
+      "publishedAt": "2026-12-22T17:10:18.000Z",
+      "tags": [
+        "api",
+        "ai"
+      ],
+      "score": 93,
+      "priority": "CRITICAL",
+      "reason": [
+        "agent",
+        "incident",
+        "recent"
+      ]
+    },
+    {
+      "id": "test-guild-dfb8334dc15b12e2",
+      "title": "Robot Framework Tests, Reuse Them for Performance Testing with Dave Amies",
+      "summary": "About This Episode Yes, if your functional tests are written in Robot Framework, you can reuse them for performance testing [&hellip;]",
+      "description": "About This Episode Yes, if your functional tests are written in Robot Framework, you can reuse them for performance testing [&hellip;]",
+      "url": "https://testguild.com/podcast/a617-dave/",
+      "source": "Test Guild",
+      "category": "qa-practice",
+      "publishedAt": "2026-12-22T16:01:57.000Z",
+      "tags": [
+        "testing",
+        "performance"
+      ],
+      "score": 108,
+      "priority": "CRITICAL",
+      "reason": [
+        "testing",
+        "performance testing",
+        "recent"
+      ]
+    },
+    {
+      "id": "github-blog-c0c57f6011b7b19b",
+      "title": "What if your data analytics agent can learn in between requests?",
+      "summary": "This is a first step toward a self-improving analytics agent. The post What if your data analytics agent can learn in between requests? appeared first on The GitHub Blog.",
+      "description": "This is a first step toward a self-improving analytics agent. The post What if your data analytics agent can learn in between requests? appeared first on The GitHub Blog.",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/",
+      "source": "GitHub Blog",
+      "category": "ai",
+      "publishedAt": "2026-12-22T16:00:00.000Z",
+      "tags": [
+        "github",
+        "ai"
+      ],
+      "score": 73,
+      "priority": "HIGH",
+      "reason": [
+        "agent",
+        "recent"
+      ]
+    },
+    {
+      "id": "pragmatic-engineer-7e60241a8b0de5f7",
+      "title": "The Pragmatic Engineer essay challenge: category winners and essays worth reading (Part 2)",
+      "summary": "Building software factories, organizational change from the inside, & reflections from veteran software engineers &#8211; plus links to 36 more essays by hands-on software professionals",
+      "description": "Building software factories, organizational change from the inside, & reflections from veteran software engineers &#8211; plus links to 36 more essays by hands-on software professionals",
+      "url": "https://newsletter.pragmaticengineer.com/p/essay-challenge-part-2",
+      "source": "Pragmatic Engineer",
+      "category": "engineering",
+      "publishedAt": "2026-12-22T15:35:03.000Z",
+      "tags": [],
+      "score": 63,
+      "priority": "MEDIUM",
+      "reason": [
+        "Pragmatic Engineer",
+        "recent"
+      ]
+    },
+    {
+      "id": "storybook-releases-a20eb30935dc2434",
+      "title": "v11.2.0-alpha.0",
+      "summary": "11.2.0-alpha.0",
+      "description": "11.2.0-alpha.0",
+      "url": "https://github.com/storybookjs/storybook/releases/tag/v11.2.0-alpha.0",
+      "source": "Storybook Releases",
+      "category": "tooling",
+      "publishedAt": "2026-12-22T15:10:04.000Z",
+      "tags": [
+        "release"
+      ],
+      "score": 53,
+      "priority": "MEDIUM",
+      "reason": [
+        "recent"
+      ]
+    },
+    {
+      "id": "storybook-releases-088dfa47b097ca95",
+      "title": "v11.1.0",
+      "summary": "11.1.0 TypeScript 7.1, a faster sidebar, and a lighter dev server Storybook 11.1 contains dozens of fixes and improvements including: 🟦 TypeScript 7.1 support for React and Svelte docgen, set up by `...",
+      "description": "11.1.0 TypeScript 7.1, a faster sidebar, and a lighter dev server Storybook 11.1 contains dozens of fixes and improvements including: 🟦 TypeScript 7.1 support for React and Svelte docgen, set up by `init` and `upgrade` ⚡ Faster sidebar loading in large Storybooks 🪶 Lower memory use when the dev server and Vitest are idle 🅰️ Angular 22: Async story updates render again 🧩 Web Components:...",
+      "url": "https://github.com/storybookjs/storybook/releases/tag/v11.1.0",
+      "source": "Storybook Releases",
+      "category": "tooling",
+      "publishedAt": "2026-12-22T14:51:05.000Z",
+      "tags": [
+        "typescript",
+        "react",
+        "vitest",
+        "github",
+        "api",
+        "update",
+        "ai",
+        "release"
+      ],
+      "score": 68,
+      "priority": "MEDIUM",
+      "reason": [
+        "typescript",
+        "recent"
+      ]
+    },
+    {
+      "id": "kent-beck-b0c628cf4e9efb89",
+      "title": "Human Need: Significance",
+      "summary": "I once rode around the small town I was living in at the time with a contractor who kept pointing out, &#8220;We built that office.",
+      "description": "I once rode around the small town I was living in at the time with a contractor who kept pointing out, &#8220;We built that office.",
+      "url": "https://newsletter.kentbeck.com/p/human-need-significance",
+      "source": "Kent Beck",
+      "category": "engineering",
+      "publishedAt": "2026-12-22T14:22:28.000Z",
+      "tags": [],
+      "score": 63,
+      "priority": "MEDIUM",
+      "reason": [
+        "Kent Beck",
+        "recent"
+      ]
+    },
+    {
+      "id": "infoq-fdc595b877c1ac83",
+      "title": "Anthropic Scales Code Review with Outcome-Driven Policies, Cutting Reverts by Two-Thirds",
+      "summary": "Anthropic redesigned code review after pull request volume surged. It built Claude Approvals, a beta policy engine that routes changes to zero, one, or two human reviewers and runs daily audits of pro...",
+      "description": "Anthropic redesigned code review after pull request volume surged. It built Claude Approvals, a beta policy engine that routes changes to zero, one, or two human reviewers and runs daily audits of production outcomes. By November 2026, 96 per cent of changes needed one reviewer or fewer, reverts fell from 4.9 to 1.6 per 1000 merges, and approval waits shortened. By Olimpiu Pop",
+      "url": "https://www.infoq.com/news/2026/12/ai-code-review/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "source": "InfoQ",
+      "category": "ai",
+      "publishedAt": "2026-12-22T14:14:00.000Z",
+      "tags": [
+        "ai"
+      ],
+      "score": 73,
+      "priority": "HIGH",
+      "reason": [
+        "code review",
+        "recent"
+      ]
+    },
+    {
+      "id": "storybook-releases-1f2a8b23870c7674",
+      "title": "v11.1.0-alpha.5",
+      "summary": "11.1.0-alpha.5",
+      "description": "11.1.0-alpha.5",
+      "url": "https://github.com/storybookjs/storybook/releases/tag/v11.1.0-alpha.5",
+      "source": "Storybook Releases",
+      "category": "tooling",
+      "publishedAt": "2026-12-22T13:41:47.000Z",
+      "tags": [
+        "release"
+      ],
+      "score": 53,
+      "priority": "MEDIUM",
+      "reason": [
+        "recent"
+      ]
+    },
+    {
+      "id": "infoq-fec959ac8e785b9e",
+      "title": "Strands Evals Harness Optimization Improves Agent Success Rates While Reducing Token Usage",
+      "summary": "AWS released harness optimization for Strands Evals, a feature that automatically tunes agent harness settings and prompts to maximize a target objective subject to constraints. By applying the optimi...",
+      "description": "AWS released harness optimization for Strands Evals, a feature that automatically tunes agent harness settings and prompts to maximize a target objective subject to constraints. By applying the optimizer on a baseline agent, AWS showed it improved pass rate and token usage on τ²-bench telecom and other benchmarks. By Anthony Alford",
+      "url": "https://www.infoq.com/news/2026/12/strands-harness-optimizer/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "source": "InfoQ",
+      "category": "ai",
+      "publishedAt": "2026-12-22T13:00:00.000Z",
+      "tags": [
+        "feature",
+        "ai"
+      ],
+      "score": 118,
+      "priority": "CRITICAL",
+      "reason": [
+        "agent",
+        "release",
+        "evals",
+        "recent"
+      ]
+    },
+    {
+      "id": "storybook-releases-843ee54e7c38e5ce",
+      "title": "v11.1.0-alpha.4",
+      "summary": "11.1.0-alpha.4 Addon-Vitest: Shut down idle Vitest test runner process to free memory - #38366, thanks @kasperpeulen! Core: Don't prepend range modifiers to non-semver pnpm catalog upgrades - #38416, ...",
+      "description": "11.1.0-alpha.4 Addon-Vitest: Shut down idle Vitest test runner process to free memory - #38366, thanks @kasperpeulen! Core: Don't prepend range modifiers to non-semver pnpm catalog upgrades - #38416, thanks @gentil93!",
+      "url": "https://github.com/storybookjs/storybook/releases/tag/v11.1.0-alpha.4",
+      "source": "Storybook Releases",
+      "category": "tooling",
+      "publishedAt": "2026-12-22T12:58:49.000Z",
+      "tags": [
+        "vitest",
+        "github",
+        "release"
+      ],
+      "score": 53,
+      "priority": "MEDIUM",
+      "reason": [
+        "recent"
+      ]
+    },
+    {
+      "id": "openai-bcb138e2775990be",
+      "title": "An update on OpenAI’s approach to safety cases",
+      "summary": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
+      "description": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
+      "url": "https://openai.com/index/openai-safety-cases-update",
+      "source": "OpenAI",
+      "category": "engineering",
+      "publishedAt": "2026-12-22T12:00:00.000Z",
+      "tags": [
+        "update",
+        "ai"
+      ],
+      "score": 53,
+      "priority": "MEDIUM",
+      "reason": [
+        "recent"
+      ]
+    },
+    {
+      "id": "storybook-releases-384a6d7d0523ce7c",
+      "title": "v11.0.8",
+      "summary": "11.0.8 Docgen: Extract the components of a build in one call, and follow the tsconfig's customConditions - #38356, thanks @kasperpeulen! Community frameworks and custom presets that implement experime...",
+      "description": "11.0.8 Docgen: Extract the components of a build in one call, and follow the tsconfig's customConditions - #38356, thanks @kasperpeulen! Community frameworks and custom presets that implement experimental Docgen or Story Docs providers can find migration steps under Contract changes. TanStack: Remove Link and Navigation mock for router based-blockers - #38213, thanks @huang-julien!",
+      "url": "https://github.com/storybookjs/storybook/releases/tag/v11.0.8",
+      "source": "Storybook Releases",
+      "category": "tooling",
+      "publishedAt": "2026-12-22T10:34:50.000Z",
+      "tags": [
+        "github",
+        "ai",
+        "release"
+      ],
+      "score": 52,
+      "priority": "MEDIUM",
+      "reason": [
+        "recent"
+      ]
+    },
+    {
+      "id": "storybook-releases-739492c7dedd27e9",
+      "title": "v11.1.0-alpha.3",
+      "summary": "11.1.0-alpha.3 Addon Vitest: Remove story globals and props from the test run tool - #38320, thanks @kasperpeulen! All: Replace `semver` with `verkit` - #35802, thanks @gameroman! CLI: Treat TypeScrip...",
+      "description": "11.1.0-alpha.3 Addon Vitest: Remove story globals and props from the test run tool - #38320, thanks @kasperpeulen! All: Replace `semver` with `verkit` - #35802, thanks @gameroman! CLI: Treat TypeScript 7.1 as stable for React and Svelte docgen - #38376, thanks @JReinhold! CLI: Write main.mjs instead of main.js for JavaScript projects in init - #38318, thanks @JReinhold!",
+      "url": "https://github.com/storybookjs/storybook/releases/tag/v11.1.0-alpha.3",
+      "source": "Storybook Releases",
+      "category": "tooling",
+      "publishedAt": "2026-12-22T09:02:35.000Z",
+      "tags": [
+        "typescript",
+        "javascript",
+        "react",
+        "testing",
+        "vitest",
+        "github",
+        "api",
+        "ai",
+        "release"
+      ],
+      "score": 52,
+      "priority": "MEDIUM",
+      "reason": [
+        "recent"
+      ]
+    },
+    {
+      "id": "infoq-12c3d0250bb4e7d1",
+      "title": "Article: AI-Assisted Discovery of Legacy Systems: Recovering Business Context and System Structure in Apache OFBiz",
+      "summary": "Modernizing legacy systems starts with discovery - and AI agents can speed it up without replacing human judgment. This Apache OFBiz case study covers anchoring scope to business goals, having agents ...",
+      "description": "Modernizing legacy systems starts with discovery - and AI agents can speed it up without replacing human judgment. This Apache OFBiz case study covers anchoring scope to business goals, having agents write repeatable scanners instead of reading code directly, uncovering hidden ECA and shared-data coupling, and extracting a first capability safely through parallel runs and simple rollbacks.",
+      "url": "https://www.infoq.com/articles/ai-legacy-system-discovery-ofbiz/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "source": "InfoQ",
+      "category": "ai",
+      "publishedAt": "2026-12-22T09:00:00.000Z",
+      "tags": [
+        "ai"
+      ],
+      "score": 72,
+      "priority": "HIGH",
+      "reason": [
+        "agent",
+        "recent"
+      ]
+    },
+    {
+      "id": "infoq-d10eaaf74b610d21",
+      "title": "Inside Honeycomb's Move From Lambda Functions to Managed Instances",
+      "summary": "Honeycomb, the observability vendor, has published an account of moving the bulk of its query compute from AWS Lambda Functions to AWS Lambda Managed Instances, which runs Lambda execution environment...",
+      "description": "Honeycomb, the observability vendor, has published an account of moving the bulk of its query compute from AWS Lambda Functions to AWS Lambda Managed Instances, which runs Lambda execution environments on EC2 capacity chosen by the customer. The post, Outgrowing Lambda Functions, Not Lambda, was written by Liz Fong-Jones, Technical Fellow at Honeycomb. This reduced costs by up to 56%.",
+      "url": "https://www.infoq.com/news/2026/12/honeycomb-lambda-functions/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "source": "InfoQ",
+      "category": "engineering",
+      "publishedAt": "2026-12-22T09:00:00.000Z",
+      "tags": [],
+      "score": 72,
+      "priority": "HIGH",
+      "reason": [
+        "observability",
+        "recent"
+      ]
+    },
+    {
+      "id": "kent-beck-18be3c20524b33d7",
+      "title": "Genie Session Recap: Using Google’s Antigravity to Search for Beauty",
+      "summary": "About a month ago, I finished a full day of augmented development and realized I felt drained.",
+      "description": "About a month ago, I finished a full day of augmented development and realized I felt drained.",
+      "url": "https://newsletter.kentbeck.com/p/genie-session-recap-using-googles",
+      "source": "Kent Beck",
+      "category": "ai",
+      "publishedAt": "2026-12-22T02:47:32.000Z",
+      "tags": [
+        "ai"
+      ],
+      "score": 61,
+      "priority": "MEDIUM",
+      "reason": [
+        "Kent Beck",
+        "recent"
+      ]
+    },
+    {
+      "id": "openai-f0d10c2831494cc6",
+      "title": "Opening an OpenAI Office in Canada",
+      "summary": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.",
+      "description": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.",
+      "url": "https://openai.com/index/opening-an-openai-office-in-canada",
+      "source": "OpenAI",
+      "category": "ai",
+      "publishedAt": "2026-12-22T00:00:00.000Z",
+      "tags": [
+        "ai"
+      ],
+      "score": 51,
+      "priority": "MEDIUM",
+      "reason": [
+        "recent"
+      ]
+    },
     {
       "id": "simon-willison-c4be88a329f7690a",
       "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
@@ -18,11 +452,29 @@
         "ai",
         "llm"
       ],
-      "score": 74,
+      "score": 70,
       "priority": "HIGH",
       "reason": [
-        "release",
-        "recent"
+        "release"
+      ]
+    },
+    {
+      "id": "ministry-of-testing-1f364bdc3b18e131",
+      "title": "Best software testing conferences: how to choose (11 events compared)",
+      "summary": "Eleven software testing conferences compared by focus, format, price and who they suit, plus tips on making the case, budgeting and getting the most from them.",
+      "description": "Eleven software testing conferences compared by focus, format, price and who they suit, plus tips on making the case, budgeting and getting the most from them.",
+      "url": "https://www.ministryoftesting.com/insights/best-software-testing-conferences-how-to-choose-11-events-compared",
+      "source": "Ministry of Testing",
+      "category": "qa-practice",
+      "publishedAt": "2026-12-21T22:41:00.000Z",
+      "tags": [
+        "testing"
+      ],
+      "score": 80,
+      "priority": "HIGH",
+      "reason": [
+        "testing",
+        "Ministry of Testing"
       ]
     },
     {
@@ -37,12 +489,11 @@
       "tags": [
         "ai"
       ],
-      "score": 94,
+      "score": 90,
       "priority": "CRITICAL",
       "reason": [
         "agent",
-        "incident",
-        "recent"
+        "incident"
       ]
     },
     {
@@ -58,11 +509,10 @@
         "cypress",
         "rest"
       ],
-      "score": 64,
+      "score": 60,
       "priority": "MEDIUM",
       "reason": [
-        "Cypress",
-        "recent"
+        "Cypress"
       ]
     },
     {
@@ -77,11 +527,9 @@
       "tags": [
         "ai"
       ],
-      "score": 54,
+      "score": 50,
       "priority": "MEDIUM",
-      "reason": [
-        "recent"
-      ]
+      "reason": []
     },
     {
       "id": "martin-fowler-d8489b1ca6c31f74",
@@ -102,11 +550,10 @@
         "ai",
         "llm"
       ],
-      "score": 64,
+      "score": 60,
       "priority": "MEDIUM",
       "reason": [
-        "Martin Fowler",
-        "recent"
+        "Martin Fowler"
       ]
     },
     {
@@ -126,11 +573,10 @@
         "update",
         "ai"
       ],
-      "score": 63,
+      "score": 60,
       "priority": "MEDIUM",
       "reason": [
-        "Netflix",
-        "recent"
+        "Netflix"
       ]
     },
     {
@@ -148,11 +594,10 @@
         "feature",
         "ai"
       ],
-      "score": 73,
+      "score": 70,
       "priority": "HIGH",
       "reason": [
-        "release",
-        "recent"
+        "release"
       ]
     },
     {
@@ -168,11 +613,9 @@
         "github",
         "performance"
       ],
-      "score": 53,
+      "score": 50,
       "priority": "MEDIUM",
-      "reason": [
-        "recent"
-      ]
+      "reason": []
     },
     {
       "id": "github-blog-7b4968b29b556a7c",
@@ -187,11 +630,9 @@
         "github",
         "ai"
       ],
-      "score": 53,
+      "score": 50,
       "priority": "MEDIUM",
-      "reason": [
-        "recent"
-      ]
+      "reason": []
     },
     {
       "id": "infoq-591aea79eadaf62d",
@@ -206,12 +647,11 @@
         "vitest",
         "ai"
       ],
-      "score": 93,
+      "score": 90,
       "priority": "CRITICAL",
       "reason": [
         "agent",
-        "release",
-        "recent"
+        "release"
       ]
     },
     {
@@ -227,11 +667,10 @@
         "rest",
         "feature"
       ],
-      "score": 68,
+      "score": 65,
       "priority": "MEDIUM",
       "reason": [
-        "architecture",
-        "recent"
+        "architecture"
       ]
     },
     {
@@ -246,11 +685,9 @@
       "tags": [
         "ai"
       ],
-      "score": 53,
+      "score": 50,
       "priority": "MEDIUM",
-      "reason": [
-        "recent"
-      ]
+      "reason": []
     },
     {
       "id": "cloudflare-e1ac2f73eb91cd74",
@@ -264,11 +701,9 @@
       "tags": [
         "performance"
       ],
-      "score": 53,
+      "score": 50,
       "priority": "MEDIUM",
-      "reason": [
-        "recent"
-      ]
+      "reason": []
     },
     {
       "id": "infoq-88e715908a46af43",
@@ -282,11 +717,10 @@
       "tags": [
         "ai"
       ],
-      "score": 77,
+      "score": 75,
       "priority": "HIGH",
       "reason": [
-        "migration",
-        "recent"
+        "migration"
       ]
     },
     {
@@ -302,12 +736,11 @@
         "ai",
         "llm"
       ],
-      "score": 92,
+      "score": 90,
       "priority": "CRITICAL",
       "reason": [
         "agent",
-        "llm",
-        "recent"
+        "llm"
       ]
     },
     {
@@ -322,11 +755,10 @@
       "tags": [
         "ai"
       ],
-      "score": 72,
+      "score": 70,
       "priority": "HIGH",
       "reason": [
-        "agent",
-        "recent"
+        "agent"
       ]
     },
     {
@@ -339,11 +771,9 @@
       "category": "ai",
       "publishedAt": "2026-12-21T06:00:00.000Z",
       "tags": [],
-      "score": 51,
+      "score": 50,
       "priority": "MEDIUM",
-      "reason": [
-        "recent"
-      ]
+      "reason": []
     },
     {
       "id": "openai-7686e777aa8296aa",
@@ -357,11 +787,9 @@
       "tags": [
         "ai"
       ],
-      "score": 51,
+      "score": 50,
       "priority": "MEDIUM",
-      "reason": [
-        "recent"
-      ]
+      "reason": []
     },
     {
       "id": "openai-7bcfd617ed679f32",
@@ -8119,86 +8547,6 @@
       "score": 50,
       "priority": "MEDIUM",
       "reason": []
-    },
-    {
-      "id": "infoq-a53737ee646c4bb4",
-      "title": "QCon San Francisco 2026: The Harness Is the New Operating System",
-      "summary": "At QCon San Francisco 2026, Mad Labs founder and CEO Manju Rajashekhar opened the conference arguing that the harness around an AI model, rather than the model itself, decides what an agent can do and...",
-      "description": "At QCon San Francisco 2026, Mad Labs founder and CEO Manju Rajashekhar opened the conference arguing that the harness around an AI model, rather than the model itself, decides what an agent can do and how safely it does it. The keynote mapped the parts of a harness, including context, tools, state, permissions and feedback loops, onto jobs that operating systems already perform.",
-      "url": "https://www.infoq.com/news/2026/11/harness-new-operating-system/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "source": "InfoQ",
-      "category": "ai",
-      "publishedAt": "2026-11-22T22:44:00.000Z",
-      "tags": [
-        "ai"
-      ],
-      "score": 70,
-      "priority": "HIGH",
-      "reason": [
-        "agent"
-      ]
-    },
-    {
-      "id": "infoq-21e7e8937ef47ee1",
-      "title": "PostgreSQL 19 Released with Online Table Repacking and Query Planning Controls",
-      "summary": "The PostgreSQL Global Development Group released PostgreSQL 19, introducing changes to database maintenance, query planning, replication, and application development. The release focuses on reducing a...",
-      "description": "The PostgreSQL Global Development Group released PostgreSQL 19, introducing changes to database maintenance, query planning, replication, and application development. The release focuses on reducing administrative overhead and improving performance, with new tools for reorganizing tables without downtime and controlling query plans. By Robert Krzaczyński",
-      "url": "https://www.infoq.com/news/2026/11/postgresql-19-released/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "source": "InfoQ",
-      "category": "tooling",
-      "publishedAt": "2026-11-22T12:54:00.000Z",
-      "tags": [
-        "database",
-        "sql",
-        "performance",
-        "ai"
-      ],
-      "score": 70,
-      "priority": "HIGH",
-      "reason": [
-        "release"
-      ]
-    },
-    {
-      "id": "infoq-209df3f0230546d9",
-      "title": "Claude Code Has Been Leaking Secrets through its \"Don't Ask Again\" Feature",
-      "summary": "Agentic security firm Apiiro found that Claude Code has been exposing secrets in public repositories due to how it stores them in local file on developers' machines to implement \"Don't Ask Again\". The...",
-      "description": "Agentic security firm Apiiro found that Claude Code has been exposing secrets in public repositories due to how it stores them in local file on developers' machines to implement \"Don't Ask Again\". The company identified 1,122 secrets in claude/settings.local.json files and another 1,160 in git history, in the shared settings.json, and in agent chat transcripts stored in repos. By Sergio De Simone",
-      "url": "https://www.infoq.com/news/2026/11/claude-code-leaking-secrets/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "source": "InfoQ",
-      "category": "ai",
-      "publishedAt": "2026-11-22T11:00:00.000Z",
-      "tags": [
-        "api",
-        "security",
-        "feature",
-        "ai"
-      ],
-      "score": 110,
-      "priority": "CRITICAL",
-      "reason": [
-        "security",
-        "agent"
-      ]
-    },
-    {
-      "id": "infoq-f749cab6bd9bf2a4",
-      "title": "Google Announces Agent Compute Engine for Secure AI Agent Execution",
-      "summary": "Google recently announced Agent Compute Engine, a managed service that runs AI agents in isolated microVMs, with checkpointing capabilities to suspend and resume execution environments. The design kee...",
-      "description": "Google recently announced Agent Compute Engine, a managed service that runs AI agents in isolated microVMs, with checkpointing capabilities to suspend and resume execution environments. The design keeps credentials, API keys, and OAuth refresh tokens outside the agent sandbox, using an external Agent Gateway to authenticate requests and inject the required secrets. By Renato Losio",
-      "url": "https://www.infoq.com/news/2026/11/google-agent-compute-engine/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "source": "InfoQ",
-      "category": "ai",
-      "publishedAt": "2026-11-22T06:30:00.000Z",
-      "tags": [
-        "api",
-        "ai"
-      ],
-      "score": 70,
-      "priority": "HIGH",
-      "reason": [
-        "agent"
-      ]
     }
   ]
 }

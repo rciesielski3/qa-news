@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T01:57:08.821Z",
+  "generatedAt": "2026-12-23T00:01:45.808Z",
   "items": [
     {
       "id": "github-fb89575b05f0672d",
@@ -13,7 +13,7 @@
       "tags": [
         "test-automation"
       ],
-      "stars": 5180
+      "stars": 5232
     },
     {
       "id": "github-e21c8f834274070f",
@@ -27,7 +27,7 @@
       "tags": [
         "test-automation"
       ],
-      "stars": 291
+      "stars": 292
     },
     {
       "id": "github-5b11b065ae3bb2e7",
@@ -44,20 +44,6 @@
       "stars": 164
     },
     {
-      "id": "github-2388603d542f04fc",
-      "title": "hubastard/speedrun",
-      "summary": "Fastest cross-platform E2E Automation for Mobile & Web",
-      "description": "Fastest cross-platform E2E Automation for Mobile & Web",
-      "url": "https://github.com/hubastard/speedrun",
-      "source": "GitHub",
-      "category": "test-automation",
-      "publishedAt": "2026-10-24T17:05:57Z",
-      "tags": [
-        "test-automation"
-      ],
-      "stars": 128
-    },
-    {
       "id": "github-3f7cd8b5b9dc6155",
       "title": "DidroAI/sap-ui-mcp",
       "summary": "MCP server, CLI and SDK that let AI agents see and interact with SAP GUI, Web GUI and Fiori screens.",
@@ -69,7 +55,7 @@
       "tags": [
         "test-automation"
       ],
-      "stars": 104
+      "stars": 106
     },
     {
       "id": "github-48d333686134ab08",
@@ -83,7 +69,7 @@
       "tags": [
         "test-automation"
       ],
-      "stars": 94
+      "stars": 96
     },
     {
       "id": "github-068c4bcb386429ac",
@@ -125,7 +111,7 @@
       "tags": [
         "e2e-testing"
       ],
-      "stars": 232
+      "stars": 235
     },
     {
       "id": "github-6fd7da3b622ae73d",

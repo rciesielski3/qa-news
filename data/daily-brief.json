@@ -1,84 +1,25 @@
 {
-  "date": "2026-12-22",
-  "updatedAt": "2026-12-22T01:57:06.940Z",
+  "date": "2026-12-23",
+  "updatedAt": "2026-12-23T00:01:43.608Z",
   "sourcesScanned": 0,
   "storiesSelected": 10,
-  "lede": "Daily brief highlighting news and article topics",
+  "lede": "Daily brief highlighting release and news topics",
   "items": [
     {
-      "id": "simon-willison-c4be88a329f7690a",
-      "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
-      "summary": "Anthropic released two new models today, presumably their last releases before Christmas. Claude Sonnet 5.6 and Claude Opus 5.6 are priced the same as their predecessors but appear to be major upgrade...",
-      "description": "Anthropic released two new models today, presumably their last releases before Christmas. Claude Sonnet 5.6 and Claude Opus 5.6 are priced the same as their predecessors but appear to be major upgrades in terms of capabilities. They're accompanied by a 2x usage limit and a free reset for Anthropic subscribers to use during the holiday period.",
-      "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
-      "source": "Simon Willison",
-      "category": "ai",
-      "publishedAt": "2026-12-21T23:47:39.000Z",
+      "id": "storybook-releases-9fc1fd19c29367f7",
+      "title": "v11.2.0-alpha.1",
+      "summary": "11.2.0-alpha.1 Addon: Prevent Pseudo-State Prefix Matches - #38364, thanks @TataGabriel! Angular: Write preview-stats.json for a bare --stats-json flag - #38380, thanks @jnr-rodrigues! Builder-vite: F...",
+      "description": "11.2.0-alpha.1 Addon: Prevent Pseudo-State Prefix Matches - #38364, thanks @TataGabriel! Angular: Write preview-stats.json for a bare --stats-json flag - #38380, thanks @jnr-rodrigues! Builder-vite: Fix story imports when started from a lowercase Windows drive letter - #38065, thanks @mia03ther!",
+      "url": "https://github.com/storybookjs/storybook/releases/tag/v11.2.0-alpha.1",
+      "source": "Storybook Releases",
+      "category": "tooling",
+      "publishedAt": "2026-12-22T22:03:15.000Z",
       "tags": [
-        "javascript",
+        "react",
+        "vitest",
         "github",
-        "rest",
         "ai",
-        "llm"
-      ],
-      "score": 74,
-      "priority": "HIGH",
-      "reason": [
-        "release",
-        "recent"
-      ]
-    },
-    {
-      "id": "infoq-aa9d3607ff7ce37f",
-      "title": "groundcover Launches Investigations for On-Call Engineers and AI Agents",
-      "summary": "groundcover Investigations gives on-call engineers and AI agents a shared record of production incidents. A moderator checks agent conclusions against the evidence, while engineers can inspect finding...",
-      "description": "groundcover Investigations gives on-call engineers and AI agents a shared record of production incidents. A moderator checks agent conclusions against the evidence, while engineers can inspect findings and steer the investigation from Slack. By Mark Silvester",
-      "url": "https://www.infoq.com/news/2026/12/groundcover-investigations/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "source": "InfoQ",
-      "category": "ai",
-      "publishedAt": "2026-12-21T22:12:00.000Z",
-      "tags": [
-        "ai"
-      ],
-      "score": 94,
-      "priority": "CRITICAL",
-      "reason": [
-        "agent",
-        "incident",
-        "recent"
-      ]
-    },
-    {
-      "id": "cypress-48b694f56ba20c84",
-      "title": "Test Replay now shows native popovers and modal dialogs as your browser does",
-      "summary": "Test Replay now shows native popovers and modal dialogs open, layered in the right order, and above the rest of the page. Cypress Accessibility and UI Coverage see the same view, so your reports match...",
-      "description": "Test Replay now shows native popovers and modal dialogs open, layered in the right order, and above the rest of the page. Cypress Accessibility and UI Coverage see the same view, so your reports match what users saw.",
-      "url": "https://www.cypress.io/blog/test-replay-now-shows-native-popovers-and-modal-dialogs-as-your-browser-does/",
-      "source": "Cypress",
-      "category": "test-automation",
-      "publishedAt": "2026-12-21T22:11:24.000Z",
-      "tags": [
-        "cypress",
-        "rest"
-      ],
-      "score": 64,
-      "priority": "MEDIUM",
-      "reason": [
-        "Cypress",
-        "recent"
-      ]
-    },
-    {
-      "id": "developsense-be4f3d95106e3827",
-      "title": "“All Code Is a Liability.” No It Isn’t, Dammit.",
-      "summary": "For the last many years, certain pundits have been claiming falsely that all code is a liability, not an asset. Most alarmingly, as I&#8217;ve just noticed, Cory Doctorow, a man I deeply respect and a...",
-      "description": "For the last many years, certain pundits have been claiming falsely that all code is a liability, not an asset. Most alarmingly, as I&#8217;ve just noticed, Cory Doctorow, a man I deeply respect and admire, made the same argument in January 2026. I love pretty much everything about this essay except the false claim. If you&#8217;re doing something with it, code is an asset.",
-      "url": "https://developsense.com/blog/2026/12/all-code-is-a-liability-no-it-isnt-dammit",
-      "source": "DevelopSense",
-      "category": "ai",
-      "publishedAt": "2026-12-21T20:45:26.000Z",
-      "tags": [
-        "ai"
+        "release"
       ],
       "score": 54,
       "priority": "MEDIUM",
@@ -87,133 +28,180 @@
       ]
     },
     {
-      "id": "martin-fowler-d8489b1ca6c31f74",
-      "title": "Fragments: December 21",
-      "summary": "Here’s a second batch of notes from the Thoughtworks Future of Software Development Retreat in Rishikesh. In one conversation about AI my interlocutor observed that the limit on how fast you can make ...",
-      "description": "Here’s a second batch of notes from the Thoughtworks Future of Software Development Retreat in Rishikesh. In one conversation about AI my interlocutor observed that the limit on how fast you can make a car go is its brakes. That brought to mind a rare thing for me - a sporting analogy. In the 60’s and 70’s Formula 1 cars had powerful engines, but the safety measures didn’t keep up.",
-      "url": "https://martinfowler.com/fragments/2026-12-21.html",
-      "source": "Martin Fowler",
-      "category": "qa-practice",
-      "publishedAt": "2026-12-21T20:38:00.000Z",
-      "tags": [
-        "react",
-        "testing",
-        "api",
-        "rest",
-        "feature",
-        "bug",
-        "ai",
-        "llm"
-      ],
-      "score": 64,
-      "priority": "MEDIUM",
-      "reason": [
-        "Martin Fowler",
-        "recent"
-      ]
-    },
-    {
-      "id": "netflix-techblog-544996e1773809cf",
-      "title": "Building a Real-Time Ads Entity Graph",
-      "summary": "By: Gerard Taylor, George Pesmazoglou, Alejandro Quesada and Nathaniel NavarroEverything in Netflix Ads today hangs off a chain of ~100M relationships between 245 entity types and ~65M entity instance...",
-      "description": "By: Gerard Taylor, George Pesmazoglou, Alejandro Quesada and Nathaniel NavarroEverything in Netflix Ads today hangs off a chain of ~100M relationships between 245 entity types and ~65M entity instances.",
-      "url": "https://netflixtechblog.com/building-a-real-time-ads-entity-graph-68e747e53371?source=rss----2615bd06b42e---4",
-      "source": "Netflix TechBlog",
-      "category": "tooling",
-      "publishedAt": "2026-12-21T18:20:37.000Z",
-      "tags": [
-        "github",
-        "api",
-        "rest",
-        "graphql",
-        "update",
-        "ai"
-      ],
-      "score": 63,
-      "priority": "MEDIUM",
-      "reason": [
-        "Netflix",
-        "recent"
-      ]
-    },
-    {
-      "id": "infoq-5801496edec1b5c7",
-      "title": "Java News Roundup: Oracle CSPUs, jitNN, JNoSQL, Grails, LangChain4j CDI, Eclipse Conatia",
-      "summary": "This week's Java roundup for December 14th, 2026, features news highlighting: the December 2026 edition of Oracle CSPUs; introducing jitNN, Eclipse Conatia and Grails Micronaut; point releases of Lang...",
-      "description": "This week's Java roundup for December 14th, 2026, features news highlighting: the December 2026 edition of Oracle CSPUs; introducing jitNN, Eclipse Conatia and Grails Micronaut; point releases of LangChain4j CDI, Apache Grails, JNoSQL and Eclipse Store/Serializer; the second milestone release of JNoSQL 2.0; and the second release candidate of Hibernate Reactive 5.1. By Michael Redlich",
-      "url": "https://www.infoq.com/news/2026/12/java-news-roundup-dec14-2026/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "source": "InfoQ",
+      "id": "cloudflare-e12c09c1f45ab133",
+      "title": "Introducing Autonomous WAF: The attack is in the pattern",
+      "summary": "AI agents probe applications with requests that look harmless one at a time. Autonomous WAF watches how a zone's traffic behaves over minutes, spots attack campaigns and anomalies, and recommends a ru...",
+      "description": "AI agents probe applications with requests that look harmless one at a time. Autonomous WAF watches how a zone's traffic behaves over minutes, spots attack campaigns and anomalies, and recommends a rule to stop them. It’s available in closed beta and will be an optional feature of Cloudflare WAF.",
+      "url": "https://blog.cloudflare.com/autonomous-waf/",
+      "source": "Cloudflare",
       "category": "ai",
-      "publishedAt": "2026-12-21T18:20:00.000Z",
+      "publishedAt": "2026-12-22T20:50:57.000Z",
       "tags": [
-        "react",
-        "sql",
         "feature",
         "ai"
       ],
-      "score": 73,
+      "score": 74,
       "priority": "HIGH",
       "reason": [
-        "release",
+        "agent",
         "recent"
       ]
     },
     {
-      "id": "github-blog-48857fa8de9b8c02",
-      "title": "Highlights from Git 2.98",
-      "summary": "Git 2.98 speeds up pushes into large repositories and improves performance for repositories sharing objects through alternates, while the project prepares for Git 3.0. The post Highlights from Git 2.9...",
-      "description": "Git 2.98 speeds up pushes into large repositories and improves performance for repositories sharing objects through alternates, while the project prepares for Git 3.0. The post Highlights from Git 2.98 appeared first on The GitHub Blog.",
-      "url": "https://blog.github.com/open-source/git/highlights-from-git-2-98/",
-      "source": "GitHub Blog",
-      "category": "tooling",
-      "publishedAt": "2026-12-21T17:30:16.000Z",
+      "id": "openai-485b3725f878d0a2",
+      "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+      "summary": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
+      "description": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
+      "url": "https://openai.com/index/chatgpt-financial-services-updates",
+      "source": "OpenAI",
+      "category": "ai",
+      "publishedAt": "2026-12-22T19:00:00.000Z",
+      "tags": [],
+      "score": 54,
+      "priority": "MEDIUM",
+      "reason": [
+        "recent"
+      ]
+    },
+    {
+      "id": "cloudflare-e758e34902196725",
+      "title": "How we built UDP flood protection for Cloudflare Realtime",
+      "summary": "Cloudflare Realtime powers global, high-performance real-time products. After a traffic burst caused an incident in 2025, we built our own anti-DoS protection using eBPF socket filters at the edge.",
+      "description": "Cloudflare Realtime powers global, high-performance real-time products. After a traffic burst caused an incident in 2025, we built our own anti-DoS protection using eBPF socket filters at the edge.",
+      "url": "https://blog.cloudflare.com/dos-protection-stun-turn/",
+      "source": "Cloudflare",
+      "category": "engineering",
+      "publishedAt": "2026-12-22T18:28:16.000Z",
       "tags": [
-        "github",
         "performance"
       ],
-      "score": 53,
-      "priority": "MEDIUM",
+      "score": 74,
+      "priority": "HIGH",
       "reason": [
+        "incident",
         "recent"
       ]
     },
     {
-      "id": "github-blog-7b4968b29b556a7c",
-      "title": "These are the Copilot skills GitHub employees use every day",
-      "summary": "Five GitHub employees share how they work, what they automate, and how you can build a skill of your own. The post These are the Copilot skills GitHub employees use every day appeared first on The Git...",
-      "description": "Five GitHub employees share how they work, what they automate, and how you can build a skill of your own. The post These are the Copilot skills GitHub employees use every day appeared first on The GitHub Blog.",
-      "url": "https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day/",
-      "source": "GitHub Blog",
+      "id": "cloudflare-4d01301b1d80e278",
+      "title": "Lessons from the front lines: Defending against AI-powered cyber attacks",
+      "summary": "Incident response calls have jumped 3,000% since December 1 as attackers deploy agentic frameworks against non-production sites, APIs, and stolen tokens. Here is how those attacks unfold and how to bl...",
+      "description": "Incident response calls have jumped 3,000% since December 1 as attackers deploy agentic frameworks against non-production sites, APIs, and stolen tokens. Here is how those attacks unfold and how to block them.",
+      "url": "https://blog.cloudflare.com/defending-against-ai-powered-cyber-attacks/",
+      "source": "Cloudflare",
       "category": "tooling",
-      "publishedAt": "2026-12-21T16:00:00.000Z",
+      "publishedAt": "2026-12-22T17:10:18.000Z",
       "tags": [
-        "github",
-        "ai"
-      ],
-      "score": 53,
-      "priority": "MEDIUM",
-      "reason": [
-        "recent"
-      ]
-    },
-    {
-      "id": "infoq-591aea79eadaf62d",
-      "title": "Storybook Releases Version 11 with Agent Skills, CSF 4 Factories and a Headless CLI",
-      "summary": "Chromatic has released Storybook 11, which adds support for AI coding agents. It includes four agent skills, a headless CLI, stable CSF 4 type-safe stories, and improved docgen across major frameworks...",
-      "description": "Chromatic has released Storybook 11, which adds support for AI coding agents. It includes four agent skills, a headless CLI, stable CSF 4 type-safe stories, and improved docgen across major frameworks. A vendor benchmark reported faster tasks and fewer tokens, but results may not generalize. Upgrading requires replacing @storybook/test-runner with the Vitest addon. By Daniel Curtis",
-      "url": "https://www.infoq.com/news/2026/12/storybook-11-agent-skills/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "source": "InfoQ",
-      "category": "ai",
-      "publishedAt": "2026-12-21T15:39:00.000Z",
-      "tags": [
-        "vitest",
+        "api",
         "ai"
       ],
       "score": 93,
       "priority": "CRITICAL",
       "reason": [
         "agent",
-        "release",
+        "incident",
+        "recent"
+      ]
+    },
+    {
+      "id": "test-guild-dfb8334dc15b12e2",
+      "title": "Robot Framework Tests, Reuse Them for Performance Testing with Dave Amies",
+      "summary": "About This Episode Yes, if your functional tests are written in Robot Framework, you can reuse them for performance testing [&hellip;]",
+      "description": "About This Episode Yes, if your functional tests are written in Robot Framework, you can reuse them for performance testing [&hellip;]",
+      "url": "https://testguild.com/podcast/a617-dave/",
+      "source": "Test Guild",
+      "category": "qa-practice",
+      "publishedAt": "2026-12-22T16:01:57.000Z",
+      "tags": [
+        "testing",
+        "performance"
+      ],
+      "score": 108,
+      "priority": "CRITICAL",
+      "reason": [
+        "testing",
+        "performance testing",
+        "recent"
+      ]
+    },
+    {
+      "id": "github-blog-c0c57f6011b7b19b",
+      "title": "What if your data analytics agent can learn in between requests?",
+      "summary": "This is a first step toward a self-improving analytics agent. The post What if your data analytics agent can learn in between requests? appeared first on The GitHub Blog.",
+      "description": "This is a first step toward a self-improving analytics agent. The post What if your data analytics agent can learn in between requests? appeared first on The GitHub Blog.",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/",
+      "source": "GitHub Blog",
+      "category": "ai",
+      "publishedAt": "2026-12-22T16:00:00.000Z",
+      "tags": [
+        "github",
+        "ai"
+      ],
+      "score": 73,
+      "priority": "HIGH",
+      "reason": [
+        "agent",
+        "recent"
+      ]
+    },
+    {
+      "id": "pragmatic-engineer-7e60241a8b0de5f7",
+      "title": "The Pragmatic Engineer essay challenge: category winners and essays worth reading (Part 2)",
+      "summary": "Building software factories, organizational change from the inside, & reflections from veteran software engineers &#8211; plus links to 36 more essays by hands-on software professionals",
+      "description": "Building software factories, organizational change from the inside, & reflections from veteran software engineers &#8211; plus links to 36 more essays by hands-on software professionals",
+      "url": "https://newsletter.pragmaticengineer.com/p/essay-challenge-part-2",
+      "source": "Pragmatic Engineer",
+      "category": "engineering",
+      "publishedAt": "2026-12-22T15:35:03.000Z",
+      "tags": [],
+      "score": 63,
+      "priority": "MEDIUM",
+      "reason": [
+        "Pragmatic Engineer",
+        "recent"
+      ]
+    },
+    {
+      "id": "storybook-releases-a20eb30935dc2434",
+      "title": "v11.2.0-alpha.0",
+      "summary": "11.2.0-alpha.0",
+      "description": "11.2.0-alpha.0",
+      "url": "https://github.com/storybookjs/storybook/releases/tag/v11.2.0-alpha.0",
+      "source": "Storybook Releases",
+      "category": "tooling",
+      "publishedAt": "2026-12-22T15:10:04.000Z",
+      "tags": [
+        "release"
+      ],
+      "score": 53,
+      "priority": "MEDIUM",
+      "reason": [
+        "recent"
+      ]
+    },
+    {
+      "id": "storybook-releases-088dfa47b097ca95",
+      "title": "v11.1.0",
+      "summary": "11.1.0 TypeScript 7.1, a faster sidebar, and a lighter dev server Storybook 11.1 contains dozens of fixes and improvements including: 🟦 TypeScript 7.1 support for React and Svelte docgen, set up by `...",
+      "description": "11.1.0 TypeScript 7.1, a faster sidebar, and a lighter dev server Storybook 11.1 contains dozens of fixes and improvements including: 🟦 TypeScript 7.1 support for React and Svelte docgen, set up by `init` and `upgrade` ⚡ Faster sidebar loading in large Storybooks 🪶 Lower memory use when the dev server and Vitest are idle 🅰️ Angular 22: Async story updates render again 🧩 Web Components:...",
+      "url": "https://github.com/storybookjs/storybook/releases/tag/v11.1.0",
+      "source": "Storybook Releases",
+      "category": "tooling",
+      "publishedAt": "2026-12-22T14:51:05.000Z",
+      "tags": [
+        "typescript",
+        "react",
+        "vitest",
+        "github",
+        "api",
+        "update",
+        "ai",
+        "release"
+      ],
+      "score": 68,
+      "priority": "MEDIUM",
+      "reason": [
+        "typescript",
         "recent"
       ]
     }
