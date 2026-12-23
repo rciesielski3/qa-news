@@ -1,40 +1,37 @@
 {
   "date": "2026-12-23",
-  "updatedAt": "2026-12-23T00:01:43.608Z",
+  "updatedAt": "2026-12-23T23:55:00.248Z",
   "articles": [
     {
-      "id": "storybook-releases-9fc1fd19c29367f7",
-      "title": "v11.2.0-alpha.1",
-      "summary": "11.2.0-alpha.1 Addon: Prevent Pseudo-State Prefix Matches - #38364, thanks @TataGabriel! Angular: Write preview-stats.json for a bare --stats-json flag - #38380, thanks @jnr-rodrigues! Builder-vite: F...",
-      "description": "11.2.0-alpha.1 Addon: Prevent Pseudo-State Prefix Matches - #38364, thanks @TataGabriel! Angular: Write preview-stats.json for a bare --stats-json flag - #38380, thanks @jnr-rodrigues! Builder-vite: Fix story imports when started from a lowercase Windows drive letter - #38065, thanks @mia03ther!",
-      "url": "https://github.com/storybookjs/storybook/releases/tag/v11.2.0-alpha.1",
-      "source": "Storybook Releases",
+      "id": "infoq-be1a97a18338a087",
+      "title": "QCon AI NY 2026: From One Agent to a Software Factory: Scaling AI Coding Agents Across Your Org",
+      "summary": "Databricks engineers described a software factory in which a lead agent coordinates role-based coding agents through a shared ticket board. They reported about 30% average cost savings from smart rout...",
+      "description": "Databricks engineers described a software factory in which a lead agent coordinates role-based coding agents through a shared ticket board. They reported about 30% average cost savings from smart routing and named codebase readiness as the main bottleneck. By Mark Silvester",
+      "url": "https://www.infoq.com/news/2026/12/databricks-software-factory/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "source": "InfoQ",
+      "category": "ai",
+      "publishedAt": "2026-12-23T22:00:00.000Z",
+      "tags": [
+        "ai"
+      ],
+      "score": 74,
+      "priority": "HIGH",
+      "reason": [
+        "agent",
+        "recent"
+      ]
+    },
+    {
+      "id": "infoq-5673c356efc65a53",
+      "title": "Exact: an AI-Native Language and Framework to Build Native Cross-Platform Apps",
+      "summary": "Created by the team behind the popular Expo framework for React, Exact is an \"agent native\", Rust-based framework for building cross-platform apps for iOS, Android, Linux, web, macOS, and other platfo...",
+      "description": "Created by the team behind the popular Expo framework for React, Exact is an \"agent native\", Rust-based framework for building cross-platform apps for iOS, Android, Linux, web, macOS, and other platforms from a single source. By Sergio De Simone",
+      "url": "https://www.infoq.com/news/2026/12/exact-cross-platform-apps/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "source": "InfoQ",
       "category": "tooling",
-      "publishedAt": "2026-12-22T22:03:15.000Z",
+      "publishedAt": "2026-12-23T21:00:00.000Z",
       "tags": [
         "react",
-        "vitest",
-        "github",
-        "ai",
-        "release"
-      ],
-      "score": 54,
-      "priority": "MEDIUM",
-      "reason": [
-        "recent"
-      ]
-    },
-    {
-      "id": "cloudflare-e12c09c1f45ab133",
-      "title": "Introducing Autonomous WAF: The attack is in the pattern",
-      "summary": "AI agents probe applications with requests that look harmless one at a time. Autonomous WAF watches how a zone's traffic behaves over minutes, spots attack campaigns and anomalies, and recommends a ru...",
-      "description": "AI agents probe applications with requests that look harmless one at a time. Autonomous WAF watches how a zone's traffic behaves over minutes, spots attack campaigns and anomalies, and recommends a rule to stop them. It’s available in closed beta and will be an optional feature of Cloudflare WAF.",
-      "url": "https://blog.cloudflare.com/autonomous-waf/",
-      "source": "Cloudflare",
-      "category": "ai",
-      "publishedAt": "2026-12-22T20:50:57.000Z",
-      "tags": [
-        "feature",
         "ai"
       ],
       "score": 74,
@@ -45,111 +42,53 @@
       ]
     },
     {
-      "id": "openai-485b3725f878d0a2",
-      "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
-      "summary": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
-      "description": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
-      "url": "https://openai.com/index/chatgpt-financial-services-updates",
-      "source": "OpenAI",
+      "id": "ministry-of-testing-412199c754f91646",
+      "title": "No extra hot water available for my tea?",
+      "summary": "Spotted this when ordering tea at a cafe machine recently. Interesting that they seemed to be sold out of extra hot water!",
+      "description": "Spotted this when ordering tea at a cafe machine recently. Interesting that they seemed to be sold out of extra hot water!",
+      "url": "https://www.ministryoftesting.com/moments/no-extra-hot-water-available-for-my-tea",
+      "source": "Ministry of Testing",
       "category": "ai",
-      "publishedAt": "2026-12-22T19:00:00.000Z",
-      "tags": [],
-      "score": 54,
-      "priority": "MEDIUM",
-      "reason": [
-        "recent"
-      ]
-    },
-    {
-      "id": "cloudflare-e758e34902196725",
-      "title": "How we built UDP flood protection for Cloudflare Realtime",
-      "summary": "Cloudflare Realtime powers global, high-performance real-time products. After a traffic burst caused an incident in 2025, we built our own anti-DoS protection using eBPF socket filters at the edge.",
-      "description": "Cloudflare Realtime powers global, high-performance real-time products. After a traffic burst caused an incident in 2025, we built our own anti-DoS protection using eBPF socket filters at the edge.",
-      "url": "https://blog.cloudflare.com/dos-protection-stun-turn/",
-      "source": "Cloudflare",
-      "category": "engineering",
-      "publishedAt": "2026-12-22T18:28:16.000Z",
+      "publishedAt": "2026-12-23T20:44:50.000Z",
       "tags": [
-        "performance"
-      ],
-      "score": 74,
-      "priority": "HIGH",
-      "reason": [
-        "incident",
-        "recent"
-      ]
-    },
-    {
-      "id": "cloudflare-4d01301b1d80e278",
-      "title": "Lessons from the front lines: Defending against AI-powered cyber attacks",
-      "summary": "Incident response calls have jumped 3,000% since December 1 as attackers deploy agentic frameworks against non-production sites, APIs, and stolen tokens. Here is how those attacks unfold and how to bl...",
-      "description": "Incident response calls have jumped 3,000% since December 1 as attackers deploy agentic frameworks against non-production sites, APIs, and stolen tokens. Here is how those attacks unfold and how to block them.",
-      "url": "https://blog.cloudflare.com/defending-against-ai-powered-cyber-attacks/",
-      "source": "Cloudflare",
-      "category": "tooling",
-      "publishedAt": "2026-12-22T17:10:18.000Z",
-      "tags": [
-        "api",
+        "rest",
         "ai"
       ],
-      "score": 93,
-      "priority": "CRITICAL",
+      "score": 59,
+      "priority": "MEDIUM",
       "reason": [
-        "agent",
-        "incident",
+        "Ministry of Testing",
         "recent"
       ]
     },
     {
-      "id": "test-guild-dfb8334dc15b12e2",
-      "title": "Robot Framework Tests, Reuse Them for Performance Testing with Dave Amies",
-      "summary": "About This Episode Yes, if your functional tests are written in Robot Framework, you can reuse them for performance testing [&hellip;]",
-      "description": "About This Episode Yes, if your functional tests are written in Robot Framework, you can reuse them for performance testing [&hellip;]",
-      "url": "https://testguild.com/podcast/a617-dave/",
-      "source": "Test Guild",
+      "id": "cloudflare-4c94ebec3870de97",
+      "title": "Beyond prefill-decode: scaling open-weight multimodal LLMs with TEPD disaggregation",
+      "summary": "Standard prefill-decode disaggregation falls short for serving multimodal LLMs at scale. Here’s how we disaggregated the tokenizer and vision encoder to enable more efficient routing and greater throu...",
+      "description": "Standard prefill-decode disaggregation falls short for serving multimodal LLMs at scale. Here’s how we disaggregated the tokenizer and vision encoder to enable more efficient routing and greater throughput.",
+      "url": "https://blog.cloudflare.com/tepd-disaggregation/",
+      "source": "Cloudflare",
       "category": "qa-practice",
-      "publishedAt": "2026-12-22T16:01:57.000Z",
+      "publishedAt": "2026-12-23T20:11:04.000Z",
       "tags": [
-        "testing",
-        "performance"
+        "llm"
       ],
-      "score": 108,
-      "priority": "CRITICAL",
-      "reason": [
-        "testing",
-        "performance testing",
-        "recent"
-      ]
-    },
-    {
-      "id": "github-blog-c0c57f6011b7b19b",
-      "title": "What if your data analytics agent can learn in between requests?",
-      "summary": "This is a first step toward a self-improving analytics agent. The post What if your data analytics agent can learn in between requests? appeared first on The GitHub Blog.",
-      "description": "This is a first step toward a self-improving analytics agent. The post What if your data analytics agent can learn in between requests? appeared first on The GitHub Blog.",
-      "url": "https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/",
-      "source": "GitHub Blog",
-      "category": "ai",
-      "publishedAt": "2026-12-22T16:00:00.000Z",
-      "tags": [
-        "github",
-        "ai"
-      ],
-      "score": 73,
+      "score": 74,
       "priority": "HIGH",
       "reason": [
-        "agent",
+        "llm",
         "recent"
       ]
     },
     {
-      "id": "pragmatic-engineer-7e60241a8b0de5f7",
-      "title": "The Pragmatic Engineer essay challenge: category winners and essays worth reading (Part 2)",
-      "summary": "Building software factories, organizational change from the inside, & reflections from veteran software engineers &#8211; plus links to 36 more essays by hands-on software professionals",
-      "description": "Building software factories, organizational change from the inside, & reflections from veteran software engineers &#8211; plus links to 36 more essays by hands-on software professionals",
-      "url": "https://newsletter.pragmaticengineer.com/p/essay-challenge-part-2",
+      "id": "pragmatic-engineer-b153d72044275f4c",
+      "title": "The Pragmatic Engineer in 2026",
+      "summary": "This year&#8217;s most popular articles and podcast episodes &#8211; plus some personal favorites. Also, reflections on 12 months in which A LOT changed in tech",
+      "description": "This year&#8217;s most popular articles and podcast episodes &#8211; plus some personal favorites. Also, reflections on 12 months in which A LOT changed in tech",
+      "url": "https://newsletter.pragmaticengineer.com/p/the-pragmatic-engineer-in-2026",
       "source": "Pragmatic Engineer",
       "category": "engineering",
-      "publishedAt": "2026-12-22T15:35:03.000Z",
+      "publishedAt": "2026-12-23T13:02:41.000Z",
       "tags": [],
       "score": 63,
       "priority": "MEDIUM",
@@ -159,16 +98,17 @@
       ]
     },
     {
-      "id": "storybook-releases-a20eb30935dc2434",
-      "title": "v11.2.0-alpha.0",
-      "summary": "11.2.0-alpha.0",
-      "description": "11.2.0-alpha.0",
-      "url": "https://github.com/storybookjs/storybook/releases/tag/v11.2.0-alpha.0",
-      "source": "Storybook Releases",
-      "category": "tooling",
-      "publishedAt": "2026-12-22T15:10:04.000Z",
+      "id": "infoq-10a03a16627db160",
+      "title": "Anthropic Shifts Claude Code Best Practices From Prompt Tuning to Automated Harness Controls",
+      "summary": "Anthropic's updated Claude Code guidance moves from detailed prompt writing to automated configuration, permission classification, and verification. Auto mode is now the default and uses a classifier ...",
+      "description": "Anthropic's updated Claude Code guidance moves from detailed prompt writing to automated configuration, permission classification, and verification. Auto mode is now the default and uses a classifier to block risky commands. It blocked 89 percent of planted dangerous commands in a study, but it is probabilistic. Deterministic deny rules, hooks, and CI checks are still advised. By Olimpiu Pop",
+      "url": "https://www.infoq.com/news/2026/12/claude-code-playbook/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "source": "InfoQ",
+      "category": "ai",
+      "publishedAt": "2026-12-23T12:12:00.000Z",
       "tags": [
-        "release"
+        "update",
+        "ai"
       ],
       "score": 53,
       "priority": "MEDIUM",
@@ -177,28 +117,90 @@
       ]
     },
     {
-      "id": "storybook-releases-088dfa47b097ca95",
-      "title": "v11.1.0",
-      "summary": "11.1.0 TypeScript 7.1, a faster sidebar, and a lighter dev server Storybook 11.1 contains dozens of fixes and improvements including: 🟦 TypeScript 7.1 support for React and Svelte docgen, set up by `...",
-      "description": "11.1.0 TypeScript 7.1, a faster sidebar, and a lighter dev server Storybook 11.1 contains dozens of fixes and improvements including: 🟦 TypeScript 7.1 support for React and Svelte docgen, set up by `init` and `upgrade` ⚡ Faster sidebar loading in large Storybooks 🪶 Lower memory use when the dev server and Vitest are idle 🅰️ Angular 22: Async story updates render again 🧩 Web Components:...",
-      "url": "https://github.com/storybookjs/storybook/releases/tag/v11.1.0",
-      "source": "Storybook Releases",
-      "category": "tooling",
-      "publishedAt": "2026-12-22T14:51:05.000Z",
+      "id": "ministry-of-testing-79b93ae2c9065f7f",
+      "title": "My next webinar: Harness Engineering For Testers",
+      "summary": "Registration link:Harness engineering for testers: Connecting an AI agent to real testing tools, Thu, 14 Jan. 2027 at 15:00, Europe/Berlin | ShiftSync Community",
+      "description": "Registration link:Harness engineering for testers: Connecting an AI agent to real testing tools, Thu, 14 Jan. 2027 at 15:00, Europe/Berlin | ShiftSync Community",
+      "url": "https://www.ministryoftesting.com/moments/my-next-webinar-harness-engineering-for-testers",
+      "source": "Ministry of Testing",
+      "category": "qa-practice",
+      "publishedAt": "2026-12-23T11:55:13.000Z",
       "tags": [
-        "typescript",
-        "react",
-        "vitest",
-        "github",
-        "api",
-        "update",
-        "ai",
-        "release"
+        "testing",
+        "ai"
       ],
-      "score": 68,
-      "priority": "MEDIUM",
+      "score": 128,
+      "priority": "CRITICAL",
       "reason": [
-        "typescript",
+        "testing tools",
+        "testing",
+        "agent",
+        "Ministry of Testing",
+        "recent"
+      ]
+    },
+    {
+      "id": "infoq-6136955b6fc9edd4",
+      "title": "Article: Your Evals Are Lying to You: Debugging LLM-as-Judge and RAG Evaluations Before Wrong Answers Ship",
+      "summary": "As software development teams start to leverage AI software factories, how fast code gets written stops being the problem. The problem is whether anybody can tell that the code is right. In this artic...",
+      "description": "As software development teams start to leverage AI software factories, how fast code gets written stops being the problem. The problem is whether anybody can tell that the code is right. In this article, author Tejas Kumar discusses the failures an LLM judge can hide, the experiments that expose them, and the application changes needed to turn those findings into reliable release checks.",
+      "url": "https://www.infoq.com/articles/your-evals-are-lying-to-you-debugging-llm-as-judge-and-rag/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "source": "InfoQ",
+      "category": "ai",
+      "publishedAt": "2026-12-23T09:00:00.000Z",
+      "tags": [
+        "bug",
+        "ai",
+        "llm"
+      ],
+      "score": 97,
+      "priority": "CRITICAL",
+      "reason": [
+        "evals",
+        "llm",
+        "recent"
+      ]
+    },
+    {
+      "id": "infoq-d34fedf37621ed50",
+      "title": "HashiCorp Suspends HCP Terraform After CI Credential Theft",
+      "summary": "Compromised HashiCorp automation accounts were used to run credential-stealing code, exposing release-signing keys, cloud credentials and other secrets used to build and distribute Terraform, Vault, P...",
+      "description": "Compromised HashiCorp automation accounts were used to run credential-stealing code, exposing release-signing keys, cloud credentials and other secrets used to build and distribute Terraform, Vault, Packer and Consul. HashiCorp has restricted releases, rotated credentials and, following a separate security incident affecting HCP Terraform, suspended its hosted service for an extended period.",
+      "url": "https://www.infoq.com/news/2026/12/hashicorp-ci-credential-theft/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "source": "InfoQ",
+      "category": "tooling",
+      "publishedAt": "2026-12-23T09:00:00.000Z",
+      "tags": [
+        "automation",
+        "rest",
+        "security"
+      ],
+      "score": 97,
+      "priority": "CRITICAL",
+      "reason": [
+        "automation",
+        "release",
+        "recent"
+      ]
+    },
+    {
+      "id": "infoq-24b135925a2a4df3",
+      "title": "Node.js 27 Alpha: First Release Under New Annual Cadence with V8 15.6 and New ECMAScript Features",
+      "summary": "Node.js 27.0.0-alpha.0.0.0 is the first Alpha under a new annual release cadence. It updates V8 to 15.6, enables new ECMAScript iterator features, upgrades OpenSSL to 4.1.0, and changes serialization ...",
+      "description": "Node.js 27.0.0-alpha.0.0.0 is the first Alpha under a new annual release cadence. It updates V8 to 15.6, enables new ECMAScript iterator features, upgrades OpenSSL to 4.1.0, and changes serialization formats and memory defaults. Breaking changes may still occur. Alpha builds are not for production; Node.js recommends LTS releases, with Node.js 27 LTS planned for October 2027. By Daniel Curtis",
+      "url": "https://www.infoq.com/news/2026/12/node-27-alpha/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "source": "InfoQ",
+      "category": "tooling",
+      "publishedAt": "2026-12-23T07:21:00.000Z",
+      "tags": [
+        "node.js",
+        "update",
+        "feature"
+      ],
+      "score": 72,
+      "priority": "HIGH",
+      "reason": [
+        "release",
         "recent"
       ]
     }
