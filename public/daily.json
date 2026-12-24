@@ -1,7 +1,147 @@
 {
-  "date": "2026-12-23",
-  "updatedAt": "2026-12-23T23:55:00.248Z",
+  "date": "2026-12-24",
+  "updatedAt": "2026-12-24T23:51:30.629Z",
   "articles": [
+    {
+      "id": "infoq-97d90d8f8eccb7f4",
+      "title": "OpenFrogNano-4B is a Tiny Coding Agents Built Using Loop RL that Outperforms its Qwen3.5-4 Foundatio",
+      "summary": "OpenFrogNano-4B is an open-source, 4-billion-parameter coding agent based on Qwen3.5-4. It reproduces and extends Microsoft's FrogNano-4B research by releasing the complete training pipeline, syntheti...",
+      "description": "OpenFrogNano-4B is an open-source, 4-billion-parameter coding agent based on Qwen3.5-4. It reproduces and extends Microsoft's FrogNano-4B research by releasing the complete training pipeline, synthetic task datasets, and evaluation harness. By Sergio De Simone",
+      "url": "https://www.infoq.com/news/2026/12/openfrognano-4b-coding-agent/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "source": "InfoQ",
+      "category": "ai",
+      "publishedAt": "2026-12-24T21:00:00.000Z",
+      "tags": [
+        "ai"
+      ],
+      "score": 74,
+      "priority": "HIGH",
+      "reason": [
+        "agent",
+        "recent"
+      ]
+    },
+    {
+      "id": "infoq-94a4c86bd9ee5e10",
+      "title": "HashiCorp Connects Terraform and IBM Concert to Turn Infrastructure Risk Insights into Action",
+      "summary": "HashiCorp and IBM are looking to close a persistent gap in enterprise security: turning infrastructure vulnerability findings into controlled, verifiable remediation By Craig Risi",
+      "description": "HashiCorp and IBM are looking to close a persistent gap in enterprise security: turning infrastructure vulnerability findings into controlled, verifiable remediation By Craig Risi",
+      "url": "https://www.infoq.com/news/2026/12/hashicorp-terraform-ibm-concert/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "source": "InfoQ",
+      "category": "qa-practice",
+      "publishedAt": "2026-12-24T12:00:00.000Z",
+      "tags": [
+        "security",
+        "ai"
+      ],
+      "score": 83,
+      "priority": "HIGH",
+      "reason": [
+        "security",
+        "recent"
+      ]
+    },
+    {
+      "id": "infoq-e53d9ec7ceae426e",
+      "title": "Testing AI Systems: Same Techniques on a Different Landscape",
+      "summary": "Testing is about looking for information to reduce uncertainty. AI adds new risks (hallucinations, biases, non-determinism), but risk-based testing remains the same. Teams can shift from single-run pa...",
+      "description": "Testing is about looking for information to reduce uncertainty. AI adds new risks (hallucinations, biases, non-determinism), but risk-based testing remains the same. Teams can shift from single-run pass/fail to statistical thresholds, add drift monitoring via large-scale evaluations, and test the whole system, not just the model. By Ben Linders",
+      "url": "https://www.infoq.com/news/2026/12/testing-AI-systems/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "source": "InfoQ",
+      "category": "qa-practice",
+      "publishedAt": "2026-12-24T11:42:00.000Z",
+      "tags": [
+        "testing",
+        "ai"
+      ],
+      "score": 77,
+      "priority": "HIGH",
+      "reason": [
+        "testing",
+        "recent"
+      ]
+    },
+    {
+      "id": "infoq-1e1a04548a695863",
+      "title": "Article: InfoQ Software Architecture and Design Trends Report - 2026",
+      "summary": "InfoQ's 2026 Architecture and Design Trends Report finds AI dominating the Innovators and Early Adopters categories. Key topics include AI gateways, harness engineering, continuous AI evaluation, AI s...",
+      "description": "InfoQ's 2026 Architecture and Design Trends Report finds AI dominating the Innovators and Early Adopters categories. Key topics include AI gateways, harness engineering, continuous AI evaluation, AI software factories, and agent interoperability protocols (MCP, A2A). Mature topics like serverless and event sourcing were dropped from the graph.",
+      "url": "https://www.infoq.com/articles/architecture-trends-2026/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "source": "InfoQ",
+      "category": "engineering",
+      "publishedAt": "2026-12-24T11:00:00.000Z",
+      "tags": [
+        "ai"
+      ],
+      "score": 67,
+      "priority": "MEDIUM",
+      "reason": [
+        "architecture",
+        "recent"
+      ]
+    },
+    {
+      "id": "ministry-of-testing-0fb37cc8f47e9ae2",
+      "title": "🤖 The AI agent that deleted half a Jira board",
+      "summary": "😳 Picture this: you ask an AI agent to improve test coverage, and on day three about half your Jira items are gone.That happened to Maryna Didkovska's team. The agent didn't \"go evil\". Unclear user.....",
+      "description": "😳 Picture this: you ask an AI agent to improve test coverage, and on day three about half your Jira items are gone.That happened to Maryna Didkovska's team. The agent didn't \"go evil\". Unclear user...",
+      "url": "https://www.ministryoftesting.com/moments/the-ai-agent-that-deleted-half-a-jira-board",
+      "source": "Ministry of Testing",
+      "category": "ai",
+      "publishedAt": "2026-12-24T09:49:02.000Z",
+      "tags": [
+        "ai"
+      ],
+      "score": 102,
+      "priority": "CRITICAL",
+      "reason": [
+        "test coverage",
+        "agent",
+        "Ministry of Testing",
+        "recent"
+      ]
+    },
+    {
+      "id": "infoq-c10a64bc43010a9d",
+      "title": "Microsoft Ships WinApp CLI 0.9 with DevTools and Hot Reload for Microsoft.UI.Reactor",
+      "summary": "Microsoft has released WinApp CLI 0.9.0, the Windows App Development CLI, which remains in public preview. The release adds experimental DevTools, Hot Reload, and render profiling for Microsoft.UI.Rea...",
+      "description": "Microsoft has released WinApp CLI 0.9.0, the Windows App Development CLI, which remains in public preview. The release adds experimental DevTools, Hot Reload, and render profiling for Microsoft.UI.Reactor, a winapp ask command that searches WinUI samples and Microsoft Learn, AAC audio capture in UI recordings, per-run MSIX versions, and a security fix. By Almir Vuk",
+      "url": "https://www.infoq.com/news/2026/12/microsoft-winapp-cli-09/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "source": "InfoQ",
+      "category": "tooling",
+      "publishedAt": "2026-12-24T09:46:00.000Z",
+      "tags": [
+        "react",
+        "security",
+        "ai"
+      ],
+      "score": 72,
+      "priority": "HIGH",
+      "reason": [
+        "release",
+        "recent"
+      ]
+    },
+    {
+      "id": "infoq-b8015991d89dff9b",
+      "title": "Skullet: A New Open-Source Library for Smart Skeleton States Across React, Vue, and Svelte",
+      "summary": "Skullet is an open-source library by Lochie Axon that generates skeleton loading states automatically. It measures content rendered unseen, using sample data, and traces a matching placeholder. It sup...",
+      "description": "Skullet is an open-source library by Lochie Axon that generates skeleton loading states automatically. It measures content rendered unseen, using sample data, and traces a matching placeholder. It supports React, Vue, Svelte and vanilla JavaScript. It is at version 0.0.3, so the API may change, and a known custom-skeleton labelling limitation exists. By Daniel Curtis",
+      "url": "https://www.infoq.com/news/2026/12/skullet-skeleton-loader-react/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "source": "InfoQ",
+      "category": "tooling",
+      "publishedAt": "2026-12-24T07:19:00.000Z",
+      "tags": [
+        "javascript",
+        "react",
+        "api"
+      ],
+      "score": 52,
+      "priority": "MEDIUM",
+      "reason": [
+        "recent"
+      ]
+    },
     {
       "id": "infoq-be1a97a18338a087",
       "title": "QCon AI NY 2026: From One Agent to a Software Factory: Scaling AI Coding Agents Across Your Org",
@@ -14,11 +154,10 @@
       "tags": [
         "ai"
       ],
-      "score": 74,
+      "score": 70,
       "priority": "HIGH",
       "reason": [
-        "agent",
-        "recent"
+        "agent"
       ]
     },
     {
@@ -34,11 +173,10 @@
         "react",
         "ai"
       ],
-      "score": 74,
+      "score": 70,
       "priority": "HIGH",
       "reason": [
-        "agent",
-        "recent"
+        "agent"
       ]
     },
     {
@@ -54,154 +192,10 @@
         "rest",
         "ai"
       ],
-      "score": 59,
+      "score": 55,
       "priority": "MEDIUM",
       "reason": [
-        "Ministry of Testing",
-        "recent"
-      ]
-    },
-    {
-      "id": "cloudflare-4c94ebec3870de97",
-      "title": "Beyond prefill-decode: scaling open-weight multimodal LLMs with TEPD disaggregation",
-      "summary": "Standard prefill-decode disaggregation falls short for serving multimodal LLMs at scale. Here’s how we disaggregated the tokenizer and vision encoder to enable more efficient routing and greater throu...",
-      "description": "Standard prefill-decode disaggregation falls short for serving multimodal LLMs at scale. Here’s how we disaggregated the tokenizer and vision encoder to enable more efficient routing and greater throughput.",
-      "url": "https://blog.cloudflare.com/tepd-disaggregation/",
-      "source": "Cloudflare",
-      "category": "qa-practice",
-      "publishedAt": "2026-12-23T20:11:04.000Z",
-      "tags": [
-        "llm"
-      ],
-      "score": 74,
-      "priority": "HIGH",
-      "reason": [
-        "llm",
-        "recent"
-      ]
-    },
-    {
-      "id": "pragmatic-engineer-b153d72044275f4c",
-      "title": "The Pragmatic Engineer in 2026",
-      "summary": "This year&#8217;s most popular articles and podcast episodes &#8211; plus some personal favorites. Also, reflections on 12 months in which A LOT changed in tech",
-      "description": "This year&#8217;s most popular articles and podcast episodes &#8211; plus some personal favorites. Also, reflections on 12 months in which A LOT changed in tech",
-      "url": "https://newsletter.pragmaticengineer.com/p/the-pragmatic-engineer-in-2026",
-      "source": "Pragmatic Engineer",
-      "category": "engineering",
-      "publishedAt": "2026-12-23T13:02:41.000Z",
-      "tags": [],
-      "score": 63,
-      "priority": "MEDIUM",
-      "reason": [
-        "Pragmatic Engineer",
-        "recent"
-      ]
-    },
-    {
-      "id": "infoq-10a03a16627db160",
-      "title": "Anthropic Shifts Claude Code Best Practices From Prompt Tuning to Automated Harness Controls",
-      "summary": "Anthropic's updated Claude Code guidance moves from detailed prompt writing to automated configuration, permission classification, and verification. Auto mode is now the default and uses a classifier ...",
-      "description": "Anthropic's updated Claude Code guidance moves from detailed prompt writing to automated configuration, permission classification, and verification. Auto mode is now the default and uses a classifier to block risky commands. It blocked 89 percent of planted dangerous commands in a study, but it is probabilistic. Deterministic deny rules, hooks, and CI checks are still advised. By Olimpiu Pop",
-      "url": "https://www.infoq.com/news/2026/12/claude-code-playbook/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "source": "InfoQ",
-      "category": "ai",
-      "publishedAt": "2026-12-23T12:12:00.000Z",
-      "tags": [
-        "update",
-        "ai"
-      ],
-      "score": 53,
-      "priority": "MEDIUM",
-      "reason": [
-        "recent"
-      ]
-    },
-    {
-      "id": "ministry-of-testing-79b93ae2c9065f7f",
-      "title": "My next webinar: Harness Engineering For Testers",
-      "summary": "Registration link:Harness engineering for testers: Connecting an AI agent to real testing tools, Thu, 14 Jan. 2027 at 15:00, Europe/Berlin | ShiftSync Community",
-      "description": "Registration link:Harness engineering for testers: Connecting an AI agent to real testing tools, Thu, 14 Jan. 2027 at 15:00, Europe/Berlin | ShiftSync Community",
-      "url": "https://www.ministryoftesting.com/moments/my-next-webinar-harness-engineering-for-testers",
-      "source": "Ministry of Testing",
-      "category": "qa-practice",
-      "publishedAt": "2026-12-23T11:55:13.000Z",
-      "tags": [
-        "testing",
-        "ai"
-      ],
-      "score": 128,
-      "priority": "CRITICAL",
-      "reason": [
-        "testing tools",
-        "testing",
-        "agent",
-        "Ministry of Testing",
-        "recent"
-      ]
-    },
-    {
-      "id": "infoq-6136955b6fc9edd4",
-      "title": "Article: Your Evals Are Lying to You: Debugging LLM-as-Judge and RAG Evaluations Before Wrong Answers Ship",
-      "summary": "As software development teams start to leverage AI software factories, how fast code gets written stops being the problem. The problem is whether anybody can tell that the code is right. In this artic...",
-      "description": "As software development teams start to leverage AI software factories, how fast code gets written stops being the problem. The problem is whether anybody can tell that the code is right. In this article, author Tejas Kumar discusses the failures an LLM judge can hide, the experiments that expose them, and the application changes needed to turn those findings into reliable release checks.",
-      "url": "https://www.infoq.com/articles/your-evals-are-lying-to-you-debugging-llm-as-judge-and-rag/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "source": "InfoQ",
-      "category": "ai",
-      "publishedAt": "2026-12-23T09:00:00.000Z",
-      "tags": [
-        "bug",
-        "ai",
-        "llm"
-      ],
-      "score": 97,
-      "priority": "CRITICAL",
-      "reason": [
-        "evals",
-        "llm",
-        "recent"
-      ]
-    },
-    {
-      "id": "infoq-d34fedf37621ed50",
-      "title": "HashiCorp Suspends HCP Terraform After CI Credential Theft",
-      "summary": "Compromised HashiCorp automation accounts were used to run credential-stealing code, exposing release-signing keys, cloud credentials and other secrets used to build and distribute Terraform, Vault, P...",
-      "description": "Compromised HashiCorp automation accounts were used to run credential-stealing code, exposing release-signing keys, cloud credentials and other secrets used to build and distribute Terraform, Vault, Packer and Consul. HashiCorp has restricted releases, rotated credentials and, following a separate security incident affecting HCP Terraform, suspended its hosted service for an extended period.",
-      "url": "https://www.infoq.com/news/2026/12/hashicorp-ci-credential-theft/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "source": "InfoQ",
-      "category": "tooling",
-      "publishedAt": "2026-12-23T09:00:00.000Z",
-      "tags": [
-        "automation",
-        "rest",
-        "security"
-      ],
-      "score": 97,
-      "priority": "CRITICAL",
-      "reason": [
-        "automation",
-        "release",
-        "recent"
-      ]
-    },
-    {
-      "id": "infoq-24b135925a2a4df3",
-      "title": "Node.js 27 Alpha: First Release Under New Annual Cadence with V8 15.6 and New ECMAScript Features",
-      "summary": "Node.js 27.0.0-alpha.0.0.0 is the first Alpha under a new annual release cadence. It updates V8 to 15.6, enables new ECMAScript iterator features, upgrades OpenSSL to 4.1.0, and changes serialization ...",
-      "description": "Node.js 27.0.0-alpha.0.0.0 is the first Alpha under a new annual release cadence. It updates V8 to 15.6, enables new ECMAScript iterator features, upgrades OpenSSL to 4.1.0, and changes serialization formats and memory defaults. Breaking changes may still occur. Alpha builds are not for production; Node.js recommends LTS releases, with Node.js 27 LTS planned for October 2027. By Daniel Curtis",
-      "url": "https://www.infoq.com/news/2026/12/node-27-alpha/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "source": "InfoQ",
-      "category": "tooling",
-      "publishedAt": "2026-12-23T07:21:00.000Z",
-      "tags": [
-        "node.js",
-        "update",
-        "feature"
-      ],
-      "score": 72,
-      "priority": "HIGH",
-      "reason": [
-        "release",
-        "recent"
+        "Ministry of Testing"
       ]
     }
   ]
