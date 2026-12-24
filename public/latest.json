@@ -1,7 +1,147 @@
 {
-  "date": "2026-12-23",
-  "updatedAt": "2026-12-23T23:55:01.445Z",
+  "date": "2026-12-24",
+  "updatedAt": "2026-12-24T23:51:31.684Z",
   "articles": [
+    {
+      "id": "infoq-97d90d8f8eccb7f4",
+      "title": "OpenFrogNano-4B is a Tiny Coding Agents Built Using Loop RL that Outperforms its Qwen3.5-4 Foundatio",
+      "summary": "OpenFrogNano-4B is an open-source, 4-billion-parameter coding agent based on Qwen3.5-4. It reproduces and extends Microsoft's FrogNano-4B research by releasing the complete training pipeline, syntheti...",
+      "description": "OpenFrogNano-4B is an open-source, 4-billion-parameter coding agent based on Qwen3.5-4. It reproduces and extends Microsoft's FrogNano-4B research by releasing the complete training pipeline, synthetic task datasets, and evaluation harness. By Sergio De Simone",
+      "url": "https://www.infoq.com/news/2026/12/openfrognano-4b-coding-agent/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "source": "InfoQ",
+      "category": "ai",
+      "publishedAt": "2026-12-24T21:00:00.000Z",
+      "tags": [
+        "ai"
+      ],
+      "score": 74,
+      "priority": "HIGH",
+      "reason": [
+        "agent",
+        "recent"
+      ]
+    },
+    {
+      "id": "infoq-94a4c86bd9ee5e10",
+      "title": "HashiCorp Connects Terraform and IBM Concert to Turn Infrastructure Risk Insights into Action",
+      "summary": "HashiCorp and IBM are looking to close a persistent gap in enterprise security: turning infrastructure vulnerability findings into controlled, verifiable remediation By Craig Risi",
+      "description": "HashiCorp and IBM are looking to close a persistent gap in enterprise security: turning infrastructure vulnerability findings into controlled, verifiable remediation By Craig Risi",
+      "url": "https://www.infoq.com/news/2026/12/hashicorp-terraform-ibm-concert/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "source": "InfoQ",
+      "category": "qa-practice",
+      "publishedAt": "2026-12-24T12:00:00.000Z",
+      "tags": [
+        "security",
+        "ai"
+      ],
+      "score": 83,
+      "priority": "HIGH",
+      "reason": [
+        "security",
+        "recent"
+      ]
+    },
+    {
+      "id": "infoq-e53d9ec7ceae426e",
+      "title": "Testing AI Systems: Same Techniques on a Different Landscape",
+      "summary": "Testing is about looking for information to reduce uncertainty. AI adds new risks (hallucinations, biases, non-determinism), but risk-based testing remains the same. Teams can shift from single-run pa...",
+      "description": "Testing is about looking for information to reduce uncertainty. AI adds new risks (hallucinations, biases, non-determinism), but risk-based testing remains the same. Teams can shift from single-run pass/fail to statistical thresholds, add drift monitoring via large-scale evaluations, and test the whole system, not just the model. By Ben Linders",
+      "url": "https://www.infoq.com/news/2026/12/testing-AI-systems/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "source": "InfoQ",
+      "category": "qa-practice",
+      "publishedAt": "2026-12-24T11:42:00.000Z",
+      "tags": [
+        "testing",
+        "ai"
+      ],
+      "score": 77,
+      "priority": "HIGH",
+      "reason": [
+        "testing",
+        "recent"
+      ]
+    },
+    {
+      "id": "infoq-1e1a04548a695863",
+      "title": "Article: InfoQ Software Architecture and Design Trends Report - 2026",
+      "summary": "InfoQ's 2026 Architecture and Design Trends Report finds AI dominating the Innovators and Early Adopters categories. Key topics include AI gateways, harness engineering, continuous AI evaluation, AI s...",
+      "description": "InfoQ's 2026 Architecture and Design Trends Report finds AI dominating the Innovators and Early Adopters categories. Key topics include AI gateways, harness engineering, continuous AI evaluation, AI software factories, and agent interoperability protocols (MCP, A2A). Mature topics like serverless and event sourcing were dropped from the graph.",
+      "url": "https://www.infoq.com/articles/architecture-trends-2026/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "source": "InfoQ",
+      "category": "engineering",
+      "publishedAt": "2026-12-24T11:00:00.000Z",
+      "tags": [
+        "ai"
+      ],
+      "score": 67,
+      "priority": "MEDIUM",
+      "reason": [
+        "architecture",
+        "recent"
+      ]
+    },
+    {
+      "id": "ministry-of-testing-0fb37cc8f47e9ae2",
+      "title": "🤖 The AI agent that deleted half a Jira board",
+      "summary": "😳 Picture this: you ask an AI agent to improve test coverage, and on day three about half your Jira items are gone.That happened to Maryna Didkovska's team. The agent didn't \"go evil\". Unclear user.....",
+      "description": "😳 Picture this: you ask an AI agent to improve test coverage, and on day three about half your Jira items are gone.That happened to Maryna Didkovska's team. The agent didn't \"go evil\". Unclear user...",
+      "url": "https://www.ministryoftesting.com/moments/the-ai-agent-that-deleted-half-a-jira-board",
+      "source": "Ministry of Testing",
+      "category": "ai",
+      "publishedAt": "2026-12-24T09:49:02.000Z",
+      "tags": [
+        "ai"
+      ],
+      "score": 102,
+      "priority": "CRITICAL",
+      "reason": [
+        "test coverage",
+        "agent",
+        "Ministry of Testing",
+        "recent"
+      ]
+    },
+    {
+      "id": "infoq-c10a64bc43010a9d",
+      "title": "Microsoft Ships WinApp CLI 0.9 with DevTools and Hot Reload for Microsoft.UI.Reactor",
+      "summary": "Microsoft has released WinApp CLI 0.9.0, the Windows App Development CLI, which remains in public preview. The release adds experimental DevTools, Hot Reload, and render profiling for Microsoft.UI.Rea...",
+      "description": "Microsoft has released WinApp CLI 0.9.0, the Windows App Development CLI, which remains in public preview. The release adds experimental DevTools, Hot Reload, and render profiling for Microsoft.UI.Reactor, a winapp ask command that searches WinUI samples and Microsoft Learn, AAC audio capture in UI recordings, per-run MSIX versions, and a security fix. By Almir Vuk",
+      "url": "https://www.infoq.com/news/2026/12/microsoft-winapp-cli-09/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "source": "InfoQ",
+      "category": "tooling",
+      "publishedAt": "2026-12-24T09:46:00.000Z",
+      "tags": [
+        "react",
+        "security",
+        "ai"
+      ],
+      "score": 72,
+      "priority": "HIGH",
+      "reason": [
+        "release",
+        "recent"
+      ]
+    },
+    {
+      "id": "infoq-b8015991d89dff9b",
+      "title": "Skullet: A New Open-Source Library for Smart Skeleton States Across React, Vue, and Svelte",
+      "summary": "Skullet is an open-source library by Lochie Axon that generates skeleton loading states automatically. It measures content rendered unseen, using sample data, and traces a matching placeholder. It sup...",
+      "description": "Skullet is an open-source library by Lochie Axon that generates skeleton loading states automatically. It measures content rendered unseen, using sample data, and traces a matching placeholder. It supports React, Vue, Svelte and vanilla JavaScript. It is at version 0.0.3, so the API may change, and a known custom-skeleton labelling limitation exists. By Daniel Curtis",
+      "url": "https://www.infoq.com/news/2026/12/skullet-skeleton-loader-react/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "source": "InfoQ",
+      "category": "tooling",
+      "publishedAt": "2026-12-24T07:19:00.000Z",
+      "tags": [
+        "javascript",
+        "react",
+        "api"
+      ],
+      "score": 52,
+      "priority": "MEDIUM",
+      "reason": [
+        "recent"
+      ]
+    },
     {
       "id": "infoq-be1a97a18338a087",
       "title": "QCon AI NY 2026: From One Agent to a Software Factory: Scaling AI Coding Agents Across Your Org",
@@ -14,11 +154,10 @@
       "tags": [
         "ai"
       ],
-      "score": 74,
+      "score": 70,
       "priority": "HIGH",
       "reason": [
-        "agent",
-        "recent"
+        "agent"
       ]
     },
     {
@@ -34,11 +173,10 @@
         "react",
         "ai"
       ],
-      "score": 74,
+      "score": 70,
       "priority": "HIGH",
       "reason": [
-        "agent",
-        "recent"
+        "agent"
       ]
     },
     {
@@ -54,11 +192,10 @@
         "rest",
         "ai"
       ],
-      "score": 59,
+      "score": 55,
       "priority": "MEDIUM",
       "reason": [
-        "Ministry of Testing",
-        "recent"
+        "Ministry of Testing"
       ]
     },
     {
@@ -73,11 +210,10 @@
       "tags": [
         "llm"
       ],
-      "score": 74,
+      "score": 70,
       "priority": "HIGH",
       "reason": [
-        "llm",
-        "recent"
+        "llm"
       ]
     },
     {
@@ -90,11 +226,10 @@
       "category": "engineering",
       "publishedAt": "2026-12-23T13:02:41.000Z",
       "tags": [],
-      "score": 63,
+      "score": 60,
       "priority": "MEDIUM",
       "reason": [
-        "Pragmatic Engineer",
-        "recent"
+        "Pragmatic Engineer"
       ]
     },
     {
@@ -110,11 +245,9 @@
         "update",
         "ai"
       ],
-      "score": 53,
+      "score": 50,
       "priority": "MEDIUM",
-      "reason": [
-        "recent"
-      ]
+      "reason": []
     },
     {
       "id": "ministry-of-testing-79b93ae2c9065f7f",
@@ -129,14 +262,13 @@
         "testing",
         "ai"
       ],
-      "score": 128,
+      "score": 125,
       "priority": "CRITICAL",
       "reason": [
         "testing tools",
         "testing",
         "agent",
-        "Ministry of Testing",
-        "recent"
+        "Ministry of Testing"
       ]
     },
     {
@@ -153,12 +285,11 @@
         "ai",
         "llm"
       ],
-      "score": 97,
+      "score": 95,
       "priority": "CRITICAL",
       "reason": [
         "evals",
-        "llm",
-        "recent"
+        "llm"
       ]
     },
     {
@@ -175,12 +306,11 @@
         "rest",
         "security"
       ],
-      "score": 97,
+      "score": 95,
       "priority": "CRITICAL",
       "reason": [
         "automation",
-        "release",
-        "recent"
+        "release"
       ]
     },
     {
@@ -197,11 +327,10 @@
         "update",
         "feature"
       ],
-      "score": 72,
+      "score": 70,
       "priority": "HIGH",
       "reason": [
-        "release",
-        "recent"
+        "release"
       ]
     },
     {
@@ -216,11 +345,10 @@
       "tags": [
         "ai"
       ],
-      "score": 57,
+      "score": 55,
       "priority": "MEDIUM",
       "reason": [
-        "Ministry of Testing",
-        "recent"
+        "Ministry of Testing"
       ]
     },
     {
@@ -237,11 +365,10 @@
         "bug",
         "ai"
       ],
-      "score": 61,
+      "score": 60,
       "priority": "MEDIUM",
       "reason": [
-        "Cypress",
-        "recent"
+        "Cypress"
       ]
     },
     {
@@ -256,10 +383,26 @@
       "tags": [
         "ai"
       ],
-      "score": 51,
+      "score": 50,
       "priority": "MEDIUM",
+      "reason": []
+    },
+    {
+      "id": "openai-4fab33da78714cc2",
+      "title": "A Sonnet for Another Machine",
+      "summary": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
+      "description": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
+      "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+      "source": "OpenAI",
+      "category": "ai",
+      "publishedAt": "2026-12-23T00:00:00.000Z",
+      "tags": [
+        "ai"
+      ],
+      "score": 70,
+      "priority": "HIGH",
       "reason": [
-        "recent"
+        "agent"
       ]
     },
     {
@@ -7984,395 +8127,6 @@
       "reason": [
         "agent"
       ]
-    },
-    {
-      "id": "simon-willison-0b260d07579db847",
-      "title": "Three LLM inflection points in twelve months",
-      "summary": "I gave a keynote at the AI Engineer Code Summit a couple of weeks ago, constructed around the idea that there have been three significant inflection points in the abilities of LLMs and coding agents i...",
-      "description": "I gave a keynote at the AI Engineer Code Summit a couple of weeks ago, constructed around the idea that there have been three significant inflection points in the abilities of LLMs and coding agents in the past twelve months. Here's the video of the talk. In this post I'm going to pull out the major inflection point theme and interrogate it more deeply.",
-      "url": "https://simonwillison.net/2026/Nov/24/llm-inflection-points/",
-      "source": "Simon Willison",
-      "category": "qa-practice",
-      "publishedAt": "2026-11-24T23:02:07.000Z",
-      "tags": [
-        "testing",
-        "github",
-        "api",
-        "rest",
-        "security",
-        "update",
-        "feature",
-        "bug",
-        "ai",
-        "llm"
-      ],
-      "score": 90,
-      "priority": "CRITICAL",
-      "reason": [
-        "agent",
-        "llm"
-      ]
-    },
-    {
-      "id": "test-guild-4d9fc013feba6342",
-      "title": "Your Coding Agent Wrote the Test. Who Checks It? with Donovan Brady",
-      "summary": "About This Episode: Your coding agent just wrote the test. Who checks it? Donovan Brady of Leapwork is back on [&hellip;]",
-      "description": "About This Episode: Your coding agent just wrote the test. Who checks it? Donovan Brady of Leapwork is back on [&hellip;]",
-      "url": "https://testguild.com/podcast/a613-donovan/",
-      "source": "Test Guild",
-      "category": "test-automation",
-      "publishedAt": "2026-11-24T21:17:30.000Z",
-      "tags": [],
-      "score": 70,
-      "priority": "HIGH",
-      "reason": [
-        "agent"
-      ]
-    },
-    {
-      "id": "ministry-of-testing-22c44545ae1b21dd",
-      "title": "London Chapter. Engineering owns release decision. QA owns risk evidence",
-      "summary": "That was a very good reminder that will hold truth no matter what technological advancement era we are living in. The tools are changing, ways of working might change, the outcomes aren't changing....",
-      "description": "That was a very good reminder that will hold truth no matter what technological advancement era we are living in. The tools are changing, ways of working might change, the outcomes aren't changing....",
-      "url": "https://www.ministryoftesting.com/moments/london-chapter-engineering-owns-release-decision-qa-owns-risk-evidence",
-      "source": "Ministry of Testing",
-      "category": "qa-practice",
-      "publishedAt": "2026-11-24T20:52:07.000Z",
-      "tags": [],
-      "score": 98,
-      "priority": "CRITICAL",
-      "reason": [
-        "qa",
-        "release",
-        "Ministry of Testing",
-        "recent"
-      ]
-    },
-    {
-      "id": "ministry-of-testing-16f97caeb342d326",
-      "title": "London Chapter. Keep asking why",
-      "summary": "Luke gently walked us through the idea how teams work, who hold what and what news things to try. My main takeaway is: Keep asking \"why\" to stay engaged. Thank you very much Luke for creating a spa...",
-      "description": "Luke gently walked us through the idea how teams work, who hold what and what news things to try. My main takeaway is: Keep asking \"why\" to stay engaged. Thank you very much Luke for creating a spa...",
-      "url": "https://www.ministryoftesting.com/moments/london-chapter-keep-asking-why",
-      "source": "Ministry of Testing",
-      "category": "ai",
-      "publishedAt": "2026-11-24T20:40:46.000Z",
-      "tags": [
-        "ai"
-      ],
-      "score": 58,
-      "priority": "MEDIUM",
-      "reason": [
-        "Ministry of Testing",
-        "recent"
-      ]
-    },
-    {
-      "id": "pragmatic-engineer-dc798caa487b731e",
-      "title": "The Pragmatic Engineer Essay Challenge: Category Winners (Part 1)",
-      "summary": "How is AI changing the way we build software? Excerpts from three category winners of our recent essay contest, with links to 40 more by software engineers and experts",
-      "description": "How is AI changing the way we build software? Excerpts from three category winners of our recent essay contest, with links to 40 more by software engineers and experts",
-      "url": "https://newsletter.pragmaticengineer.com/p/the-pragmatic-engineer-essay-challenge",
-      "source": "Pragmatic Engineer",
-      "category": "tooling",
-      "publishedAt": "2026-11-24T19:16:38.000Z",
-      "tags": [
-        "ai"
-      ],
-      "score": 60,
-      "priority": "MEDIUM",
-      "reason": [
-        "Pragmatic Engineer"
-      ]
-    },
-    {
-      "id": "ministry-of-testing-41b596c899b0d14a",
-      "title": "A new look for the MoTaverse Chapters",
-      "summary": "Chapter pages have changed! Check them out and let us know your thoughts,",
-      "description": "Chapter pages have changed! Check them out and let us know your thoughts,",
-      "url": "https://www.ministryoftesting.com/news/a-new-look-for-the-motaverse-chapters",
-      "source": "Ministry of Testing",
-      "category": "engineering",
-      "publishedAt": "2026-11-24T16:44:00.000Z",
-      "tags": [],
-      "score": 57,
-      "priority": "MEDIUM",
-      "reason": [
-        "Ministry of Testing",
-        "recent"
-      ]
-    },
-    {
-      "id": "ministry-of-testing-8f8ff14660eee4e3",
-      "title": "Being an MoT Ambassador be like...",
-      "summary": "Being a Ministry of Testing Ambassador, now for 2 years running, has been a wild, and fulfilling ride.Outwardly, it probably looks a lot like I repost MoT events on LinkedIn, and I do that for sure...",
-      "description": "Being a Ministry of Testing Ambassador, now for 2 years running, has been a wild, and fulfilling ride.Outwardly, it probably looks a lot like I repost MoT events on LinkedIn, and I do that for sure...",
-      "url": "https://www.ministryoftesting.com/moments/being-an-mot-ambassador-be-like",
-      "source": "Ministry of Testing",
-      "category": "qa-practice",
-      "publishedAt": "2026-11-24T16:21:18.000Z",
-      "tags": [
-        "testing"
-      ],
-      "score": 82,
-      "priority": "HIGH",
-      "reason": [
-        "testing",
-        "Ministry of Testing",
-        "recent"
-      ]
-    },
-    {
-      "id": "storybook-releases-e6e1d7bf02ad3a87",
-      "title": "v11.0.0-rc.0",
-      "summary": "11.0.0-rc.0 Addon-MCP: Remove toolsets option and X-MCP-Toolsets header - #37676, thanks @kasperpeulen! Agent skills: Test command in AGENTS.md, review only when asked - #37421, thanks @kasperpeulen! ...",
-      "description": "11.0.0-rc.0 Addon-MCP: Remove toolsets option and X-MCP-Toolsets header - #37676, thanks @kasperpeulen! Agent skills: Test command in AGENTS.md, review only when asked - #37421, thanks @kasperpeulen! CLI: Install the skills when an agent upgrades with CI=true - #37404, thanks @kasperpeulen! CLI: Let installs update the lockfile when CI is set - #37428, thanks @kasperpeulen!",
-      "url": "https://github.com/storybookjs/storybook/releases/tag/v11.0.0-rc.0",
-      "source": "Storybook Releases",
-      "category": "tooling",
-      "publishedAt": "2026-11-24T13:39:25.000Z",
-      "tags": [
-        "react",
-        "github",
-        "update",
-        "release"
-      ],
-      "score": 95,
-      "priority": "CRITICAL",
-      "reason": [
-        "mcp",
-        "agent"
-      ]
-    },
-    {
-      "id": "openai-ac2f786b30f6d457",
-      "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
-      "summary": "GPT-6 models design protein structures and sequences using reasoning and code. Lab tests found evidence of binding across five targets.",
-      "description": "GPT-6 models design protein structures and sequences using reasoning and code. Lab tests found evidence of binding across five targets.",
-      "url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
-      "source": "OpenAI",
-      "category": "ai",
-      "publishedAt": "2026-11-24T13:00:00.000Z",
-      "tags": [],
-      "score": 50,
-      "priority": "MEDIUM",
-      "reason": []
-    },
-    {
-      "id": "infoq-d46d658b2b448b8d",
-      "title": "CNCF Research Shows Virtual Machines Remain Central as AI Workloads Evolve",
-      "summary": "New research from the Cloud Native Computing Foundation (CNCF) and Linux Foundation Research finds that VMs host an average of 53% of production applications, while emerging AI and agentic workloads a...",
-      "description": "New research from the Cloud Native Computing Foundation (CNCF) and Linux Foundation Research finds that VMs host an average of 53% of production applications, while emerging AI and agentic workloads are creating additional demand for virtualisation, particularly where stronger execution isolation is required. By Craig Risi",
-      "url": "https://www.infoq.com/news/2026/11/cncf-vm-ai-workloads/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "source": "InfoQ",
-      "category": "engineering",
-      "publishedAt": "2026-11-24T12:00:00.000Z",
-      "tags": [
-        "ai"
-      ],
-      "score": 70,
-      "priority": "HIGH",
-      "reason": [
-        "agent"
-      ]
-    },
-    {
-      "id": "infoq-30a5d398970fdbfc",
-      "title": "OpenAI Scales Git for Coding Agents with Pando",
-      "summary": "OpenAI has detailed Pando, a new backend that scales Git for concurrent coding-agent workloads without replacing familiar Git workflows. The company reports nearly 80% lower median push latency by coo...",
-      "description": "OpenAI has detailed Pando, a new backend that scales Git for concurrent coding-agent workloads without replacing familiar Git workflows. The company reports nearly 80% lower median push latency by coordinating branch updates independently and reusing stored packfiles across fetches. By Eran Stiller",
-      "url": "https://www.infoq.com/news/2026/11/openai-git-pando/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "source": "InfoQ",
-      "category": "ai",
-      "publishedAt": "2026-11-24T11:55:00.000Z",
-      "tags": [
-        "update",
-        "ai"
-      ],
-      "score": 70,
-      "priority": "HIGH",
-      "reason": [
-        "agent"
-      ]
-    },
-    {
-      "id": "openai-7758c04a629331bf",
-      "title": "Searching for distant planets with Astra",
-      "summary": "See how two amateur astronomers used Codex and Astra to find potential exoplanets in public data from NASA’s Kepler and TESS space telescopes.",
-      "description": "See how two amateur astronomers used Codex and Astra to find potential exoplanets in public data from NASA’s Kepler and TESS space telescopes.",
-      "url": "https://openai.com/index/searching-for-distant-planets-with-astra",
-      "source": "OpenAI",
-      "category": "ai",
-      "publishedAt": "2026-11-24T11:00:00.000Z",
-      "tags": [],
-      "score": 50,
-      "priority": "MEDIUM",
-      "reason": []
-    },
-    {
-      "id": "ministry-of-testing-55d749f1ba3b339a",
-      "title": "Can everyone use what we build? ",
-      "summary": "At last week's MoT Manchester Chapter event, Fiona Stewart presented an intro to Accessibility. She explored what is Heywood's approach and got the audience to test out a prototype app! Thanks...",
-      "description": "At last week's MoT Manchester Chapter event, Fiona Stewart presented an intro to Accessibility. She explored what is Heywood's approach and got the audience to test out a prototype app! Thanks...",
-      "url": "https://www.ministryoftesting.com/moments/can-everyone-use-what-we-build",
-      "source": "Ministry of Testing",
-      "category": "test-automation",
-      "publishedAt": "2026-11-24T10:43:07.000Z",
-      "tags": [],
-      "score": 56,
-      "priority": "MEDIUM",
-      "reason": [
-        "Ministry of Testing",
-        "recent"
-      ]
-    },
-    {
-      "id": "ministry-of-testing-701334d2d951b937",
-      "title": "I slopstrapped the MoTaverse homepage and you'll never guess what happened",
-      "summary": "Slopstrap will take your website to the next level. Trust me!Very happy to reveal the new MoTaverse homepage. I'm impressed how hastily vibecoded it looks. 😍Select the image to zoom around the det...",
-      "description": "Slopstrap will take your website to the next level. Trust me!Very happy to reveal the new MoTaverse homepage. I'm impressed how hastily vibecoded it looks. 😍Select the image to zoom around the det...",
-      "url": "https://www.ministryoftesting.com/moments/i-slopstrapped-the-motaverse-homepage-and-you-ll-never-guess-what-happened",
-      "source": "Ministry of Testing",
-      "category": "engineering",
-      "publishedAt": "2026-11-24T10:20:46.000Z",
-      "tags": [],
-      "score": 56,
-      "priority": "MEDIUM",
-      "reason": [
-        "Ministry of Testing",
-        "recent"
-      ]
-    },
-    {
-      "id": "infoq-429a7872948b14a9",
-      "title": "Article: Engineering Around Non-Determinism: Evals, Grounding, and Release Gates for AI-Drafted Suspicious Reports",
-      "summary": "Moving GenAI into high-stakes production requires treating non-determinism as an engineering problem. This architectural blueprint shows engineering leaders and architects how to build trustworthy age...",
-      "description": "Moving GenAI into high-stakes production requires treating non-determinism as an engineering problem. This architectural blueprint shows engineering leaders and architects how to build trustworthy agentic workflows using knowledge graphs, dual-layer eval judges, CI/CD release gates, and regression testing against golden datasets to automate drafting while maintaining zero-hallucination compliance.",
-      "url": "https://www.infoq.com/articles/llm-agent-architecture-evals-grounding/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "source": "InfoQ",
-      "category": "engineering",
-      "publishedAt": "2026-11-24T09:30:00.000Z",
-      "tags": [
-        "testing",
-        "ci/cd",
-        "ai",
-        "llm"
-      ],
-      "score": 96,
-      "priority": "CRITICAL",
-      "reason": [
-        "release",
-        "evals",
-        "recent"
-      ]
-    },
-    {
-      "id": "mcp-blog-e40b49d16c2970b1",
-      "title": "Two Years of MCP Builders",
-      "summary": "This week, our little open-source project, the Model Context Protocol (MCP), turns two years old. And what better way to mark this occasion than by celebrating the people who helped us build it and ev...",
-      "description": "This week, our little open-source project, the Model Context Protocol (MCP), turns two years old. And what better way to mark this occasion than by celebrating the people who helped us build it and everyone building with it.",
-      "url": "https://blog.modelcontextprotocol.io/posts/mcp-turns-two/",
-      "source": "MCP Blog",
-      "category": "tooling",
-      "publishedAt": "2026-11-24T09:00:00.000Z",
-      "tags": [
-        "typescript",
-        "react",
-        "node.js",
-        "python",
-        "github",
-        "kubernetes",
-        "api",
-        "rest",
-        "database",
-        "bug",
-        "ai"
-      ],
-      "score": 75,
-      "priority": "HIGH",
-      "reason": [
-        "mcp"
-      ]
-    },
-    {
-      "id": "infoq-9eae58f6815a48a7",
-      "title": "QCon San Francisco 2026: Lessons from Building a $100M Product in Six Weeks at OpenAI",
-      "summary": "At QCon San Francisco 2026, OpenAI's Brian Yang described building the ChatGPT ads product with Codex agents and no human-written code. He outlined layered testing, sandboxes, and batched pull request...",
-      "description": "At QCon San Francisco 2026, OpenAI's Brian Yang described building the ChatGPT ads product with Codex agents and no human-written code. He outlined layered testing, sandboxes, and batched pull request reviews, and noted failure modes such as code \"slop\" and unsafe agent actions. He advised gradual adoption and framed engineers as managers of agents. By Daniel Curtis",
-      "url": "https://www.infoq.com/news/2026/11/qcon-sf-openai-lessons/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "source": "InfoQ",
-      "category": "ai",
-      "publishedAt": "2026-11-24T06:32:00.000Z",
-      "tags": [
-        "testing",
-        "ai"
-      ],
-      "score": 96,
-      "priority": "CRITICAL",
-      "reason": [
-        "testing",
-        "agent",
-        "recent"
-      ]
-    },
-    {
-      "id": "openai-8655fa232145e922",
-      "title": "How iFood scales coding agents across 15,000 repositories",
-      "summary": "",
-      "url": "https://openai.com/index/ifood",
-      "source": "OpenAI",
-      "category": "ai",
-      "publishedAt": "2026-11-24T00:00:00.000Z",
-      "tags": [],
-      "score": 71,
-      "priority": "HIGH",
-      "reason": [
-        "agent",
-        "recent"
-      ]
-    },
-    {
-      "id": "openai-89a905d5eae9fa3e",
-      "title": "How iFood scales coding agents across 15,000 repositories",
-      "summary": "",
-      "url": "https://openai.com/business/customer-stories/ifood",
-      "source": "OpenAI",
-      "category": "ai",
-      "publishedAt": "2026-11-24T00:00:00.000Z",
-      "tags": [],
-      "score": 70,
-      "priority": "HIGH",
-      "reason": [
-        "agent"
-      ]
-    },
-    {
-      "id": "openai-7e14b56be6744308",
-      "title": "How Intentful uses dots to make more time for growth",
-      "summary": "Marina Petrova’s dot Aria helps research websites and build proposals, while proactively flagging messages and resolving issues.",
-      "description": "Marina Petrova’s dot Aria helps research websites and build proposals, while proactively flagging messages and resolving issues.",
-      "url": "https://openai.com/business/customer-stories/intentful-dots",
-      "source": "OpenAI",
-      "category": "tooling",
-      "publishedAt": "2026-11-24T00:00:00.000Z",
-      "tags": [],
-      "score": 50,
-      "priority": "MEDIUM",
-      "reason": []
-    },
-    {
-      "id": "openai-a3c9028eefd69cfd",
-      "title": "Clay helps sales teams win with Codex and ChatGPT",
-      "summary": "ChatGPT and Codex integrations help Clay’s users research deals and turn data into go-to-market plays, with GPT-6 models handling the reasoning.",
-      "description": "ChatGPT and Codex integrations help Clay’s users research deals and turn data into go-to-market plays, with GPT-6 models handling the reasoning.",
-      "url": "https://openai.com/business/customer-stories/clay-plugins-openai",
-      "source": "OpenAI",
-      "category": "ai",
-      "publishedAt": "2026-11-24T00:00:00.000Z",
-      "tags": [],
-      "score": 50,
-      "priority": "MEDIUM",
-      "reason": []
     }
   ]
 }
