@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T23:51:32.736Z",
+  "generatedAt": "2026-12-25T23:37:28.872Z",
   "items": [
     {
       "id": "github-fb89575b05f0672d",
@@ -13,7 +13,7 @@
       "tags": [
         "test-automation"
       ],
-      "stars": 5364
+      "stars": 5416
     },
     {
       "id": "github-e21c8f834274070f",
@@ -55,7 +55,7 @@
       "tags": [
         "test-automation"
       ],
-      "stars": 109
+      "stars": 110
     },
     {
       "id": "github-48d333686134ab08",
@@ -69,7 +69,7 @@
       "tags": [
         "test-automation"
       ],
-      "stars": 99
+      "stars": 100
     },
     {
       "id": "github-068c4bcb386429ac",
@@ -86,20 +86,6 @@
       "stars": 79
     },
     {
-      "id": "github-9236adc70c65acec",
-      "title": "testland/qa-skills",
-      "summary": "Testland QA skills for Claude: install-ready plugin packs built from testland/qa",
-      "description": "Testland QA skills for Claude: install-ready plugin packs built from testland/qa",
-      "url": "https://github.com/testland/qa-skills",
-      "source": "GitHub",
-      "category": "test-automation",
-      "publishedAt": "2026-10-29T11:02:31Z",
-      "tags": [
-        "test-automation"
-      ],
-      "stars": 54
-    },
-    {
       "id": "github-1f14efbccf8d1092",
       "title": "nassim-arifette/mobile-runner",
       "summary": "Run Android and iPhone side by side on your own computer. Tap them yourself or let your AI agent test your app on both.",
@@ -108,6 +94,20 @@
       "source": "GitHub",
       "category": "test-automation",
       "publishedAt": "2026-12-18T07:58:33Z",
+      "tags": [
+        "test-automation"
+      ],
+      "stars": 55
+    },
+    {
+      "id": "github-9236adc70c65acec",
+      "title": "testland/qa-skills",
+      "summary": "Testland QA skills for Claude: install-ready plugin packs built from testland/qa",
+      "description": "Testland QA skills for Claude: install-ready plugin packs built from testland/qa",
+      "url": "https://github.com/testland/qa-skills",
+      "source": "GitHub",
+      "category": "test-automation",
+      "publishedAt": "2026-10-29T11:02:31Z",
       "tags": [
         "test-automation"
       ],
@@ -125,7 +125,7 @@
       "tags": [
         "e2e-testing"
       ],
-      "stars": 255
+      "stars": 258
     },
     {
       "id": "github-6fd7da3b622ae73d",
