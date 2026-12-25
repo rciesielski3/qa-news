@@ -1,13 +1,54 @@
 {
-  "date": "2026-12-24",
-  "updatedAt": "2026-12-24T23:51:30.629Z",
+  "date": "2026-12-25",
+  "updatedAt": "2026-12-25T23:37:26.740Z",
   "sourcesScanned": 0,
   "storiesSelected": 10,
   "lede": "Daily brief highlighting news topics",
   "items": [
     {
+      "id": "infoq-42119a0952c3866f",
+      "title": "AWS Previews Database Cluster Groups for Aurora MySQL and PostgreSQL",
+      "summary": "AWS recently introduced Database Cluster Groups in preview for Aurora MySQL and PostgreSQL, allowing multiple independent database clusters to be managed as a single group. The feature coordinates upg...",
+      "description": "AWS recently introduced Database Cluster Groups in preview for Aurora MySQL and PostgreSQL, allowing multiple independent database clusters to be managed as a single group. The feature coordinates upgrades, maintenance, telemetry, and backups, including point-in-time recovery across clusters. By Renato Losio",
+      "url": "https://www.infoq.com/news/2026/12/aurora-database-cluster-groups/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "source": "InfoQ",
+      "category": "ai",
+      "publishedAt": "2026-12-25T07:09:00.000Z",
+      "tags": [
+        "database",
+        "sql",
+        "feature",
+        "ai"
+      ],
+      "score": 52,
+      "priority": "MEDIUM",
+      "reason": [
+        "recent"
+      ]
+    },
+    {
+      "id": "infoq-e7ab00f6a873428e",
+      "title": "Hardwood 1.1 Evolves the AI-Native Parquet Reader Into a Parallel Writer for Local and S3 Storage",
+      "summary": "Hardwood 1.1, a JVM library for Apache Parquet, adds multi-threaded writing to local storage and S3 alongside its existing reader. It includes faster reads, new format features such as ALP encoding, a...",
+      "description": "Hardwood 1.1, a JVM library for Apache Parquet, adds multi-threaded writing to local storage and S3 alongside its existing reader. It includes faster reads, new format features such as ALP encoding, and automated benchmarks that caught a performance regression. Upgrading requires handling breaking changes, and ALP and ColumnWriter remain experimental. By Olimpiu Pop",
+      "url": "https://www.infoq.com/news/2026/12/java-parquet-writer/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "source": "InfoQ",
+      "category": "tooling",
+      "publishedAt": "2026-12-25T06:06:00.000Z",
+      "tags": [
+        "performance",
+        "feature",
+        "ai"
+      ],
+      "score": 52,
+      "priority": "MEDIUM",
+      "reason": [
+        "recent"
+      ]
+    },
+    {
       "id": "infoq-97d90d8f8eccb7f4",
-      "title": "OpenFrogNano-4B is a Tiny Coding Agents Built Using Loop RL that Outperforms its Qwen3.5-4 Foundatio",
+      "title": "OpenFrogNano-4B is a Tiny Coding Agents Built Using Loop RL Outperforming its Qwen3.5-4 Foundation",
       "summary": "OpenFrogNano-4B is an open-source, 4-billion-parameter coding agent based on Qwen3.5-4. It reproduces and extends Microsoft's FrogNano-4B research by releasing the complete training pipeline, syntheti...",
       "description": "OpenFrogNano-4B is an open-source, 4-billion-parameter coding agent based on Qwen3.5-4. It reproduces and extends Microsoft's FrogNano-4B research by releasing the complete training pipeline, synthetic task datasets, and evaluation harness. By Sergio De Simone",
       "url": "https://www.infoq.com/news/2026/12/openfrognano-4b-coding-agent/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
@@ -17,11 +58,10 @@
       "tags": [
         "ai"
       ],
-      "score": 74,
+      "score": 70,
       "priority": "HIGH",
       "reason": [
-        "agent",
-        "recent"
+        "agent"
       ]
     },
     {
@@ -37,11 +77,10 @@
         "security",
         "ai"
       ],
-      "score": 83,
+      "score": 80,
       "priority": "HIGH",
       "reason": [
-        "security",
-        "recent"
+        "security"
       ]
     },
     {
@@ -57,11 +96,10 @@
         "testing",
         "ai"
       ],
-      "score": 77,
+      "score": 75,
       "priority": "HIGH",
       "reason": [
-        "testing",
-        "recent"
+        "testing"
       ]
     },
     {
@@ -76,11 +114,10 @@
       "tags": [
         "ai"
       ],
-      "score": 67,
+      "score": 65,
       "priority": "MEDIUM",
       "reason": [
-        "architecture",
-        "recent"
+        "architecture"
       ]
     },
     {
@@ -118,11 +155,10 @@
         "security",
         "ai"
       ],
-      "score": 72,
+      "score": 70,
       "priority": "HIGH",
       "reason": [
-        "release",
-        "recent"
+        "release"
       ]
     },
     {
@@ -139,11 +175,9 @@
         "react",
         "api"
       ],
-      "score": 52,
+      "score": 50,
       "priority": "MEDIUM",
-      "reason": [
-        "recent"
-      ]
+      "reason": []
     },
     {
       "id": "infoq-be1a97a18338a087",
@@ -161,44 +195,6 @@
       "priority": "HIGH",
       "reason": [
         "agent"
-      ]
-    },
-    {
-      "id": "infoq-5673c356efc65a53",
-      "title": "Exact: an AI-Native Language and Framework to Build Native Cross-Platform Apps",
-      "summary": "Created by the team behind the popular Expo framework for React, Exact is an \"agent native\", Rust-based framework for building cross-platform apps for iOS, Android, Linux, web, macOS, and other platfo...",
-      "description": "Created by the team behind the popular Expo framework for React, Exact is an \"agent native\", Rust-based framework for building cross-platform apps for iOS, Android, Linux, web, macOS, and other platforms from a single source. By Sergio De Simone",
-      "url": "https://www.infoq.com/news/2026/12/exact-cross-platform-apps/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "source": "InfoQ",
-      "category": "tooling",
-      "publishedAt": "2026-12-23T21:00:00.000Z",
-      "tags": [
-        "react",
-        "ai"
-      ],
-      "score": 70,
-      "priority": "HIGH",
-      "reason": [
-        "agent"
-      ]
-    },
-    {
-      "id": "ministry-of-testing-412199c754f91646",
-      "title": "No extra hot water available for my tea?",
-      "summary": "Spotted this when ordering tea at a cafe machine recently. Interesting that they seemed to be sold out of extra hot water!",
-      "description": "Spotted this when ordering tea at a cafe machine recently. Interesting that they seemed to be sold out of extra hot water!",
-      "url": "https://www.ministryoftesting.com/moments/no-extra-hot-water-available-for-my-tea",
-      "source": "Ministry of Testing",
-      "category": "ai",
-      "publishedAt": "2026-12-23T20:44:50.000Z",
-      "tags": [
-        "rest",
-        "ai"
-      ],
-      "score": 55,
-      "priority": "MEDIUM",
-      "reason": [
-        "Ministry of Testing"
       ]
     }
   ]

@@ -1,10 +1,51 @@
 {
-  "date": "2026-12-24",
-  "updatedAt": "2026-12-24T23:51:31.684Z",
+  "date": "2026-12-25",
+  "updatedAt": "2026-12-25T23:37:27.823Z",
   "articles": [
     {
+      "id": "infoq-42119a0952c3866f",
+      "title": "AWS Previews Database Cluster Groups for Aurora MySQL and PostgreSQL",
+      "summary": "AWS recently introduced Database Cluster Groups in preview for Aurora MySQL and PostgreSQL, allowing multiple independent database clusters to be managed as a single group. The feature coordinates upg...",
+      "description": "AWS recently introduced Database Cluster Groups in preview for Aurora MySQL and PostgreSQL, allowing multiple independent database clusters to be managed as a single group. The feature coordinates upgrades, maintenance, telemetry, and backups, including point-in-time recovery across clusters. By Renato Losio",
+      "url": "https://www.infoq.com/news/2026/12/aurora-database-cluster-groups/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "source": "InfoQ",
+      "category": "ai",
+      "publishedAt": "2026-12-25T07:09:00.000Z",
+      "tags": [
+        "database",
+        "sql",
+        "feature",
+        "ai"
+      ],
+      "score": 52,
+      "priority": "MEDIUM",
+      "reason": [
+        "recent"
+      ]
+    },
+    {
+      "id": "infoq-e7ab00f6a873428e",
+      "title": "Hardwood 1.1 Evolves the AI-Native Parquet Reader Into a Parallel Writer for Local and S3 Storage",
+      "summary": "Hardwood 1.1, a JVM library for Apache Parquet, adds multi-threaded writing to local storage and S3 alongside its existing reader. It includes faster reads, new format features such as ALP encoding, a...",
+      "description": "Hardwood 1.1, a JVM library for Apache Parquet, adds multi-threaded writing to local storage and S3 alongside its existing reader. It includes faster reads, new format features such as ALP encoding, and automated benchmarks that caught a performance regression. Upgrading requires handling breaking changes, and ALP and ColumnWriter remain experimental. By Olimpiu Pop",
+      "url": "https://www.infoq.com/news/2026/12/java-parquet-writer/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "source": "InfoQ",
+      "category": "tooling",
+      "publishedAt": "2026-12-25T06:06:00.000Z",
+      "tags": [
+        "performance",
+        "feature",
+        "ai"
+      ],
+      "score": 52,
+      "priority": "MEDIUM",
+      "reason": [
+        "recent"
+      ]
+    },
+    {
       "id": "infoq-97d90d8f8eccb7f4",
-      "title": "OpenFrogNano-4B is a Tiny Coding Agents Built Using Loop RL that Outperforms its Qwen3.5-4 Foundatio",
+      "title": "OpenFrogNano-4B is a Tiny Coding Agents Built Using Loop RL Outperforming its Qwen3.5-4 Foundation",
       "summary": "OpenFrogNano-4B is an open-source, 4-billion-parameter coding agent based on Qwen3.5-4. It reproduces and extends Microsoft's FrogNano-4B research by releasing the complete training pipeline, syntheti...",
       "description": "OpenFrogNano-4B is an open-source, 4-billion-parameter coding agent based on Qwen3.5-4. It reproduces and extends Microsoft's FrogNano-4B research by releasing the complete training pipeline, synthetic task datasets, and evaluation harness. By Sergio De Simone",
       "url": "https://www.infoq.com/news/2026/12/openfrognano-4b-coding-agent/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
@@ -14,11 +55,10 @@
       "tags": [
         "ai"
       ],
-      "score": 74,
+      "score": 70,
       "priority": "HIGH",
       "reason": [
-        "agent",
-        "recent"
+        "agent"
       ]
     },
     {
@@ -34,11 +74,10 @@
         "security",
         "ai"
       ],
-      "score": 83,
+      "score": 80,
       "priority": "HIGH",
       "reason": [
-        "security",
-        "recent"
+        "security"
       ]
     },
     {
@@ -54,11 +93,10 @@
         "testing",
         "ai"
       ],
-      "score": 77,
+      "score": 75,
       "priority": "HIGH",
       "reason": [
-        "testing",
-        "recent"
+        "testing"
       ]
     },
     {
@@ -73,11 +111,10 @@
       "tags": [
         "ai"
       ],
-      "score": 67,
+      "score": 65,
       "priority": "MEDIUM",
       "reason": [
-        "architecture",
-        "recent"
+        "architecture"
       ]
     },
     {
@@ -115,11 +152,10 @@
         "security",
         "ai"
       ],
-      "score": 72,
+      "score": 70,
       "priority": "HIGH",
       "reason": [
-        "release",
-        "recent"
+        "release"
       ]
     },
     {
@@ -136,11 +172,9 @@
         "react",
         "api"
       ],
-      "score": 52,
+      "score": 50,
       "priority": "MEDIUM",
-      "reason": [
-        "recent"
-      ]
+      "reason": []
     },
     {
       "id": "infoq-be1a97a18338a087",
@@ -7768,357 +7802,6 @@
       "source": "InfoQ",
       "category": "ai",
       "publishedAt": "2026-11-26T06:45:00.000Z",
-      "tags": [
-        "ai"
-      ],
-      "score": 70,
-      "priority": "HIGH",
-      "reason": [
-        "agent"
-      ]
-    },
-    {
-      "id": "ministry-of-testing-79e05ee017ed4619",
-      "title": "Dev got a fast car, now what?",
-      "summary": "I am seeing a lot of stress lately. Our product people are stressed, because the backlog is evaporating faster than 99 on a summers day. Our account managers are stressed because users...",
-      "description": "I am seeing a lot of stress lately. Our product people are stressed, because the backlog is evaporating faster than 99 on a summers day. Our account managers are stressed because users...",
-      "url": "https://www.ministryoftesting.com/moments/dev-got-a-fast-car-now-what",
-      "source": "Ministry of Testing",
-      "category": "engineering",
-      "publishedAt": "2026-11-25T22:06:19.000Z",
-      "tags": [],
-      "score": 55,
-      "priority": "MEDIUM",
-      "reason": [
-        "Ministry of Testing"
-      ]
-    },
-    {
-      "id": "ministry-of-testing-be86140e30219cb8",
-      "title": "From backlog to build log: why conversations still lead our community",
-      "summary": "Reflect on a year of community conversations, from podcasts and chapters to AI workflows, and why real voices still shape what we build next",
-      "description": "Reflect on a year of community conversations, from podcasts and chapters to AI workflows, and why real voices still shape what we build next",
-      "url": "https://www.ministryoftesting.com/media-sessions/from-backlog-to-build-log-why-conversations-still-lead-our-community",
-      "source": "Ministry of Testing",
-      "category": "tooling",
-      "publishedAt": "2026-11-25T18:20:00.000Z",
-      "tags": [
-        "ai"
-      ],
-      "score": 55,
-      "priority": "MEDIUM",
-      "reason": [
-        "Ministry of Testing"
-      ]
-    },
-    {
-      "id": "pragmatic-engineer-cbbac7c3e4543d8e",
-      "title": "How Anthropic builds software in 2026 with Katelyn Lesse",
-      "summary": "Katelyn Lesse explains how Anthropic rewrote Claude&#8217;s API in Rust and how AI agents are changing engineering at the company.",
-      "description": "Katelyn Lesse explains how Anthropic rewrote Claude&#8217;s API in Rust and how AI agents are changing engineering at the company.",
-      "url": "https://newsletter.pragmaticengineer.com/p/how-anthropic-builds-software-in",
-      "source": "Pragmatic Engineer",
-      "category": "ai",
-      "publishedAt": "2026-11-25T17:31:32.000Z",
-      "tags": [
-        "api",
-        "ai"
-      ],
-      "score": 80,
-      "priority": "HIGH",
-      "reason": [
-        "agent",
-        "Pragmatic Engineer"
-      ]
-    },
-    {
-      "id": "cypress-4703356ff494069c",
-      "title": "Cypress Ambassador Spotlight: Saran Kumar",
-      "summary": "Every strong community has people who show up for others. They answer the question in the channel, review the flaky test, and walk a new teammate through their first spec. The Cypress Ambassador progr...",
-      "description": "Every strong community has people who show up for others. They answer the question in the channel, review the flaky test, and walk a new teammate through their first spec. The Cypress Ambassador program recognizes those people, and our Ambassador Spotlight series introduces you to them: how they got into testing, what it has taught them, and what they&#x2019;d tell someone writing their first...",
-      "url": "https://www.cypress.io/blog/cypress-ambassador-spotlight-saran-kumar/",
-      "source": "Cypress",
-      "category": "test-automation",
-      "publishedAt": "2026-11-25T17:10:48.000Z",
-      "tags": [
-        "testing",
-        "cypress"
-      ],
-      "score": 90,
-      "priority": "CRITICAL",
-      "reason": [
-        "flaky",
-        "Cypress"
-      ]
-    },
-    {
-      "id": "infoq-bfdec6ec6ac8fe43",
-      "title": "DeepMind's Gemini Robotics 2.5 Aims to Make Robots Safer, More Dexterous, and Faster Learners",
-      "summary": "Google DeepMind introduced Gemini Robotics 2.5, a vision-language-action (VLA) model designed to improve robots' dexterity, reliability, and learning speed, while enabling safer operation in unstructu...",
-      "description": "Google DeepMind introduced Gemini Robotics 2.5, a vision-language-action (VLA) model designed to improve robots' dexterity, reliability, and learning speed, while enabling safer operation in unstructured real-world environments. By Sergio De Simone",
-      "url": "https://www.infoq.com/news/2026/11/deepmind-gemini-robotics-2-5/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "source": "InfoQ",
-      "category": "ai",
-      "publishedAt": "2026-11-25T17:00:00.000Z",
-      "tags": [
-        "ai"
-      ],
-      "score": 70,
-      "priority": "HIGH",
-      "reason": [
-        "reliab"
-      ]
-    },
-    {
-      "id": "ministry-of-testing-5482daf81e2ab27c",
-      "title": "From tester to engineering manager: Drew Pontikis on making the career change",
-      "summary": "Drew Pontikis shares his path from tester to communities of practice to engineering manager, and what quality people bring to leading teams.",
-      "description": "Drew Pontikis shares his path from tester to communities of practice to engineering manager, and what quality people bring to leading teams.",
-      "url": "https://www.ministryoftesting.com/media-sessions/from-tester-to-engineering-manager-drew-pontikis-on-making-the-career-change",
-      "source": "Ministry of Testing",
-      "category": "qa-practice",
-      "publishedAt": "2026-11-25T16:01:34.000Z",
-      "tags": [],
-      "score": 55,
-      "priority": "MEDIUM",
-      "reason": [
-        "Ministry of Testing"
-      ]
-    },
-    {
-      "id": "infoq-ef27df3c7fb4b44f",
-      "title": "GitHub Ditches CSS-in-JS for CSS Modules, Reports 55% Faster SSR after Three-Year Migration",
-      "summary": "GitHub migrated github.com from styled-components to CSS Modules over three years, reporting a 55% cut in server-side rendering time and 25% faster component initialisation. Primer components were con...",
-      "description": "GitHub migrated github.com from styled-components to CSS Modules over three years, reporting a 55% cut in server-side rendering time and 25% faster component initialisation. Primer components were converted behind feature flags, and about 7,760 sx prop usages were migrated with codemods and Copilot agents. Commenters questioned user impact and hashed class names. By Daniel Curtis",
-      "url": "https://www.infoq.com/news/2026/11/github-css-migration/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "source": "InfoQ",
-      "category": "engineering",
-      "publishedAt": "2026-11-25T15:29:00.000Z",
-      "tags": [
-        "github",
-        "feature"
-      ],
-      "score": 75,
-      "priority": "HIGH",
-      "reason": [
-        "migration"
-      ]
-    },
-    {
-      "id": "github-blog-7d5c43e3274406d0",
-      "title": "How to choose the next safe step in application modernization",
-      "summary": "Learn how to assess a legacy application, choose a bounded modernization step, and reuse the method with a GitHub Copilot agent skill. The post How to choose the next safe step in application moderniz...",
-      "description": "Learn how to assess a legacy application, choose a bounded modernization step, and reuse the method with a GitHub Copilot agent skill. The post How to choose the next safe step in application modernization appeared first on The GitHub Blog.",
-      "url": "https://github.blog/ai-and-ml/github-copilot/how-to-choose-the-next-safe-step-in-application-modernization/",
-      "source": "GitHub Blog",
-      "category": "ai",
-      "publishedAt": "2026-11-25T15:00:00.000Z",
-      "tags": [
-        "github",
-        "ai"
-      ],
-      "score": 70,
-      "priority": "HIGH",
-      "reason": [
-        "agent"
-      ]
-    },
-    {
-      "id": "github-blog-9c60ae96c5680390",
-      "title": "How to choose the next safe step in application modernization",
-      "summary": "Learn how to assess a legacy application, choose a bounded modernization step, and reuse the method with a GitHub Copilot agent skill. The post How to choose the next safe step in application moderniz...",
-      "description": "Learn how to assess a legacy application, choose a bounded modernization step, and reuse the method with a GitHub Copilot agent skill. The post How to choose the next safe step in application modernization appeared first on The GitHub Blog.",
-      "url": "https://blog.github.com/ai-and-ml/github-copilot/how-to-choose-the-next-safe-step-in-application-modernization/",
-      "source": "GitHub Blog",
-      "category": "ai",
-      "publishedAt": "2026-11-25T15:00:00.000Z",
-      "tags": [
-        "github",
-        "ai"
-      ],
-      "score": 70,
-      "priority": "HIGH",
-      "reason": [
-        "agent"
-      ]
-    },
-    {
-      "id": "ministry-of-testing-fcaf9ef02268ffc5",
-      "title": "Two part localisation articles on the WonderProxy blog ",
-      "summary": "The excellent Rahul Parwal has given us not one, but two articles on localisation available on the WonderProxy blog. In \"Part 1: How to test translated text when you don't speak the language\"...",
-      "description": "The excellent Rahul Parwal has given us not one, but two articles on localisation available on the WonderProxy blog. In \"Part 1: How to test translated text when you don't speak the language\"...",
-      "url": "https://www.ministryoftesting.com/moments/two-part-localisation-articles-on-the-wonderproxy-blog",
-      "source": "Ministry of Testing",
-      "category": "test-automation",
-      "publishedAt": "2026-11-25T14:49:04.000Z",
-      "tags": [
-        "ai"
-      ],
-      "score": 55,
-      "priority": "MEDIUM",
-      "reason": [
-        "Ministry of Testing"
-      ]
-    },
-    {
-      "id": "infoq-6db79341fcaefaec",
-      "title": "DoorDash Scales Dispatch 10x While Maintaining 99.99% Peak Availability",
-      "summary": "DoorDash has redesigned its real-time dispatch platform, replacing a monolithic optimization engine with a distributed architecture that separates coordination from computation. The new system deliver...",
-      "description": "DoorDash has redesigned its real-time dispatch platform, replacing a monolithic optimization engine with a distributed architecture that separates coordination from computation. The new system delivers 10x higher throughput and more than 99.99% peak availability. It also supports hybrid machine learning inference and multi-agent reinforcement learning to dynamically optimize delivery assignments.",
-      "url": "https://www.infoq.com/news/2026/11/doordash-dispatch-redesign/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "source": "InfoQ",
-      "category": "engineering",
-      "publishedAt": "2026-11-25T14:44:00.000Z",
-      "tags": [
-        "ai"
-      ],
-      "score": 65,
-      "priority": "MEDIUM",
-      "reason": [
-        "architecture"
-      ]
-    },
-    {
-      "id": "kent-beck-554e994e1ed406d8",
-      "title": "You Don’t Get Paid For What You Did, But For What You’re Going To Do",
-      "summary": "Not the first time I&#8217;ve seen this:",
-      "description": "Not the first time I&#8217;ve seen this:",
-      "url": "https://newsletter.kentbeck.com/p/you-dont-get-paid-for-what-you-did",
-      "source": "Kent Beck",
-      "category": "ai",
-      "publishedAt": "2026-11-25T14:36:09.000Z",
-      "tags": [
-        "ai"
-      ],
-      "score": 60,
-      "priority": "MEDIUM",
-      "reason": [
-        "Kent Beck"
-      ]
-    },
-    {
-      "id": "cloudflare-a9bc069d7df21121",
-      "title": "Introducing Search for Agents",
-      "summary": "Flip one toggle to make your site searchable by AI agents — complete with automatic content indexing, a discoverable search API, and native HTTP QUERY support.",
-      "description": "Flip one toggle to make your site searchable by AI agents — complete with automatic content indexing, a discoverable search API, and native HTTP QUERY support.",
-      "url": "https://blog.cloudflare.com/search-for-agents/",
-      "source": "Cloudflare",
-      "category": "ai",
-      "publishedAt": "2026-11-25T14:00:00.000Z",
-      "tags": [
-        "api",
-        "ai"
-      ],
-      "score": 70,
-      "priority": "HIGH",
-      "reason": [
-        "agent"
-      ]
-    },
-    {
-      "id": "infoq-dbba24a27db6807c",
-      "title": "Vercel Launched Experimental Board to Coordinate Tasks across Humans and Coding Agents",
-      "summary": "Vercel's experimental Board is a headless message store where people and coding agents claim leased tasks, declare dependencies, and sync threads with Slack, GitHub, and Linear. By Daniel Dominguez",
-      "description": "Vercel's experimental Board is a headless message store where people and coding agents claim leased tasks, declare dependencies, and sync threads with Slack, GitHub, and Linear. By Daniel Dominguez",
-      "url": "https://www.infoq.com/news/2026/11/vercel-board-agents/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "source": "InfoQ",
-      "category": "ai",
-      "publishedAt": "2026-11-25T13:57:00.000Z",
-      "tags": [
-        "github",
-        "ai"
-      ],
-      "score": 70,
-      "priority": "HIGH",
-      "reason": [
-        "agent"
-      ]
-    },
-    {
-      "id": "vitest-releases-915b51572fbae1f1",
-      "title": "v5.1.2",
-      "summary": "🐞 Bug Fixes Report global setup errors instead of \"no test files\" - by @jszumski and Claude Opus 5.5 in #12031 (b7572) Warn when projects attach the same file - by @sheremet-va in #12043 (5f884) brow...",
-      "description": "🐞 Bug Fixes Report global setup errors instead of \"no test files\" - by @jszumski and Claude Opus 5.5 in #12031 (b7572) Warn when projects attach the same file - by @sheremet-va in #12043 (5f884) browser: Don't fail trace when locator has no match for non-playwright providers - by @hi-ogawa and Claude Opus 5.5 in #11975 (f0500) Save failure screenshots per instance - by @sheremet-va in #12042...",
-      "url": "https://github.com/vitest-dev/vitest/releases/tag/v5.1.2",
-      "source": "Vitest Releases",
-      "category": "tooling",
-      "publishedAt": "2026-11-25T11:42:58.000Z",
-      "tags": [
-        "playwright",
-        "vitest",
-        "github",
-        "performance",
-        "update",
-        "bug",
-        "ai",
-        "release"
-      ],
-      "score": 50,
-      "priority": "MEDIUM",
-      "reason": []
-    },
-    {
-      "id": "storybook-releases-034ae93ce8740b21",
-      "title": "v10.6.9",
-      "summary": "10.6.9 Telemetry: Detect renderers of React Native, Astro and unlisted frameworks - #37678, thanks @ndelangen!",
-      "description": "10.6.9 Telemetry: Detect renderers of React Native, Astro and unlisted frameworks - #37678, thanks @ndelangen!",
-      "url": "https://github.com/storybookjs/storybook/releases/tag/v10.6.9",
-      "source": "Storybook Releases",
-      "category": "tooling",
-      "publishedAt": "2026-11-25T07:43:30.000Z",
-      "tags": [
-        "react",
-        "github",
-        "release"
-      ],
-      "score": 50,
-      "priority": "MEDIUM",
-      "reason": []
-    },
-    {
-      "id": "infoq-76a96105e6fccba6",
-      "title": "Rust 1.100 Ships the Never Type after Ten Years and Five Failed Attempts",
-      "summary": "Rust 1.100.0, released 12 November 2026, stabilises the never type (!) after ten years of work and makes Infallible an alias for it. The release also stabilises the core of the allocator API, adds Dro...",
-      "description": "Rust 1.100.0, released 12 November 2026, stabilises the never type (!) after ten years of work and makes Infallible an alias for it. The release also stabilises the core of the allocator API, adds DropGuard, and gives Cargo an opt-in dependency cooldown setting. Some critics note the allocator design still lacks inline storage support. By Daniel Curtis",
-      "url": "https://www.infoq.com/news/2026/11/rust-1-100-never-types/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "source": "InfoQ",
-      "category": "tooling",
-      "publishedAt": "2026-11-25T07:29:00.000Z",
-      "tags": [
-        "api",
-        "ai"
-      ],
-      "score": 70,
-      "priority": "HIGH",
-      "reason": [
-        "release"
-      ]
-    },
-    {
-      "id": "infoq-a74aed9be5b0ce35",
-      "title": "AWS Lambda Doubles Its Timeout to 30 Minutes After Eight Years at 15",
-      "summary": "AWS has raised the maximum timeout of on-demand Lambda Event Functions from 15 to 30 minutes in all commercial regions, with no opt-in and no new pricing. The limit had stood since 2018. AWS's post li...",
-      "description": "AWS has raised the maximum timeout of on-demand Lambda Event Functions from 15 to 30 minutes in all commercial regions, with no opt-in and no new pricing. The limit had stood since 2018. AWS's post lists the costs: twice the concurrency at the same request rate, three-hour SQS visibility timeouts, and Kafka mappings that must be recreated. Practitioners welcome it and ask what belongs elsewhere.",
-      "url": "https://www.infoq.com/news/2026/11/aws-lambda-30-minute-timeout/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "source": "InfoQ",
-      "category": "ai",
-      "publishedAt": "2026-11-25T07:02:00.000Z",
-      "tags": [
-        "ai"
-      ],
-      "score": 50,
-      "priority": "MEDIUM",
-      "reason": []
-    },
-    {
-      "id": "infoq-c2ca376e736db118",
-      "title": "QCon San Francisco 2026: Automating Spark Upgrades with Codex Agents at OpenAI",
-      "summary": "At QCon San Francisco 2026, Mouli Mukherjee, Engineering Manager for Data Infrastructure at OpenAI, argued that AI agents are most useful not for rebuilding a data platform, but for the open-ended ope...",
-      "description": "At QCon San Francisco 2026, Mouli Mukherjee, Engineering Manager for Data Infrastructure at OpenAI, argued that AI agents are most useful not for rebuilding a data platform, but for the open-ended operational work that is hard to turn into fixed playbooks. By Robert Krzaczyński",
-      "url": "https://www.infoq.com/news/2026/11/openai-spark-fleet/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "source": "InfoQ",
-      "category": "engineering",
-      "publishedAt": "2026-11-25T06:20:00.000Z",
       "tags": [
         "ai"
       ],
