@@ -1,7 +1,84 @@
 {
-  "date": "2026-12-25",
-  "updatedAt": "2026-12-25T23:37:26.740Z",
+  "date": "2026-12-26",
+  "updatedAt": "2026-12-26T23:05:16.957Z",
   "articles": [
+    {
+      "id": "infoq-51433fe04eb1d7fa",
+      "title": "Netflix at QCon AI NY 2026: One Infrastructure, Every Model",
+      "summary": "At QCon AI New York 2026, Netflix's Rajat Shah and Fan Yang described five years of consolidating ML inference onto one platform that serves about one million requests per second across more than 300 ...",
+      "description": "At QCon AI New York 2026, Netflix's Rajat Shah and Fan Yang described five years of consolidating ML inference onto one platform that serves about one million requests per second across more than 300 models. They covered moving inference out of the JVM, replacing the Switchboard router with Lightbulb, and adding a Kubernetes backend for models too large for one eight-GPU node. By Andrew Hoblitzell",
+      "url": "https://www.infoq.com/news/2026/12/netflix-ml-inference-platform/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "source": "InfoQ",
+      "category": "ai",
+      "publishedAt": "2026-12-26T20:19:00.000Z",
+      "tags": [
+        "kubernetes",
+        "ai"
+      ],
+      "score": 54,
+      "priority": "MEDIUM",
+      "reason": [
+        "recent"
+      ]
+    },
+    {
+      "id": "infoq-ff1770fa84506e12",
+      "title": "Cloudflare Infire is a Rust Inference Engine Designed for More Efficient GPU Utilization",
+      "summary": "Cloudflare open-sourced Infire, a Rust-based LLM inference engine built for Workers AI with the aim to improve GPU utilization, reduce inference costs, and increase throughput without compromising lat...",
+      "description": "Cloudflare open-sourced Infire, a Rust-based LLM inference engine built for Workers AI with the aim to improve GPU utilization, reduce inference costs, and increase throughput without compromising latency. Although Infire does not support the latest LLM architectures, Cloudflare is open-sourcing it as a reference implementation. By Sergio De Simone",
+      "url": "https://www.infoq.com/news/2026/12/cloudflare-infire-rust-inference/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "source": "InfoQ",
+      "category": "ai",
+      "publishedAt": "2026-12-26T10:00:00.000Z",
+      "tags": [
+        "ai",
+        "llm"
+      ],
+      "score": 72,
+      "priority": "HIGH",
+      "reason": [
+        "llm",
+        "recent"
+      ]
+    },
+    {
+      "id": "infoq-208da79d9dc8ab41",
+      "title": "Cloudflare Radar 2026: Bots Outnumber Humans, Claude Tops Agentic Requests, and PQ-TLS Reaches 73%",
+      "summary": "Cloudflare's 2026 Radar Year in Review reports that bots made up about 60% of HTML requests on its network. Automated requests rose 94% from January to November, while human requests rose 27%. Post-qu...",
+      "description": "Cloudflare's 2026 Radar Year in Review reports that bots made up about 60% of HTML requests on its network. Automated requests rose 94% from January to November, while human requests rose 27%. Post-quantum encryption covered 73% of human HTTPS connections. Of 137 outages, 102 stemmed from power failures, war or government action. By Olimpiu Pop",
+      "url": "https://www.infoq.com/news/2026/12/cloudflare-radar-2026/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "source": "InfoQ",
+      "category": "ai",
+      "publishedAt": "2026-12-26T07:07:00.000Z",
+      "tags": [
+        "ai"
+      ],
+      "score": 72,
+      "priority": "HIGH",
+      "reason": [
+        "agent",
+        "recent"
+      ]
+    },
+    {
+      "id": "infoq-5e262ffc58bcca32",
+      "title": "AWS Introduces Usage-Based EBS Storage and Multi-AZ Volumes",
+      "summary": "AWS has introduced two new features for Amazon EBS: Adaptive Volumes (gp3a and io2a), which charge based on the actual data stored rather than provisioned capacity, reducing storage costs for underuti...",
+      "description": "AWS has introduced two new features for Amazon EBS: Adaptive Volumes (gp3a and io2a), which charge based on the actual data stored rather than provisioned capacity, reducing storage costs for underutilized volumes. Multi-AZ volumes synchronously replicate data across two Availability Zones, providing zero data loss in the event of a failover. By Renato Losio",
+      "url": "https://www.infoq.com/news/2026/12/aws-ebs-adaptive-volumes/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "source": "InfoQ",
+      "category": "ai",
+      "publishedAt": "2026-12-26T05:09:00.000Z",
+      "tags": [
+        "feature",
+        "ai"
+      ],
+      "score": 52,
+      "priority": "MEDIUM",
+      "reason": [
+        "recent"
+      ]
+    },
     {
       "id": "infoq-42119a0952c3866f",
       "title": "AWS Previews Database Cluster Groups for Aurora MySQL and PostgreSQL",
@@ -17,11 +94,9 @@
         "feature",
         "ai"
       ],
-      "score": 52,
+      "score": 50,
       "priority": "MEDIUM",
-      "reason": [
-        "recent"
-      ]
+      "reason": []
     },
     {
       "id": "infoq-e7ab00f6a873428e",
@@ -37,11 +112,9 @@
         "feature",
         "ai"
       ],
-      "score": 52,
+      "score": 50,
       "priority": "MEDIUM",
-      "reason": [
-        "recent"
-      ]
+      "reason": []
     },
     {
       "id": "infoq-97d90d8f8eccb7f4",
@@ -115,83 +188,6 @@
       "priority": "MEDIUM",
       "reason": [
         "architecture"
-      ]
-    },
-    {
-      "id": "ministry-of-testing-0fb37cc8f47e9ae2",
-      "title": "🤖 The AI agent that deleted half a Jira board",
-      "summary": "😳 Picture this: you ask an AI agent to improve test coverage, and on day three about half your Jira items are gone.That happened to Maryna Didkovska's team. The agent didn't \"go evil\". Unclear user.....",
-      "description": "😳 Picture this: you ask an AI agent to improve test coverage, and on day three about half your Jira items are gone.That happened to Maryna Didkovska's team. The agent didn't \"go evil\". Unclear user...",
-      "url": "https://www.ministryoftesting.com/moments/the-ai-agent-that-deleted-half-a-jira-board",
-      "source": "Ministry of Testing",
-      "category": "ai",
-      "publishedAt": "2026-12-24T09:49:02.000Z",
-      "tags": [
-        "ai"
-      ],
-      "score": 102,
-      "priority": "CRITICAL",
-      "reason": [
-        "test coverage",
-        "agent",
-        "Ministry of Testing",
-        "recent"
-      ]
-    },
-    {
-      "id": "infoq-c10a64bc43010a9d",
-      "title": "Microsoft Ships WinApp CLI 0.9 with DevTools and Hot Reload for Microsoft.UI.Reactor",
-      "summary": "Microsoft has released WinApp CLI 0.9.0, the Windows App Development CLI, which remains in public preview. The release adds experimental DevTools, Hot Reload, and render profiling for Microsoft.UI.Rea...",
-      "description": "Microsoft has released WinApp CLI 0.9.0, the Windows App Development CLI, which remains in public preview. The release adds experimental DevTools, Hot Reload, and render profiling for Microsoft.UI.Reactor, a winapp ask command that searches WinUI samples and Microsoft Learn, AAC audio capture in UI recordings, per-run MSIX versions, and a security fix. By Almir Vuk",
-      "url": "https://www.infoq.com/news/2026/12/microsoft-winapp-cli-09/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "source": "InfoQ",
-      "category": "tooling",
-      "publishedAt": "2026-12-24T09:46:00.000Z",
-      "tags": [
-        "react",
-        "security",
-        "ai"
-      ],
-      "score": 70,
-      "priority": "HIGH",
-      "reason": [
-        "release"
-      ]
-    },
-    {
-      "id": "infoq-b8015991d89dff9b",
-      "title": "Skullet: A New Open-Source Library for Smart Skeleton States Across React, Vue, and Svelte",
-      "summary": "Skullet is an open-source library by Lochie Axon that generates skeleton loading states automatically. It measures content rendered unseen, using sample data, and traces a matching placeholder. It sup...",
-      "description": "Skullet is an open-source library by Lochie Axon that generates skeleton loading states automatically. It measures content rendered unseen, using sample data, and traces a matching placeholder. It supports React, Vue, Svelte and vanilla JavaScript. It is at version 0.0.3, so the API may change, and a known custom-skeleton labelling limitation exists. By Daniel Curtis",
-      "url": "https://www.infoq.com/news/2026/12/skullet-skeleton-loader-react/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "source": "InfoQ",
-      "category": "tooling",
-      "publishedAt": "2026-12-24T07:19:00.000Z",
-      "tags": [
-        "javascript",
-        "react",
-        "api"
-      ],
-      "score": 50,
-      "priority": "MEDIUM",
-      "reason": []
-    },
-    {
-      "id": "infoq-be1a97a18338a087",
-      "title": "QCon AI NY 2026: From One Agent to a Software Factory: Scaling AI Coding Agents Across Your Org",
-      "summary": "Databricks engineers described a software factory in which a lead agent coordinates role-based coding agents through a shared ticket board. They reported about 30% average cost savings from smart rout...",
-      "description": "Databricks engineers described a software factory in which a lead agent coordinates role-based coding agents through a shared ticket board. They reported about 30% average cost savings from smart routing and named codebase readiness as the main bottleneck. By Mark Silvester",
-      "url": "https://www.infoq.com/news/2026/12/databricks-software-factory/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "source": "InfoQ",
-      "category": "ai",
-      "publishedAt": "2026-12-23T22:00:00.000Z",
-      "tags": [
-        "ai"
-      ],
-      "score": 70,
-      "priority": "HIGH",
-      "reason": [
-        "agent"
       ]
     }
   ]
