@@ -1,7 +1,87 @@
 {
-  "date": "2026-12-26",
-  "updatedAt": "2026-12-26T23:05:18.759Z",
+  "date": "2026-12-27",
+  "updatedAt": "2026-12-27T23:20:36.585Z",
   "items": [
+    {
+      "id": "infoq-3d2731fc23039709",
+      "title": "Google Enhances AI-Assisted Android Development with Android CLI and Skills Updates",
+      "summary": "Google has expanded the Android CLI and the Android skills repository to enhance AI-assisted Android development across the whole development lifecycle, from UI implementation and testing to debugging...",
+      "description": "Google has expanded the Android CLI and the Android skills repository to enhance AI-assisted Android development across the whole development lifecycle, from UI implementation and testing to debugging, performance analysis, security, and Google Play compliance. By Sergio De Simone",
+      "url": "https://www.infoq.com/news/2026/12/android-cli-skills-updates/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "source": "InfoQ",
+      "category": "qa-practice",
+      "publishedAt": "2026-12-27T19:00:00.000Z",
+      "tags": [
+        "testing",
+        "performance",
+        "security",
+        "update",
+        "bug",
+        "ai"
+      ],
+      "score": 79,
+      "priority": "HIGH",
+      "reason": [
+        "testing",
+        "recent"
+      ]
+    },
+    {
+      "id": "infoq-fcaaa1fa049e2022",
+      "title": "Bend 2: A New Fast Language for LLMs With Lean-Like Proofs That Compiles Seamlessly to CPUs and GPUs",
+      "summary": "Victor Taelin, a functional programming researcher, presented Bend 2 at the SF Lean Meetup. Bend 2 is a Python-like language with automatic parallelism that compiles straight to native machine code or...",
+      "description": "Victor Taelin, a functional programming researcher, presented Bend 2 at the SF Lean Meetup. Bend 2 is a Python-like language with automatic parallelism that compiles straight to native machine code or GPU kernels with minimal engineering effort, e.g., no threads, locks, mutexes, CUDA, Metal abstractions in the code. By Bruno Couriol",
+      "url": "https://www.infoq.com/news/2026/12/bend-formal-autoresearch-loops/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "source": "InfoQ",
+      "category": "ai",
+      "publishedAt": "2026-12-27T11:18:00.000Z",
+      "tags": [
+        "python",
+        "ai",
+        "llm"
+      ],
+      "score": 72,
+      "priority": "HIGH",
+      "reason": [
+        "llm",
+        "recent"
+      ]
+    },
+    {
+      "id": "infoq-5c4fe6998c8c240a",
+      "title": "Do You Know What Claude Installs on Your Local Machine While You’re Not Looking?",
+      "summary": "Giorgio Natili's audit of Claude Desktop on macOS found 23.6 GB of local data, including a 19 GB Ubuntu virtual machine used by Cowork mode. Only about 318 MB was user work. Deleting the VM's root ima...",
+      "description": "Giorgio Natili's audit of Claude Desktop on macOS found 23.6 GB of local data, including a 19 GB Ubuntu virtual machine used by Cowork mode. Only about 318 MB was user work. Deleting the VM's root image only triggers a rebuild. Natili recommends extracting session outputs and configurations before removing the session disk. By Olimpiu Pop",
+      "url": "https://www.infoq.com/news/2026/12/claude-local-machine/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "source": "InfoQ",
+      "category": "ai",
+      "publishedAt": "2026-12-27T06:06:00.000Z",
+      "tags": [],
+      "score": 52,
+      "priority": "MEDIUM",
+      "reason": [
+        "recent"
+      ]
+    },
+    {
+      "id": "infoq-8a9b0f1998ab1512",
+      "title": "Evil Martians Study Finds Static Types Do Not Help Agents Solve More Coding Problems",
+      "summary": "Evil Martians recently published an empirical study concluding that static types may not alter agents’ ability to solve coding problems (i.e., the pass rate). While the conclusion may or may not exten...",
+      "description": "Evil Martians recently published an empirical study concluding that static types may not alter agents’ ability to solve coding problems (i.e., the pass rate). While the conclusion may or may not extend beyond the studied samples, it encourages developers to contrast their assumptions regarding coding agents with the available evidence. By Bruno Couriol",
+      "url": "https://www.infoq.com/news/2026/12/types-make-agents-no-better/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "source": "InfoQ",
+      "category": "ai",
+      "publishedAt": "2026-12-27T00:40:00.000Z",
+      "tags": [
+        "ai"
+      ],
+      "score": 71,
+      "priority": "HIGH",
+      "reason": [
+        "agent",
+        "recent"
+      ]
+    },
     {
       "id": "infoq-51433fe04eb1d7fa",
       "title": "Netflix at QCon AI NY 2026: One Infrastructure, Every Model",
@@ -15,11 +95,9 @@
         "kubernetes",
         "ai"
       ],
-      "score": 54,
+      "score": 50,
       "priority": "MEDIUM",
-      "reason": [
-        "recent"
-      ]
+      "reason": []
     },
     {
       "id": "infoq-ff1770fa84506e12",
@@ -34,11 +112,10 @@
         "ai",
         "llm"
       ],
-      "score": 72,
+      "score": 70,
       "priority": "HIGH",
       "reason": [
-        "llm",
-        "recent"
+        "llm"
       ]
     },
     {
@@ -53,11 +130,10 @@
       "tags": [
         "ai"
       ],
-      "score": 72,
+      "score": 70,
       "priority": "HIGH",
       "reason": [
-        "agent",
-        "recent"
+        "agent"
       ]
     },
     {
@@ -73,11 +149,9 @@
         "feature",
         "ai"
       ],
-      "score": 52,
+      "score": 50,
       "priority": "MEDIUM",
-      "reason": [
-        "recent"
-      ]
+      "reason": []
     },
     {
       "id": "infoq-42119a0952c3866f",
@@ -7544,181 +7618,6 @@
       "reason": [
         "mcp"
       ]
-    },
-    {
-      "id": "ministry-of-testing-908ed106c09c56e1",
-      "title": "Showing up and shutting down: The importance of community conversations and the rise of cyber attacks",
-      "summary": "A look at personal growth, community contributions, cybersecurity concerns, and the importance of trust, collaboration, and empowerment in quality engineering.",
-      "description": "A look at personal growth, community contributions, cybersecurity concerns, and the importance of trust, collaboration, and empowerment in quality engineering.",
-      "url": "https://www.ministryoftesting.com/media-sessions/showing-up-and-shutting-down-the-importance-of-community-conversations-and-the-rise-of-cyber-attacks",
-      "source": "Ministry of Testing",
-      "category": "qa-practice",
-      "publishedAt": "2026-11-27T15:39:12.000Z",
-      "tags": [
-        "security"
-      ],
-      "score": 85,
-      "priority": "HIGH",
-      "reason": [
-        "security",
-        "Ministry of Testing"
-      ]
-    },
-    {
-      "id": "infoq-7b849e27159a03c0",
-      "title": "Meta Brings Code Review Auto-Approval More Mainstream with PyTorch GreenLight",
-      "summary": "PyTorch now lets an AI reviewer approve pull requests from its own maintainers. GreenLight is an open-source take on RADAR, the system Meta uses to auto-land low-risk diffs after safety checks, a risk...",
-      "description": "PyTorch now lets an AI reviewer approve pull requests from its own maintainers. GreenLight is an open-source take on RADAR, the system Meta uses to auto-land low-risk diffs after safety checks, a risk score and an LLM review. OpenAI, Anthropic and Sonar describe similar ways to automate approval while keeping humans on risky changes. By Andrew Hoblitzell",
-      "url": "https://www.infoq.com/news/2026/11/uber-agent-spend-steady/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "source": "InfoQ",
-      "category": "ai",
-      "publishedAt": "2026-11-27T14:36:00.000Z",
-      "tags": [
-        "ai",
-        "llm"
-      ],
-      "score": 70,
-      "priority": "HIGH",
-      "reason": [
-        "code review"
-      ]
-    },
-    {
-      "id": "infoq-ed98b77202f7f3b7",
-      "title": "Netflix Builds Quasar to Measure the Blast Radius of Library API Changes",
-      "summary": "Netflix developed Quasar, an internal tool that combines semantic code indexing and API comparisons to identify downstream consumers affected by library changes. Using SCIP, Amazon S3, and Athena, it ...",
-      "description": "Netflix developed Quasar, an internal tool that combines semantic code indexing and API comparisons to identify downstream consumers affected by library changes. Using SCIP, Amazon S3, and Athena, it traces API references across repositories, helping maintainers assess migration impact and make informed release decisions. Netflix is also exploring agent-assisted consumer migrations.",
-      "url": "https://www.infoq.com/news/2026/11/netflix-quasar-api-impact/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "source": "InfoQ",
-      "category": "tooling",
-      "publishedAt": "2026-11-27T14:35:00.000Z",
-      "tags": [
-        "api",
-        "ai"
-      ],
-      "score": 50,
-      "priority": "MEDIUM",
-      "reason": []
-    },
-    {
-      "id": "ministry-of-testing-06b28dbcaa2b5a64",
-      "title": "MoT Leeds Retrospective 2026 ",
-      "summary": "Firstly, a huge thank you to Hippo for their ongoing support. We really appreciate everything you do. Secondly, thanks to my co-hosts Scott and Colin for all your contributions. Yesterday we h...",
-      "description": "Firstly, a huge thank you to Hippo for their ongoing support. We really appreciate everything you do. Secondly, thanks to my co-hosts Scott and Colin for all your contributions. Yesterday we h...",
-      "url": "https://www.ministryoftesting.com/moments/mot-leeds-retrospective-2026",
-      "source": "Ministry of Testing",
-      "category": "engineering",
-      "publishedAt": "2026-11-27T14:22:23.000Z",
-      "tags": [],
-      "score": 55,
-      "priority": "MEDIUM",
-      "reason": [
-        "Ministry of Testing"
-      ]
-    },
-    {
-      "id": "ministry-of-testing-3e8212f0a2288154",
-      "title": "Lean lager with MoT Edinburgh ",
-      "summary": "On Thursday 26th November, several folk from MoT Edinburgh met up for a fun social event with a lean coffee approach to keep the conversation flowing. We talked about AI, automation, careers, acces...",
-      "description": "On Thursday 26th November, several folk from MoT Edinburgh met up for a fun social event with a lean coffee approach to keep the conversation flowing. We talked about AI, automation, careers, acces...",
-      "url": "https://www.ministryoftesting.com/moments/lean-lager-with-mot-edinburgh",
-      "source": "Ministry of Testing",
-      "category": "engineering",
-      "publishedAt": "2026-11-27T13:05:13.000Z",
-      "tags": [
-        "automation",
-        "ai"
-      ],
-      "score": 80,
-      "priority": "HIGH",
-      "reason": [
-        "automation",
-        "Ministry of Testing"
-      ]
-    },
-    {
-      "id": "infoq-f06a46ba7fbf85ef",
-      "title": "Grafana Begins its Biggest UI Refresh Since Version 7",
-      "summary": "Grafana Labs has introduced the first phase of its biggest visual refresh since Grafana 7, bringing updated themes, more consistent interface components, and improved visual hierarchy to its observabi...",
-      "description": "Grafana Labs has introduced the first phase of its biggest visual refresh since Grafana 7, bringing updated themes, more consistent interface components, and improved visual hierarchy to its observability platform. By Craig Risi",
-      "url": "https://www.infoq.com/news/2026/11/grfana-ui-refresh/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "source": "InfoQ",
-      "category": "tooling",
-      "publishedAt": "2026-11-27T12:00:00.000Z",
-      "tags": [
-        "update",
-        "ai"
-      ],
-      "score": 50,
-      "priority": "MEDIUM",
-      "reason": []
-    },
-    {
-      "id": "ministry-of-testing-c007fa262df57312",
-      "title": "Push your agents towards self improvement",
-      "summary": "Your daily reminder, to purposefully pay attention to how your coding agent, ai reviewers, and other agentic helpers are working for you, and question it. Claude (and others I imagine), will carry ...",
-      "description": "Your daily reminder, to purposefully pay attention to how your coding agent, ai reviewers, and other agentic helpers are working for you, and question it. Claude (and others I imagine), will carry ...",
-      "url": "https://www.ministryoftesting.com/moments/push-your-agents-towards-self-improvement",
-      "source": "Ministry of Testing",
-      "category": "ai",
-      "publishedAt": "2026-11-27T11:14:18.000Z",
-      "tags": [
-        "ai"
-      ],
-      "score": 75,
-      "priority": "HIGH",
-      "reason": [
-        "agent",
-        "Ministry of Testing"
-      ]
-    },
-    {
-      "id": "ministry-of-testing-f0cf1145be39e8b3",
-      "title": "Your art lessons didn't start in the classroom",
-      "summary": "A lovely reminder from another Esso advert today that you don't start learning at school.You can be practising skills and learning essential knowledge in unofficial ways.Whether it's drawing on the...",
-      "description": "A lovely reminder from another Esso advert today that you don't start learning at school.You can be practising skills and learning essential knowledge in unofficial ways.Whether it's drawing on the...",
-      "url": "https://www.ministryoftesting.com/moments/your-art-lessons-didn-t-start-in-the-classroom",
-      "source": "Ministry of Testing",
-      "category": "engineering",
-      "publishedAt": "2026-11-27T10:43:18.000Z",
-      "tags": [],
-      "score": 55,
-      "priority": "MEDIUM",
-      "reason": [
-        "Ministry of Testing"
-      ]
-    },
-    {
-      "id": "infoq-3d490fee61cf8071",
-      "title": "Article: Engineering Reliable Telematics from Smartphone Sensors",
-      "summary": "Smartphones make telematics more accessible by combining location, motion sensors, computing power, and connectivity in a single device. But the convenience comes with a trade-off: device placement va...",
-      "description": "Smartphones make telematics more accessible by combining location, motion sensors, computing power, and connectivity in a single device. But the convenience comes with a trade-off: device placement varies, sampling behavior is managed by the mobile platform, and measurements have different timing and coordinate semantics. This article explores a six-stage architecture to address these challenges.",
-      "url": "https://www.infoq.com/articles/engineering-reliable-smartphone-sensor-telematics/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "source": "InfoQ",
-      "category": "engineering",
-      "publishedAt": "2026-11-27T09:00:00.000Z",
-      "tags": [],
-      "score": 70,
-      "priority": "HIGH",
-      "reason": [
-        "reliab"
-      ]
-    },
-    {
-      "id": "infoq-7096794d50d66fb3",
-      "title": "Mozilla Partners with Mistral to Bring Open-Weight AI Models to Firefox Smart Window",
-      "summary": "Mozilla has partnered with Mistral AI to offer Mistral Small 4, an open-weight model, in Firefox's Smart Window AI assistant, now in beta. It is recommended for users in France, the US and Canada. Use...",
-      "description": "Mozilla has partnered with Mistral AI to offer Mistral Small 4, an open-weight model, in Firefox's Smart Window AI assistant, now in beta. It is recommended for users in France, the US and Canada. Users can choose among several models, and Mistral agreed to zero data retention. Beta feedback is mixed. By Daniel Curtis",
-      "url": "https://www.infoq.com/news/2026/11/mozilla-mistral-ai-smart-window/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "source": "InfoQ",
-      "category": "ai",
-      "publishedAt": "2026-11-27T06:58:00.000Z",
-      "tags": [
-        "ai"
-      ],
-      "score": 50,
-      "priority": "MEDIUM",
-      "reason": []
     }
   ]
 }
