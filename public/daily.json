@@ -1,62 +1,132 @@
 {
-  "date": "2026-12-27",
-  "updatedAt": "2026-12-27T23:20:35.304Z",
+  "date": "2026-12-29",
+  "updatedAt": "2026-12-29T02:40:25.211Z",
   "articles": [
     {
-      "id": "infoq-3d2731fc23039709",
-      "title": "Google Enhances AI-Assisted Android Development with Android CLI and Skills Updates",
-      "summary": "Google has expanded the Android CLI and the Android skills repository to enhance AI-assisted Android development across the whole development lifecycle, from UI implementation and testing to debugging...",
-      "description": "Google has expanded the Android CLI and the Android skills repository to enhance AI-assisted Android development across the whole development lifecycle, from UI implementation and testing to debugging, performance analysis, security, and Google Play compliance. By Sergio De Simone",
-      "url": "https://www.infoq.com/news/2026/12/android-cli-skills-updates/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "source": "InfoQ",
-      "category": "qa-practice",
-      "publishedAt": "2026-12-27T19:00:00.000Z",
-      "tags": [
-        "testing",
-        "performance",
-        "security",
-        "update",
-        "bug",
-        "ai"
-      ],
-      "score": 79,
-      "priority": "HIGH",
-      "reason": [
-        "testing",
-        "recent"
-      ]
-    },
-    {
-      "id": "infoq-fcaaa1fa049e2022",
-      "title": "Bend 2: A New Fast Language for LLMs With Lean-Like Proofs That Compiles Seamlessly to CPUs and GPUs",
-      "summary": "Victor Taelin, a functional programming researcher, presented Bend 2 at the SF Lean Meetup. Bend 2 is a Python-like language with automatic parallelism that compiles straight to native machine code or...",
-      "description": "Victor Taelin, a functional programming researcher, presented Bend 2 at the SF Lean Meetup. Bend 2 is a Python-like language with automatic parallelism that compiles straight to native machine code or GPU kernels with minimal engineering effort, e.g., no threads, locks, mutexes, CUDA, Metal abstractions in the code. By Bruno Couriol",
-      "url": "https://www.infoq.com/news/2026/12/bend-formal-autoresearch-loops/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "id": "infoq-9ac46036b14f7c00",
+      "title": "Java News Roundup: TomEE 11, GlassFish, Hardwood, Multik, Jakarta Agentic AI, jHive, Jersey",
+      "summary": "This week's Java roundup for December 21st, 2026, features news highlighting: the GA release of Apache TomEE 11; point releases of Hardwood and Multik; maintenance releases of Micronaut and Keycloak; ...",
+      "description": "This week's Java roundup for December 21st, 2026, features news highlighting: the GA release of Apache TomEE 11; point releases of Hardwood and Multik; maintenance releases of Micronaut and Keycloak; the first release candidate of Jakarta Agentic AI 1.0; milestone releases of GlassFish 9.0 and Eclipse Jersey 5.0; Quakus support for Bazel; and introducing jHive, a neural network and LLM project.",
+      "url": "https://www.infoq.com/news/2026/12/java-news-roundup-dec21-2026/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
       "source": "InfoQ",
       "category": "ai",
-      "publishedAt": "2026-12-27T11:18:00.000Z",
+      "publishedAt": "2026-12-28T19:00:00.000Z",
       "tags": [
-        "python",
+        "feature",
         "ai",
         "llm"
       ],
-      "score": 72,
-      "priority": "HIGH",
+      "score": 93,
+      "priority": "CRITICAL",
       "reason": [
-        "llm",
+        "agent",
+        "release",
         "recent"
       ]
     },
     {
-      "id": "infoq-5c4fe6998c8c240a",
-      "title": "Do You Know What Claude Installs on Your Local Machine While You’re Not Looking?",
-      "summary": "Giorgio Natili's audit of Claude Desktop on macOS found 23.6 GB of local data, including a 19 GB Ubuntu virtual machine used by Cowork mode. Only about 318 MB was user work. Deleting the VM's root ima...",
-      "description": "Giorgio Natili's audit of Claude Desktop on macOS found 23.6 GB of local data, including a 19 GB Ubuntu virtual machine used by Cowork mode. Only about 318 MB was user work. Deleting the VM's root image only triggers a rebuild. Natili recommends extracting session outputs and configurations before removing the session disk. By Olimpiu Pop",
-      "url": "https://www.infoq.com/news/2026/12/claude-local-machine/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "source": "InfoQ",
+      "id": "netflix-techblog-7b9dde763949f34c",
+      "title": "From Nine Hours to One: Rethinking How Netflix Runs Machine Learning on its Catalog",
+      "summary": "How we rebuilt the platform that runs machine learning over every title Netflix receives — creating assets like artwork, clips and synopses, and extracting insights like tags and maturity ratings — an...",
+      "description": "How we rebuilt the platform that runs machine learning over every title Netflix receives — creating assets like artwork, clips and synopses, and extracting insights like tags and maturity ratings — and found that most of our pipeline was waiting.Dewang Sultania, Harry Singh, Victor Chiapaikeo, Obi-Ike Nwoke, Benjamin KleinEvery title on Netflix needs promotional and descriptive material around...",
+      "url": "https://netflixtechblog.com/from-nine-hours-to-one-rethinking-how-netflix-runs-machine-learning-on-its-catalog-3c697eeed4e4?source=rss----2615bd06b42e---4",
+      "source": "Netflix TechBlog",
+      "category": "qa-practice",
+      "publishedAt": "2026-12-28T16:47:45.000Z",
+      "tags": [
+        "python",
+        "testing",
+        "github",
+        "api",
+        "rest",
+        "sql",
+        "feature",
+        "bug",
+        "ai",
+        "machine-learning"
+      ],
+      "score": 63,
+      "priority": "MEDIUM",
+      "reason": [
+        "Netflix",
+        "recent"
+      ]
+    },
+    {
+      "id": "github-blog-4ce32e5154aa2fd7",
+      "title": "Re-architecting GitHub’s DNS: Building a simpler, more resilient stack",
+      "summary": "When an internal DNS lookup failed at GitHub, identifying the root cause wasn't always straightforward. A problem in the resolver, authoritative DNS server, or record synchronization system could pro…...",
+      "description": "When an internal DNS lookup failed at GitHub, identifying the root cause wasn't always straightforward. A problem in the resolver, authoritative DNS server, or record synchronization system could pro… The post Re-architecting GitHub’s DNS: Building a simpler, more resilient stack appeared first on The GitHub Blog.",
+      "url": "https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack/",
+      "source": "GitHub Blog",
       "category": "ai",
-      "publishedAt": "2026-12-27T06:06:00.000Z",
+      "publishedAt": "2026-12-28T16:00:00.000Z",
+      "tags": [
+        "github",
+        "ai"
+      ],
+      "score": 53,
+      "priority": "MEDIUM",
+      "reason": [
+        "recent"
+      ]
+    },
+    {
+      "id": "kent-beck-54bdffa44e256faf",
+      "title": "Human Need: Economics OrXX Through Humanity",
+      "summary": "(Can&#8217;t put strikethroughs in Substack titles.)",
+      "description": "(Can&#8217;t put strikethroughs in Substack titles.)",
+      "url": "https://newsletter.kentbeck.com/p/human-need-economics-orxx-through",
+      "source": "Kent Beck",
+      "category": "engineering",
+      "publishedAt": "2026-12-28T15:42:30.000Z",
       "tags": [],
+      "score": 63,
+      "priority": "MEDIUM",
+      "reason": [
+        "Kent Beck",
+        "recent"
+      ]
+    },
+    {
+      "id": "cypress-f8b1b1f7362bf34c",
+      "title": "Put a time limit on every Cypress test with testTimeout",
+      "summary": "Cypress 16.6.0 adds testTimeout, a configuration option that fails a test once the test and its hooks run past a limit you choose. Learn how to set it, how hooks share the clock, and how to pick a val...",
+      "description": "Cypress 16.6.0 adds testTimeout, a configuration option that fails a test once the test and its hooks run past a limit you choose. Learn how to set it, how hooks share the clock, and how to pick a value.",
+      "url": "https://www.cypress.io/blog/put-a-time-limit-on-every-cypress-test-with-testtimeout/",
+      "source": "Cypress",
+      "category": "test-automation",
+      "publishedAt": "2026-12-28T15:40:16.000Z",
+      "tags": [
+        "cypress",
+        "ai"
+      ],
+      "score": 63,
+      "priority": "MEDIUM",
+      "reason": [
+        "Cypress",
+        "recent"
+      ]
+    },
+    {
+      "id": "storybook-releases-0ea2928bf9352a24",
+      "title": "v11.1.2",
+      "summary": "11.1.2 Addon A11y: Wait for animations before running automatic checks - #38510, thanks @Shigeyuki-fukuda! Addon Vitest: Add a reporter option to test run - #38260, thanks @obvious-autobuild! Addon Vi...",
+      "description": "11.1.2 Addon A11y: Wait for animations before running automatic checks - #38510, thanks @Shigeyuki-fukuda! Addon Vitest: Add a reporter option to test run - #38260, thanks @obvious-autobuild! Addon Vitest: Include the causes of a failed test run in test-run output - #38486, thanks @Andresv409! Addon-Docs: Keep inline code over several lines inline in Markdown - #38506, thanks @MaksymKuzenko!",
+      "url": "https://github.com/storybookjs/storybook/releases/tag/v11.1.2",
+      "source": "Storybook Releases",
+      "category": "tooling",
+      "publishedAt": "2026-12-28T14:14:50.000Z",
+      "tags": [
+        "typescript",
+        "react",
+        "vitest",
+        "github",
+        "api",
+        "update",
+        "ai",
+        "release"
+      ],
       "score": 52,
       "priority": "MEDIUM",
       "reason": [
@@ -64,131 +134,78 @@
       ]
     },
     {
-      "id": "infoq-8a9b0f1998ab1512",
-      "title": "Evil Martians Study Finds Static Types Do Not Help Agents Solve More Coding Problems",
-      "summary": "Evil Martians recently published an empirical study concluding that static types may not alter agents’ ability to solve coding problems (i.e., the pass rate). While the conclusion may or may not exten...",
-      "description": "Evil Martians recently published an empirical study concluding that static types may not alter agents’ ability to solve coding problems (i.e., the pass rate). While the conclusion may or may not extend beyond the studied samples, it encourages developers to contrast their assumptions regarding coding agents with the available evidence. By Bruno Couriol",
-      "url": "https://www.infoq.com/news/2026/12/types-make-agents-no-better/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "id": "infoq-71d434a5ff3c5b40",
+      "title": "Grab Redesigns Shared Merchant Data Service to Contain Cascading Failures",
+      "summary": "Grab redesigned its Merchant Data Service to contain cache failures using admission control, workload isolation, circuit breakers, traffic controls, and client-side caching to protect critical reads a...",
+      "description": "Grab redesigned its Merchant Data Service to contain cache failures using admission control, workload isolation, circuit breakers, traffic controls, and client-side caching to protect critical reads and limit cascading failures. By Leela Kumili",
+      "url": "https://www.infoq.com/news/2026/12/grab-merchant-data-resilience/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
       "source": "InfoQ",
       "category": "ai",
-      "publishedAt": "2026-12-27T00:40:00.000Z",
+      "publishedAt": "2026-12-28T14:08:00.000Z",
       "tags": [
         "ai"
       ],
-      "score": 71,
-      "priority": "HIGH",
+      "score": 52,
+      "priority": "MEDIUM",
       "reason": [
-        "agent",
         "recent"
       ]
     },
     {
-      "id": "infoq-51433fe04eb1d7fa",
-      "title": "Netflix at QCon AI NY 2026: One Infrastructure, Every Model",
-      "summary": "At QCon AI New York 2026, Netflix's Rajat Shah and Fan Yang described five years of consolidating ML inference onto one platform that serves about one million requests per second across more than 300 ...",
-      "description": "At QCon AI New York 2026, Netflix's Rajat Shah and Fan Yang described five years of consolidating ML inference onto one platform that serves about one million requests per second across more than 300 models. They covered moving inference out of the JVM, replacing the Switchboard router with Lightbulb, and adding a Kubernetes backend for models too large for one eight-GPU node. By Andrew Hoblitzell",
-      "url": "https://www.infoq.com/news/2026/12/netflix-ml-inference-platform/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "id": "infoq-77612eb087552d7e",
+      "title": "Uber Automates Production Failover Testing to Strengthen Service Resilience",
+      "summary": "Uber has developed a way to continuously test whether its production services can survive regional failovers, using live traffic rather than relying solely on large-scale disaster recovery exercises o...",
+      "description": "Uber has developed a way to continuously test whether its production services can survive regional failovers, using live traffic rather than relying solely on large-scale disaster recovery exercises or simulated workloads. By Craig Risi",
+      "url": "https://www.infoq.com/news/2026/12/uber-failover-testing/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
       "source": "InfoQ",
-      "category": "ai",
-      "publishedAt": "2026-12-26T20:19:00.000Z",
+      "category": "engineering",
+      "publishedAt": "2026-12-28T12:00:00.000Z",
       "tags": [
-        "kubernetes",
+        "testing",
         "ai"
       ],
-      "score": 50,
-      "priority": "MEDIUM",
-      "reason": []
-    },
-    {
-      "id": "infoq-ff1770fa84506e12",
-      "title": "Cloudflare Infire is a Rust Inference Engine Designed for More Efficient GPU Utilization",
-      "summary": "Cloudflare open-sourced Infire, a Rust-based LLM inference engine built for Workers AI with the aim to improve GPU utilization, reduce inference costs, and increase throughput without compromising lat...",
-      "description": "Cloudflare open-sourced Infire, a Rust-based LLM inference engine built for Workers AI with the aim to improve GPU utilization, reduce inference costs, and increase throughput without compromising latency. Although Infire does not support the latest LLM architectures, Cloudflare is open-sourcing it as a reference implementation. By Sergio De Simone",
-      "url": "https://www.infoq.com/news/2026/12/cloudflare-infire-rust-inference/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "source": "InfoQ",
-      "category": "ai",
-      "publishedAt": "2026-12-26T10:00:00.000Z",
-      "tags": [
-        "ai",
-        "llm"
-      ],
-      "score": 70,
+      "score": 77,
       "priority": "HIGH",
       "reason": [
-        "llm"
+        "testing",
+        "recent"
       ]
     },
     {
-      "id": "infoq-208da79d9dc8ab41",
-      "title": "Cloudflare Radar 2026: Bots Outnumber Humans, Claude Tops Agentic Requests, and PQ-TLS Reaches 73%",
-      "summary": "Cloudflare's 2026 Radar Year in Review reports that bots made up about 60% of HTML requests on its network. Automated requests rose 94% from January to November, while human requests rose 27%. Post-qu...",
-      "description": "Cloudflare's 2026 Radar Year in Review reports that bots made up about 60% of HTML requests on its network. Automated requests rose 94% from January to November, while human requests rose 27%. Post-quantum encryption covered 73% of human HTTPS connections. Of 137 outages, 102 stemmed from power failures, war or government action. By Olimpiu Pop",
-      "url": "https://www.infoq.com/news/2026/12/cloudflare-radar-2026/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "id": "infoq-a42e7a32730368e8",
+      "title": "Designing AI Interaction to Foster Creativity and Help People Engage with Each Other",
+      "summary": "Conversational AI is shifting design from capturing attention to fostering attachment. Teams can study how people adapt to emotionally responsive products and explore how an AI interaction can help pe...",
+      "description": "Conversational AI is shifting design from capturing attention to fostering attachment. Teams can study how people adapt to emotionally responsive products and explore how an AI interaction can help people engage with their own creativity and with each other, rather than with the chatbot itself. By Ben Linders",
+      "url": "https://www.infoq.com/news/2026/12/design-AI-interaction/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
       "source": "InfoQ",
-      "category": "ai",
-      "publishedAt": "2026-12-26T07:07:00.000Z",
+      "category": "engineering",
+      "publishedAt": "2026-12-28T11:39:00.000Z",
       "tags": [
         "ai"
       ],
-      "score": 70,
-      "priority": "HIGH",
+      "score": 52,
+      "priority": "MEDIUM",
       "reason": [
-        "agent"
+        "recent"
       ]
     },
     {
-      "id": "infoq-5e262ffc58bcca32",
-      "title": "AWS Introduces Usage-Based EBS Storage and Multi-AZ Volumes",
-      "summary": "AWS has introduced two new features for Amazon EBS: Adaptive Volumes (gp3a and io2a), which charge based on the actual data stored rather than provisioned capacity, reducing storage costs for underuti...",
-      "description": "AWS has introduced two new features for Amazon EBS: Adaptive Volumes (gp3a and io2a), which charge based on the actual data stored rather than provisioned capacity, reducing storage costs for underutilized volumes. Multi-AZ volumes synchronously replicate data across two Availability Zones, providing zero data loss in the event of a failover. By Renato Losio",
-      "url": "https://www.infoq.com/news/2026/12/aws-ebs-adaptive-volumes/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "id": "infoq-a5b352ee77506e59",
+      "title": "Article: InfoQ Java Trends Report 2026",
+      "summary": "This report summarizes how the InfoQ Java editorial team and several Java Champions currently see the adoption of technology and emerging trends within the Java and JVM space in 2026. We focus on Java...",
+      "description": "This report summarizes how the InfoQ Java editorial team and several Java Champions currently see the adoption of technology and emerging trends within the Java and JVM space in 2026. We focus on Java the language, as well as related languages like Kotlin and Scala, the Java Virtual Machine (JVM), and Java-based frameworks and utilities.",
+      "url": "https://www.infoq.com/articles/java-trends-report-2026/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
       "source": "InfoQ",
       "category": "ai",
-      "publishedAt": "2026-12-26T05:09:00.000Z",
+      "publishedAt": "2026-12-28T11:00:00.000Z",
       "tags": [
-        "feature",
         "ai"
       ],
-      "score": 50,
+      "score": 52,
       "priority": "MEDIUM",
-      "reason": []
-    },
-    {
-      "id": "infoq-42119a0952c3866f",
-      "title": "AWS Previews Database Cluster Groups for Aurora MySQL and PostgreSQL",
-      "summary": "AWS recently introduced Database Cluster Groups in preview for Aurora MySQL and PostgreSQL, allowing multiple independent database clusters to be managed as a single group. The feature coordinates upg...",
-      "description": "AWS recently introduced Database Cluster Groups in preview for Aurora MySQL and PostgreSQL, allowing multiple independent database clusters to be managed as a single group. The feature coordinates upgrades, maintenance, telemetry, and backups, including point-in-time recovery across clusters. By Renato Losio",
-      "url": "https://www.infoq.com/news/2026/12/aurora-database-cluster-groups/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "source": "InfoQ",
-      "category": "ai",
-      "publishedAt": "2026-12-25T07:09:00.000Z",
-      "tags": [
-        "database",
-        "sql",
-        "feature",
-        "ai"
-      ],
-      "score": 50,
-      "priority": "MEDIUM",
-      "reason": []
-    },
-    {
-      "id": "infoq-e7ab00f6a873428e",
-      "title": "Hardwood 1.1 Evolves the AI-Native Parquet Reader Into a Parallel Writer for Local and S3 Storage",
-      "summary": "Hardwood 1.1, a JVM library for Apache Parquet, adds multi-threaded writing to local storage and S3 alongside its existing reader. It includes faster reads, new format features such as ALP encoding, a...",
-      "description": "Hardwood 1.1, a JVM library for Apache Parquet, adds multi-threaded writing to local storage and S3 alongside its existing reader. It includes faster reads, new format features such as ALP encoding, and automated benchmarks that caught a performance regression. Upgrading requires handling breaking changes, and ALP and ColumnWriter remain experimental. By Olimpiu Pop",
-      "url": "https://www.infoq.com/news/2026/12/java-parquet-writer/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "source": "InfoQ",
-      "category": "tooling",
-      "publishedAt": "2026-12-25T06:06:00.000Z",
-      "tags": [
-        "performance",
-        "feature",
-        "ai"
-      ],
-      "score": 50,
-      "priority": "MEDIUM",
-      "reason": []
+      "reason": [
+        "recent"
+      ]
     }
   ]
 }
