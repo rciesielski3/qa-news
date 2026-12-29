@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T23:20:37.839Z",
+  "generatedAt": "2026-12-29T02:40:27.167Z",
   "items": [
     {
       "id": "github-fb89575b05f0672d",
@@ -13,7 +13,7 @@
       "tags": [
         "test-automation"
       ],
-      "stars": 5495
+      "stars": 5667
     },
     {
       "id": "github-e21c8f834274070f",
@@ -30,6 +30,20 @@
       "stars": 295
     },
     {
+      "id": "github-1f14efbccf8d1092",
+      "title": "nassim-arifette/mobile-runner",
+      "summary": "Run Android and iPhone side by side on your own computer. Tap them yourself or let your AI agent test your app on both.",
+      "description": "Run Android and iPhone side by side on your own computer. Tap them yourself or let your AI agent test your app on both.",
+      "url": "https://github.com/nassim-arifette/mobile-runner",
+      "source": "GitHub",
+      "category": "test-automation",
+      "publishedAt": "2026-12-18T07:58:33Z",
+      "tags": [
+        "test-automation"
+      ],
+      "stars": 169
+    },
+    {
       "id": "github-5b11b065ae3bb2e7",
       "title": "Bil0000/Hill-Climb",
       "summary": "Make your coding agent prove \"done\". Each change is kept only if a locked test or benchmark scores it better. Claude Code and Codex skill.",
@@ -41,7 +55,7 @@
       "tags": [
         "test-automation"
       ],
-      "stars": 165
+      "stars": 167
     },
     {
       "id": "github-3f7cd8b5b9dc6155",
@@ -55,7 +69,7 @@
       "tags": [
         "test-automation"
       ],
-      "stars": 111
+      "stars": 114
     },
     {
       "id": "github-48d333686134ab08",
@@ -66,6 +80,20 @@
       "source": "GitHub",
       "category": "test-automation",
       "publishedAt": "2026-11-08T04:56:51Z",
+      "tags": [
+        "test-automation"
+      ],
+      "stars": 105
+    },
+    {
+      "id": "github-9da6f45692a12996",
+      "title": "Zeloc-Studio/Zeloc-IM-Studio",
+      "summary": "开源通用仪器控制与自动化测试平台，支持万用表、电源、示波器、信号源、多仪器工作台、可视化工作流、AI 接入与插件扩展。Open-source instrument control and test automation platform.",
+      "description": "开源通用仪器控制与自动化测试平台，支持万用表、电源、示波器、信号源、多仪器工作台、可视化工作流、AI 接入与插件扩展。Open-source instrument control and test automation platform.",
+      "url": "https://github.com/Zeloc-Studio/Zeloc-IM-Studio",
+      "source": "GitHub",
+      "category": "test-automation",
+      "publishedAt": "2026-12-27T01:22:37Z",
       "tags": [
         "test-automation"
       ],
@@ -86,34 +114,6 @@
       "stars": 79
     },
     {
-      "id": "github-1f14efbccf8d1092",
-      "title": "nassim-arifette/mobile-runner",
-      "summary": "Run Android and iPhone side by side on your own computer. Tap them yourself or let your AI agent test your app on both.",
-      "description": "Run Android and iPhone side by side on your own computer. Tap them yourself or let your AI agent test your app on both.",
-      "url": "https://github.com/nassim-arifette/mobile-runner",
-      "source": "GitHub",
-      "category": "test-automation",
-      "publishedAt": "2026-12-18T07:58:33Z",
-      "tags": [
-        "test-automation"
-      ],
-      "stars": 55
-    },
-    {
-      "id": "github-9236adc70c65acec",
-      "title": "testland/qa-skills",
-      "summary": "Testland QA skills for Claude: install-ready plugin packs built from testland/qa",
-      "description": "Testland QA skills for Claude: install-ready plugin packs built from testland/qa",
-      "url": "https://github.com/testland/qa-skills",
-      "source": "GitHub",
-      "category": "test-automation",
-      "publishedAt": "2026-10-29T11:02:31Z",
-      "tags": [
-        "test-automation"
-      ],
-      "stars": 54
-    },
-    {
       "id": "github-88d3b1df284fd506",
       "title": "pierridotite/web-agent-testers",
       "summary": "AI testers use your website like real people, on desktop and phone. Every path becomes a Playwright test.",
@@ -125,7 +125,7 @@
       "tags": [
         "e2e-testing"
       ],
-      "stars": 263
+      "stars": 267
     },
     {
       "id": "github-8e7a6537c0efbd41",
@@ -139,7 +139,7 @@
       "tags": [
         "e2e-testing"
       ],
-      "stars": 100
+      "stars": 106
     },
     {
       "id": "github-6fd7da3b622ae73d",
