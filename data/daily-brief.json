@@ -1,207 +1,209 @@
 {
-  "date": "2026-12-29",
-  "updatedAt": "2026-12-29T02:40:25.211Z",
+  "date": "2026-12-30",
+  "updatedAt": "2026-12-30T01:00:58.664Z",
   "sourcesScanned": 0,
   "storiesSelected": 10,
-  "lede": "Daily brief highlighting news and article topics",
+  "lede": "Daily brief highlighting news and release topics",
   "items": [
     {
-      "id": "infoq-9ac46036b14f7c00",
-      "title": "Java News Roundup: TomEE 11, GlassFish, Hardwood, Multik, Jakarta Agentic AI, jHive, Jersey",
-      "summary": "This week's Java roundup for December 21st, 2026, features news highlighting: the GA release of Apache TomEE 11; point releases of Hardwood and Multik; maintenance releases of Micronaut and Keycloak; ...",
-      "description": "This week's Java roundup for December 21st, 2026, features news highlighting: the GA release of Apache TomEE 11; point releases of Hardwood and Multik; maintenance releases of Micronaut and Keycloak; the first release candidate of Jakarta Agentic AI 1.0; milestone releases of GlassFish 9.0 and Eclipse Jersey 5.0; Quakus support for Bazel; and introducing jHive, a neural network and LLM project.",
-      "url": "https://www.infoq.com/news/2026/12/java-news-roundup-dec21-2026/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "source": "InfoQ",
+      "id": "simon-willison-b52f3959d2476ee5",
+      "title": "Datasette video advent calendar retrospective",
+      "summary": "From December 1st to 25th I published a short daily video illustrating one of the features that we added to the Datasette ecosystem of tools over the course of 2026. I recorded 22 of these videos and ...",
+      "description": "From December 1st to 25th I published a short daily video illustrating one of the features that we added to the Datasette ecosystem of tools over the course of 2026. I recorded 22 of these videos and Alex Garcia made the other 3. Here's a retrospective on the Datasette advent calendar project.",
+      "url": "https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/",
+      "source": "Simon Willison",
       "category": "ai",
-      "publishedAt": "2026-12-28T19:00:00.000Z",
+      "publishedAt": "2026-12-29T20:24:35.000Z",
       "tags": [
+        "github",
+        "rest",
+        "graphql",
+        "database",
+        "sql",
+        "update",
         "feature",
         "ai",
         "llm"
       ],
-      "score": 93,
-      "priority": "CRITICAL",
+      "score": 54,
+      "priority": "MEDIUM",
+      "reason": [
+        "recent"
+      ]
+    },
+    {
+      "id": "infoq-7dd790ab3dfcfdb0",
+      "title": "QCon AI New York 2026: The Future of the Engineering Org",
+      "summary": "At QCon AI New York 2026, Peter Bell, Founder and CTO of Gather.dev, presented how AI coding agents are reshaping the software development lifecycle, organizational knowledge, team structures, and eng...",
+      "description": "At QCon AI New York 2026, Peter Bell, Founder and CTO of Gather.dev, presented how AI coding agents are reshaping the software development lifecycle, organizational knowledge, team structures, and engineering careers. By Daniel Dominguez",
+      "url": "https://www.infoq.com/news/2026/12/future-engineering-org/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "source": "InfoQ",
+      "category": "ai",
+      "publishedAt": "2026-12-29T18:06:00.000Z",
+      "tags": [
+        "api",
+        "ai"
+      ],
+      "score": 73,
+      "priority": "HIGH",
       "reason": [
         "agent",
-        "release",
         "recent"
       ]
     },
     {
-      "id": "netflix-techblog-7b9dde763949f34c",
-      "title": "From Nine Hours to One: Rethinking How Netflix Runs Machine Learning on its Catalog",
-      "summary": "How we rebuilt the platform that runs machine learning over every title Netflix receives — creating assets like artwork, clips and synopses, and extracting insights like tags and maturity ratings — an...",
-      "description": "How we rebuilt the platform that runs machine learning over every title Netflix receives — creating assets like artwork, clips and synopses, and extracting insights like tags and maturity ratings — and found that most of our pipeline was waiting.Dewang Sultania, Harry Singh, Victor Chiapaikeo, Obi-Ike Nwoke, Benjamin KleinEvery title on Netflix needs promotional and descriptive material around...",
-      "url": "https://netflixtechblog.com/from-nine-hours-to-one-rethinking-how-netflix-runs-machine-learning-on-its-catalog-3c697eeed4e4?source=rss----2615bd06b42e---4",
-      "source": "Netflix TechBlog",
-      "category": "qa-practice",
-      "publishedAt": "2026-12-28T16:47:45.000Z",
-      "tags": [
-        "python",
-        "testing",
-        "github",
-        "api",
-        "rest",
-        "sql",
-        "feature",
-        "bug",
-        "ai",
-        "machine-learning"
-      ],
-      "score": 63,
-      "priority": "MEDIUM",
-      "reason": [
-        "Netflix",
-        "recent"
-      ]
-    },
-    {
-      "id": "github-blog-4ce32e5154aa2fd7",
-      "title": "Re-architecting GitHub’s DNS: Building a simpler, more resilient stack",
-      "summary": "When an internal DNS lookup failed at GitHub, identifying the root cause wasn't always straightforward. A problem in the resolver, authoritative DNS server, or record synchronization system could pro…...",
-      "description": "When an internal DNS lookup failed at GitHub, identifying the root cause wasn't always straightforward. A problem in the resolver, authoritative DNS server, or record synchronization system could pro… The post Re-architecting GitHub’s DNS: Building a simpler, more resilient stack appeared first on The GitHub Blog.",
-      "url": "https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack/",
+      "id": "github-blog-b0c49d2403a8341e",
+      "title": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
+      "summary": "The co-creator of bcrypt talks about writing crypto code in Canada, the alleged birth of the hackathon, Google Safe Browsing, securing AI agents, cybersecurity EDM, and the forge. The post Niels Provo...",
+      "description": "The co-creator of bcrypt talks about writing crypto code in Canada, the alleged birth of the hackathon, Google Safe Browsing, securing AI agents, cybersecurity EDM, and the forge. The post Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong appeared first on The GitHub Blog.",
+      "url": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/",
       "source": "GitHub Blog",
       "category": "ai",
-      "publishedAt": "2026-12-28T16:00:00.000Z",
+      "publishedAt": "2026-12-29T16:00:00.000Z",
       "tags": [
         "github",
+        "security",
         "ai"
       ],
-      "score": 53,
-      "priority": "MEDIUM",
+      "score": 103,
+      "priority": "CRITICAL",
       "reason": [
+        "security",
+        "agent",
         "recent"
       ]
     },
     {
-      "id": "kent-beck-54bdffa44e256faf",
-      "title": "Human Need: Economics OrXX Through Humanity",
-      "summary": "(Can&#8217;t put strikethroughs in Substack titles.)",
-      "description": "(Can&#8217;t put strikethroughs in Substack titles.)",
-      "url": "https://newsletter.kentbeck.com/p/human-need-economics-orxx-through",
-      "source": "Kent Beck",
-      "category": "engineering",
-      "publishedAt": "2026-12-28T15:42:30.000Z",
-      "tags": [],
-      "score": 63,
-      "priority": "MEDIUM",
-      "reason": [
-        "Kent Beck",
-        "recent"
-      ]
-    },
-    {
-      "id": "cypress-f8b1b1f7362bf34c",
-      "title": "Put a time limit on every Cypress test with testTimeout",
-      "summary": "Cypress 16.6.0 adds testTimeout, a configuration option that fails a test once the test and its hooks run past a limit you choose. Learn how to set it, how hooks share the clock, and how to pick a val...",
-      "description": "Cypress 16.6.0 adds testTimeout, a configuration option that fails a test once the test and its hooks run past a limit you choose. Learn how to set it, how hooks share the clock, and how to pick a value.",
-      "url": "https://www.cypress.io/blog/put-a-time-limit-on-every-cypress-test-with-testtimeout/",
-      "source": "Cypress",
-      "category": "test-automation",
-      "publishedAt": "2026-12-28T15:40:16.000Z",
+      "id": "ministry-of-testing-e8a6056b03ea2737",
+      "title": "Ady's 2027 Goals",
+      "summary": "Probably more of the same, with the overall goal still being \"Make thinking in testing visible, intentional, and teachable.\"Which is a fancy way of saying. Continue writing the book and sharing stu...",
+      "description": "Probably more of the same, with the overall goal still being \"Make thinking in testing visible, intentional, and teachable.\"Which is a fancy way of saying. Continue writing the book and sharing stu...",
+      "url": "https://www.ministryoftesting.com/moments/ady-s-2027-goals",
+      "source": "Ministry of Testing",
+      "category": "qa-practice",
+      "publishedAt": "2026-12-29T15:18:08.000Z",
       "tags": [
-        "cypress",
-        "ai"
+        "testing"
       ],
-      "score": 63,
-      "priority": "MEDIUM",
-      "reason": [
-        "Cypress",
-        "recent"
-      ]
-    },
-    {
-      "id": "storybook-releases-0ea2928bf9352a24",
-      "title": "v11.1.2",
-      "summary": "11.1.2 Addon A11y: Wait for animations before running automatic checks - #38510, thanks @Shigeyuki-fukuda! Addon Vitest: Add a reporter option to test run - #38260, thanks @obvious-autobuild! Addon Vi...",
-      "description": "11.1.2 Addon A11y: Wait for animations before running automatic checks - #38510, thanks @Shigeyuki-fukuda! Addon Vitest: Add a reporter option to test run - #38260, thanks @obvious-autobuild! Addon Vitest: Include the causes of a failed test run in test-run output - #38486, thanks @Andresv409! Addon-Docs: Keep inline code over several lines inline in Markdown - #38506, thanks @MaksymKuzenko!",
-      "url": "https://github.com/storybookjs/storybook/releases/tag/v11.1.2",
-      "source": "Storybook Releases",
-      "category": "tooling",
-      "publishedAt": "2026-12-28T14:14:50.000Z",
-      "tags": [
-        "typescript",
-        "react",
-        "vitest",
-        "github",
-        "api",
-        "update",
-        "ai",
-        "release"
-      ],
-      "score": 52,
-      "priority": "MEDIUM",
-      "reason": [
-        "recent"
-      ]
-    },
-    {
-      "id": "infoq-71d434a5ff3c5b40",
-      "title": "Grab Redesigns Shared Merchant Data Service to Contain Cascading Failures",
-      "summary": "Grab redesigned its Merchant Data Service to contain cache failures using admission control, workload isolation, circuit breakers, traffic controls, and client-side caching to protect critical reads a...",
-      "description": "Grab redesigned its Merchant Data Service to contain cache failures using admission control, workload isolation, circuit breakers, traffic controls, and client-side caching to protect critical reads and limit cascading failures. By Leela Kumili",
-      "url": "https://www.infoq.com/news/2026/12/grab-merchant-data-resilience/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "source": "InfoQ",
-      "category": "ai",
-      "publishedAt": "2026-12-28T14:08:00.000Z",
-      "tags": [
-        "ai"
-      ],
-      "score": 52,
-      "priority": "MEDIUM",
-      "reason": [
-        "recent"
-      ]
-    },
-    {
-      "id": "infoq-77612eb087552d7e",
-      "title": "Uber Automates Production Failover Testing to Strengthen Service Resilience",
-      "summary": "Uber has developed a way to continuously test whether its production services can survive regional failovers, using live traffic rather than relying solely on large-scale disaster recovery exercises o...",
-      "description": "Uber has developed a way to continuously test whether its production services can survive regional failovers, using live traffic rather than relying solely on large-scale disaster recovery exercises or simulated workloads. By Craig Risi",
-      "url": "https://www.infoq.com/news/2026/12/uber-failover-testing/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "source": "InfoQ",
-      "category": "engineering",
-      "publishedAt": "2026-12-28T12:00:00.000Z",
-      "tags": [
-        "testing",
-        "ai"
-      ],
-      "score": 77,
+      "score": 83,
       "priority": "HIGH",
       "reason": [
         "testing",
+        "Ministry of Testing",
         "recent"
       ]
     },
     {
-      "id": "infoq-a42e7a32730368e8",
-      "title": "Designing AI Interaction to Foster Creativity and Help People Engage with Each Other",
-      "summary": "Conversational AI is shifting design from capturing attention to fostering attachment. Teams can study how people adapt to emotionally responsive products and explore how an AI interaction can help pe...",
-      "description": "Conversational AI is shifting design from capturing attention to fostering attachment. Teams can study how people adapt to emotionally responsive products and explore how an AI interaction can help people engage with their own creativity and with each other, rather than with the chatbot itself. By Ben Linders",
-      "url": "https://www.infoq.com/news/2026/12/design-AI-interaction/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "source": "InfoQ",
-      "category": "engineering",
-      "publishedAt": "2026-12-28T11:39:00.000Z",
+      "id": "ministry-of-testing-284fdfdb736e0838",
+      "title": "How to test keyboard accessibility: a hands-on guide for software testers",
+      "summary": "A hands-on guide to keyboard accessibility testing: tab order, visible focus, keyboard traps, forms and dialogs, and how to report what you find against WCAG.",
+      "description": "A hands-on guide to keyboard accessibility testing: tab order, visible focus, keyboard traps, forms and dialogs, and how to report what you find against WCAG.",
+      "url": "https://www.ministryoftesting.com/insights/how-to-test-keyboard-accessibility-a-hands-on-guide-for-software-testers",
+      "source": "Ministry of Testing",
+      "category": "qa-practice",
+      "publishedAt": "2026-12-29T15:04:00.000Z",
+      "tags": [
+        "testing",
+        "ai"
+      ],
+      "score": 83,
+      "priority": "HIGH",
+      "reason": [
+        "testing",
+        "Ministry of Testing",
+        "recent"
+      ]
+    },
+    {
+      "id": "ministry-of-testing-06c02a330ccbe92d",
+      "title": "Ady's 2026 goal review",
+      "summary": "Since I published some goals for 2026, I really should review how I got on with them, shouldn't I? Make thinking in testing visible, intentional, and teachable. Let's say it was met with more to do...",
+      "description": "Since I published some goals for 2026, I really should review how I got on with them, shouldn't I? Make thinking in testing visible, intentional, and teachable. Let's say it was met with more to do...",
+      "url": "https://www.ministryoftesting.com/moments/ady-s-2026-goal-review",
+      "source": "Ministry of Testing",
+      "category": "qa-practice",
+      "publishedAt": "2026-12-29T14:53:52.000Z",
+      "tags": [
+        "testing"
+      ],
+      "score": 83,
+      "priority": "HIGH",
+      "reason": [
+        "testing",
+        "Ministry of Testing",
+        "recent"
+      ]
+    },
+    {
+      "id": "ministry-of-testing-116f4692a8edd463",
+      "title": "Trampoline out of order",
+      "summary": "This sign got me thinking, what does it mean and is it an accurate reflection of the problem?Does the trampoline have a broken part, has the main surface ripped, has the entire thing been removed, ...",
+      "description": "This sign got me thinking, what does it mean and is it an accurate reflection of the problem?Does the trampoline have a broken part, has the main surface ripped, has the entire thing been removed, ...",
+      "url": "https://www.ministryoftesting.com/moments/trampoline-out-of-order",
+      "source": "Ministry of Testing",
+      "category": "ai",
+      "publishedAt": "2026-12-29T13:56:03.000Z",
       "tags": [
         "ai"
       ],
-      "score": 52,
+      "score": 58,
       "priority": "MEDIUM",
       "reason": [
+        "Ministry of Testing",
         "recent"
       ]
     },
     {
-      "id": "infoq-a5b352ee77506e59",
-      "title": "Article: InfoQ Java Trends Report 2026",
-      "summary": "This report summarizes how the InfoQ Java editorial team and several Java Champions currently see the adoption of technology and emerging trends within the Java and JVM space in 2026. We focus on Java...",
-      "description": "This report summarizes how the InfoQ Java editorial team and several Java Champions currently see the adoption of technology and emerging trends within the Java and JVM space in 2026. We focus on Java the language, as well as related languages like Kotlin and Scala, the Java Virtual Machine (JVM), and Java-based frameworks and utilities.",
-      "url": "https://www.infoq.com/articles/java-trends-report-2026/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "source": "InfoQ",
-      "category": "ai",
-      "publishedAt": "2026-12-28T11:00:00.000Z",
+      "id": "ministry-of-testing-76e15cbc2e22188e",
+      "title": "Security Testing on Wheels – Back in the 2000s",
+      "summary": "Back in the 2000s, we had our own little white hat security testing community. Among the people involved were Giannis Mendrinos, Giannis Tsevdos and a few others. I remember that we had a rather un...",
+      "description": "Back in the 2000s, we had our own little white hat security testing community. Among the people involved were Giannis Mendrinos, Giannis Tsevdos and a few others. I remember that we had a rather un...",
+      "url": "https://www.ministryoftesting.com/moments/security-testing-on-wheels-back-in-the-2000s",
+      "source": "Ministry of Testing",
+      "category": "qa-practice",
+      "publishedAt": "2026-12-29T13:13:16.000Z",
       "tags": [
+        "testing",
+        "security"
+      ],
+      "score": 145,
+      "priority": "CRITICAL",
+      "reason": [
+        "testing",
+        "security testing",
+        "security",
+        "Ministry of Testing",
+        "recent"
+      ]
+    },
+    {
+      "id": "ministry-of-testing-9d075f7f0bb64c8b",
+      "title": "Give yourself a pat on the back",
+      "summary": "I went out for dinner with my husband (and CTO of MoT) a few weeks back. There was a vibe clash.There was me, still feeling under stress and pressure from all the things that the world throws at me...",
+      "description": "I went out for dinner with my husband (and CTO of MoT) a few weeks back. There was a vibe clash.There was me, still feeling under stress and pressure from all the things that the world throws at me...",
+      "url": "https://www.ministryoftesting.com/moments/give-yourself-a-pat-on-the-back",
+      "source": "Ministry of Testing",
+      "category": "engineering",
+      "publishedAt": "2026-12-29T11:58:57.000Z",
+      "tags": [],
+      "score": 57,
+      "priority": "MEDIUM",
+      "reason": [
+        "Ministry of Testing",
+        "recent"
+      ]
+    },
+    {
+      "id": "infoq-9a67cfc6314b847b",
+      "title": "Article: Feeding Enterprise Knowledge Into RAG Systems: From Confluence to Markdown to AI Search",
+      "summary": "This article presents a pipeline that turns enterprise Confluence content into an interlinked Markdown corpus for human search and retrieval-augmented generation. It details graph-aware crawling, ADF ...",
+      "description": "This article presents a pipeline that turns enterprise Confluence content into an interlinked Markdown corpus for human search and retrieval-augmented generation. It details graph-aware crawling, ADF conversion, link rewriting, and incremental synchronization, followed by SQLite-based chunking and hybrid retrieval. An MCP integration exposes traceable search results to AI clients. By Gabor Koos",
+      "url": "https://www.infoq.com/articles/feeding-enterprise-knowledge-rag-systems/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "source": "InfoQ",
+      "category": "engineering",
+      "publishedAt": "2026-12-29T11:00:00.000Z",
+      "tags": [
+        "sql",
         "ai"
       ],
       "score": 52,
