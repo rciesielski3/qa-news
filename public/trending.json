@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T02:40:27.167Z",
+  "generatedAt": "2026-12-30T01:01:00.715Z",
   "items": [
     {
       "id": "github-fb89575b05f0672d",
@@ -13,7 +13,21 @@
       "tags": [
         "test-automation"
       ],
-      "stars": 5667
+      "stars": 5826
+    },
+    {
+      "id": "github-1f14efbccf8d1092",
+      "title": "nassim-arifette/mobile-runner",
+      "summary": "Run Android and iPhone side by side on your own computer. Tap them yourself or let your AI agent test your app on both.",
+      "description": "Run Android and iPhone side by side on your own computer. Tap them yourself or let your AI agent test your app on both.",
+      "url": "https://github.com/nassim-arifette/mobile-runner",
+      "source": "GitHub",
+      "category": "test-automation",
+      "publishedAt": "2026-12-18T07:58:33Z",
+      "tags": [
+        "test-automation"
+      ],
+      "stars": 809
     },
     {
       "id": "github-e21c8f834274070f",
@@ -28,20 +42,6 @@
         "test-automation"
       ],
       "stars": 295
-    },
-    {
-      "id": "github-1f14efbccf8d1092",
-      "title": "nassim-arifette/mobile-runner",
-      "summary": "Run Android and iPhone side by side on your own computer. Tap them yourself or let your AI agent test your app on both.",
-      "description": "Run Android and iPhone side by side on your own computer. Tap them yourself or let your AI agent test your app on both.",
-      "url": "https://github.com/nassim-arifette/mobile-runner",
-      "source": "GitHub",
-      "category": "test-automation",
-      "publishedAt": "2026-12-18T07:58:33Z",
-      "tags": [
-        "test-automation"
-      ],
-      "stars": 169
     },
     {
       "id": "github-5b11b065ae3bb2e7",
@@ -72,6 +72,20 @@
       "stars": 114
     },
     {
+      "id": "github-9da6f45692a12996",
+      "title": "Zeloc-Studio/Zeloc-IM-Studio",
+      "summary": "开源通用仪器控制与自动化测试平台，支持万用表、电源、示波器、信号源、多仪器工作台、可视化工作流、AI 接入与插件扩展。Open-source instrument control and test automation platform.",
+      "description": "开源通用仪器控制与自动化测试平台，支持万用表、电源、示波器、信号源、多仪器工作台、可视化工作流、AI 接入与插件扩展。Open-source instrument control and test automation platform.",
+      "url": "https://github.com/Zeloc-Studio/Zeloc-IM-Studio",
+      "source": "GitHub",
+      "category": "test-automation",
+      "publishedAt": "2026-12-27T01:22:37Z",
+      "tags": [
+        "test-automation"
+      ],
+      "stars": 114
+    },
+    {
       "id": "github-48d333686134ab08",
       "title": "nemo-crypto/QA-Automation",
       "summary": "AI-assisted test automation framework with Playwright, Appium and pytest for Web UI, REST APIs and Android/iOS. 自动化测试教学：Agent 工作流、页面对象、接口测试、测试报告与 CI。",
@@ -84,20 +98,6 @@
         "test-automation"
       ],
       "stars": 105
-    },
-    {
-      "id": "github-9da6f45692a12996",
-      "title": "Zeloc-Studio/Zeloc-IM-Studio",
-      "summary": "开源通用仪器控制与自动化测试平台，支持万用表、电源、示波器、信号源、多仪器工作台、可视化工作流、AI 接入与插件扩展。Open-source instrument control and test automation platform.",
-      "description": "开源通用仪器控制与自动化测试平台，支持万用表、电源、示波器、信号源、多仪器工作台、可视化工作流、AI 接入与插件扩展。Open-source instrument control and test automation platform.",
-      "url": "https://github.com/Zeloc-Studio/Zeloc-IM-Studio",
-      "source": "GitHub",
-      "category": "test-automation",
-      "publishedAt": "2026-12-27T01:22:37Z",
-      "tags": [
-        "test-automation"
-      ],
-      "stars": 103
     },
     {
       "id": "github-068c4bcb386429ac",
@@ -125,7 +125,7 @@
       "tags": [
         "e2e-testing"
       ],
-      "stars": 267
+      "stars": 279
     },
     {
       "id": "github-8e7a6537c0efbd41",
@@ -139,7 +139,7 @@
       "tags": [
         "e2e-testing"
       ],
-      "stars": 106
+      "stars": 109
     },
     {
       "id": "github-6fd7da3b622ae73d",

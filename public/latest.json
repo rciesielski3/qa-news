@@ -1,27 +1,258 @@
 {
-  "date": "2026-12-29",
-  "updatedAt": "2026-12-29T02:40:26.192Z",
+  "date": "2026-12-30",
+  "updatedAt": "2026-12-30T01:00:59.743Z",
   "articles": [
+    {
+      "id": "simon-willison-b52f3959d2476ee5",
+      "title": "Datasette video advent calendar retrospective",
+      "summary": "From December 1st to 25th I published a short daily video illustrating one of the features that we added to the Datasette ecosystem of tools over the course of 2026. I recorded 22 of these videos and ...",
+      "description": "From December 1st to 25th I published a short daily video illustrating one of the features that we added to the Datasette ecosystem of tools over the course of 2026. I recorded 22 of these videos and Alex Garcia made the other 3. Here's a retrospective on the Datasette advent calendar project.",
+      "url": "https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/",
+      "source": "Simon Willison",
+      "category": "ai",
+      "publishedAt": "2026-12-29T20:24:35.000Z",
+      "tags": [
+        "github",
+        "rest",
+        "graphql",
+        "database",
+        "sql",
+        "update",
+        "feature",
+        "ai",
+        "llm"
+      ],
+      "score": 54,
+      "priority": "MEDIUM",
+      "reason": [
+        "recent"
+      ]
+    },
+    {
+      "id": "infoq-7dd790ab3dfcfdb0",
+      "title": "QCon AI New York 2026: The Future of the Engineering Org",
+      "summary": "At QCon AI New York 2026, Peter Bell, Founder and CTO of Gather.dev, presented how AI coding agents are reshaping the software development lifecycle, organizational knowledge, team structures, and eng...",
+      "description": "At QCon AI New York 2026, Peter Bell, Founder and CTO of Gather.dev, presented how AI coding agents are reshaping the software development lifecycle, organizational knowledge, team structures, and engineering careers. By Daniel Dominguez",
+      "url": "https://www.infoq.com/news/2026/12/future-engineering-org/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "source": "InfoQ",
+      "category": "ai",
+      "publishedAt": "2026-12-29T18:06:00.000Z",
+      "tags": [
+        "api",
+        "ai"
+      ],
+      "score": 73,
+      "priority": "HIGH",
+      "reason": [
+        "agent",
+        "recent"
+      ]
+    },
+    {
+      "id": "github-blog-b0c49d2403a8341e",
+      "title": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
+      "summary": "The co-creator of bcrypt talks about writing crypto code in Canada, the alleged birth of the hackathon, Google Safe Browsing, securing AI agents, cybersecurity EDM, and the forge. The post Niels Provo...",
+      "description": "The co-creator of bcrypt talks about writing crypto code in Canada, the alleged birth of the hackathon, Google Safe Browsing, securing AI agents, cybersecurity EDM, and the forge. The post Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong appeared first on The GitHub Blog.",
+      "url": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/",
+      "source": "GitHub Blog",
+      "category": "ai",
+      "publishedAt": "2026-12-29T16:00:00.000Z",
+      "tags": [
+        "github",
+        "security",
+        "ai"
+      ],
+      "score": 103,
+      "priority": "CRITICAL",
+      "reason": [
+        "security",
+        "agent",
+        "recent"
+      ]
+    },
+    {
+      "id": "ministry-of-testing-e8a6056b03ea2737",
+      "title": "Ady's 2027 Goals",
+      "summary": "Probably more of the same, with the overall goal still being \"Make thinking in testing visible, intentional, and teachable.\"Which is a fancy way of saying. Continue writing the book and sharing stu...",
+      "description": "Probably more of the same, with the overall goal still being \"Make thinking in testing visible, intentional, and teachable.\"Which is a fancy way of saying. Continue writing the book and sharing stu...",
+      "url": "https://www.ministryoftesting.com/moments/ady-s-2027-goals",
+      "source": "Ministry of Testing",
+      "category": "qa-practice",
+      "publishedAt": "2026-12-29T15:18:08.000Z",
+      "tags": [
+        "testing"
+      ],
+      "score": 83,
+      "priority": "HIGH",
+      "reason": [
+        "testing",
+        "Ministry of Testing",
+        "recent"
+      ]
+    },
+    {
+      "id": "ministry-of-testing-284fdfdb736e0838",
+      "title": "How to test keyboard accessibility: a hands-on guide for software testers",
+      "summary": "A hands-on guide to keyboard accessibility testing: tab order, visible focus, keyboard traps, forms and dialogs, and how to report what you find against WCAG.",
+      "description": "A hands-on guide to keyboard accessibility testing: tab order, visible focus, keyboard traps, forms and dialogs, and how to report what you find against WCAG.",
+      "url": "https://www.ministryoftesting.com/insights/how-to-test-keyboard-accessibility-a-hands-on-guide-for-software-testers",
+      "source": "Ministry of Testing",
+      "category": "qa-practice",
+      "publishedAt": "2026-12-29T15:04:00.000Z",
+      "tags": [
+        "testing",
+        "ai"
+      ],
+      "score": 83,
+      "priority": "HIGH",
+      "reason": [
+        "testing",
+        "Ministry of Testing",
+        "recent"
+      ]
+    },
+    {
+      "id": "ministry-of-testing-06c02a330ccbe92d",
+      "title": "Ady's 2026 goal review",
+      "summary": "Since I published some goals for 2026, I really should review how I got on with them, shouldn't I? Make thinking in testing visible, intentional, and teachable. Let's say it was met with more to do...",
+      "description": "Since I published some goals for 2026, I really should review how I got on with them, shouldn't I? Make thinking in testing visible, intentional, and teachable. Let's say it was met with more to do...",
+      "url": "https://www.ministryoftesting.com/moments/ady-s-2026-goal-review",
+      "source": "Ministry of Testing",
+      "category": "qa-practice",
+      "publishedAt": "2026-12-29T14:53:52.000Z",
+      "tags": [
+        "testing"
+      ],
+      "score": 83,
+      "priority": "HIGH",
+      "reason": [
+        "testing",
+        "Ministry of Testing",
+        "recent"
+      ]
+    },
+    {
+      "id": "ministry-of-testing-116f4692a8edd463",
+      "title": "Trampoline out of order",
+      "summary": "This sign got me thinking, what does it mean and is it an accurate reflection of the problem?Does the trampoline have a broken part, has the main surface ripped, has the entire thing been removed, ...",
+      "description": "This sign got me thinking, what does it mean and is it an accurate reflection of the problem?Does the trampoline have a broken part, has the main surface ripped, has the entire thing been removed, ...",
+      "url": "https://www.ministryoftesting.com/moments/trampoline-out-of-order",
+      "source": "Ministry of Testing",
+      "category": "ai",
+      "publishedAt": "2026-12-29T13:56:03.000Z",
+      "tags": [
+        "ai"
+      ],
+      "score": 58,
+      "priority": "MEDIUM",
+      "reason": [
+        "Ministry of Testing",
+        "recent"
+      ]
+    },
+    {
+      "id": "ministry-of-testing-76e15cbc2e22188e",
+      "title": "Security Testing on Wheels – Back in the 2000s",
+      "summary": "Back in the 2000s, we had our own little white hat security testing community. Among the people involved were Giannis Mendrinos, Giannis Tsevdos and a few others. I remember that we had a rather un...",
+      "description": "Back in the 2000s, we had our own little white hat security testing community. Among the people involved were Giannis Mendrinos, Giannis Tsevdos and a few others. I remember that we had a rather un...",
+      "url": "https://www.ministryoftesting.com/moments/security-testing-on-wheels-back-in-the-2000s",
+      "source": "Ministry of Testing",
+      "category": "qa-practice",
+      "publishedAt": "2026-12-29T13:13:16.000Z",
+      "tags": [
+        "testing",
+        "security"
+      ],
+      "score": 145,
+      "priority": "CRITICAL",
+      "reason": [
+        "testing",
+        "security testing",
+        "security",
+        "Ministry of Testing",
+        "recent"
+      ]
+    },
+    {
+      "id": "ministry-of-testing-9d075f7f0bb64c8b",
+      "title": "Give yourself a pat on the back",
+      "summary": "I went out for dinner with my husband (and CTO of MoT) a few weeks back. There was a vibe clash.There was me, still feeling under stress and pressure from all the things that the world throws at me...",
+      "description": "I went out for dinner with my husband (and CTO of MoT) a few weeks back. There was a vibe clash.There was me, still feeling under stress and pressure from all the things that the world throws at me...",
+      "url": "https://www.ministryoftesting.com/moments/give-yourself-a-pat-on-the-back",
+      "source": "Ministry of Testing",
+      "category": "engineering",
+      "publishedAt": "2026-12-29T11:58:57.000Z",
+      "tags": [],
+      "score": 57,
+      "priority": "MEDIUM",
+      "reason": [
+        "Ministry of Testing",
+        "recent"
+      ]
+    },
+    {
+      "id": "infoq-9a67cfc6314b847b",
+      "title": "Article: Feeding Enterprise Knowledge Into RAG Systems: From Confluence to Markdown to AI Search",
+      "summary": "This article presents a pipeline that turns enterprise Confluence content into an interlinked Markdown corpus for human search and retrieval-augmented generation. It details graph-aware crawling, ADF ...",
+      "description": "This article presents a pipeline that turns enterprise Confluence content into an interlinked Markdown corpus for human search and retrieval-augmented generation. It details graph-aware crawling, ADF conversion, link rewriting, and incremental synchronization, followed by SQLite-based chunking and hybrid retrieval. An MCP integration exposes traceable search results to AI clients. By Gabor Koos",
+      "url": "https://www.infoq.com/articles/feeding-enterprise-knowledge-rag-systems/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "source": "InfoQ",
+      "category": "engineering",
+      "publishedAt": "2026-12-29T11:00:00.000Z",
+      "tags": [
+        "sql",
+        "ai"
+      ],
+      "score": 52,
+      "priority": "MEDIUM",
+      "reason": [
+        "recent"
+      ]
+    },
+    {
+      "id": "infoq-5019979261d99068",
+      "title": "Lightpanda 1.0: Zig-Based Headless Browser Targets AI Agents and Scalable Automation",
+      "summary": "Lightpanda 1.0, a headless browser engine written in Zig, ends two years of beta. It runs JavaScript against an in-memory DOM and works with Puppeteer, Playwright and Selenium. Vendor benchmarks show ...",
+      "description": "Lightpanda 1.0, a headless browser engine written in Zig, ends two years of beta. It runs JavaScript against an in-memory DOM and works with Puppeteer, Playwright and Selenium. Vendor benchmarks show faster crawls and lower memory use than headless Chrome, but protocol support is incomplete, so teams should test their own workloads. By Daniel Curtis",
+      "url": "https://www.infoq.com/news/2026/12/lightpanda-1-zig-browser/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "source": "InfoQ",
+      "category": "test-automation",
+      "publishedAt": "2026-12-29T06:03:00.000Z",
+      "tags": [
+        "javascript",
+        "playwright",
+        "automation",
+        "ai"
+      ],
+      "score": 116,
+      "priority": "CRITICAL",
+      "reason": [
+        "automation",
+        "playwright",
+        "agent",
+        "recent"
+      ]
+    },
     {
       "id": "infoq-9ac46036b14f7c00",
       "title": "Java News Roundup: TomEE 11, GlassFish, Hardwood, Multik, Jakarta Agentic AI, jHive, Jersey",
-      "summary": "This week's Java roundup for December 21st, 2026, features news highlighting: the GA release of Apache TomEE 11; point releases of Hardwood and Multik; maintenance releases of Micronaut and Keycloak; ...",
-      "description": "This week's Java roundup for December 21st, 2026, features news highlighting: the GA release of Apache TomEE 11; point releases of Hardwood and Multik; maintenance releases of Micronaut and Keycloak; the first release candidate of Jakarta Agentic AI 1.0; milestone releases of GlassFish 9.0 and Eclipse Jersey 5.0; Quakus support for Bazel; and introducing jHive, a neural network and LLM project.",
+      "summary": "This week's Java roundup for December 21st, 2026, features news highlighting: TomEE JakartaEE API 11; point releases of Hardwood and Multik; maintenance releases of Micronaut and Keycloak; the first r...",
+      "description": "This week's Java roundup for December 21st, 2026, features news highlighting: TomEE JakartaEE API 11; point releases of Hardwood and Multik; maintenance releases of Micronaut and Keycloak; the first release candidate of Jakarta Agentic AI 1.0; milestone releases of GlassFish 9.0 and Eclipse Jersey 5.0; Quakus support for Bazel; and introducing jHive, a neural network and LLM project.",
       "url": "https://www.infoq.com/news/2026/12/java-news-roundup-dec21-2026/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
       "source": "InfoQ",
       "category": "ai",
       "publishedAt": "2026-12-28T19:00:00.000Z",
       "tags": [
+        "api",
         "feature",
         "ai",
         "llm"
       ],
-      "score": 93,
+      "score": 90,
       "priority": "CRITICAL",
       "reason": [
         "agent",
-        "release",
-        "recent"
+        "release"
       ]
     },
     {
@@ -45,11 +276,10 @@
         "ai",
         "machine-learning"
       ],
-      "score": 63,
+      "score": 60,
       "priority": "MEDIUM",
       "reason": [
-        "Netflix",
-        "recent"
+        "Netflix"
       ]
     },
     {
@@ -65,11 +295,9 @@
         "github",
         "ai"
       ],
-      "score": 53,
+      "score": 50,
       "priority": "MEDIUM",
-      "reason": [
-        "recent"
-      ]
+      "reason": []
     },
     {
       "id": "kent-beck-54bdffa44e256faf",
@@ -81,11 +309,10 @@
       "category": "engineering",
       "publishedAt": "2026-12-28T15:42:30.000Z",
       "tags": [],
-      "score": 63,
+      "score": 60,
       "priority": "MEDIUM",
       "reason": [
-        "Kent Beck",
-        "recent"
+        "Kent Beck"
       ]
     },
     {
@@ -101,11 +328,29 @@
         "cypress",
         "ai"
       ],
-      "score": 63,
+      "score": 60,
       "priority": "MEDIUM",
       "reason": [
-        "Cypress",
-        "recent"
+        "Cypress"
+      ]
+    },
+    {
+      "id": "ministry-of-testing-80cb9d03b43c6b0f",
+      "title": "How to test time zones in software",
+      "summary": "How to test time zones without testing every zone: pin the clock, build a small zone matrix and hunt skipped hours, repeated hours, off-by-one days and scheduler drift.",
+      "description": "How to test time zones without testing every zone: pin the clock, build a small zone matrix and hunt skipped hours, repeated hours, off-by-one days and scheduler drift.",
+      "url": "https://www.ministryoftesting.com/insights/how-to-test-time-zones-in-software",
+      "source": "Ministry of Testing",
+      "category": "test-automation",
+      "publishedAt": "2026-12-28T15:24:00.000Z",
+      "tags": [
+        "testing"
+      ],
+      "score": 80,
+      "priority": "HIGH",
+      "reason": [
+        "testing",
+        "Ministry of Testing"
       ]
     },
     {
@@ -127,11 +372,9 @@
         "ai",
         "release"
       ],
-      "score": 52,
+      "score": 50,
       "priority": "MEDIUM",
-      "reason": [
-        "recent"
-      ]
+      "reason": []
     },
     {
       "id": "infoq-71d434a5ff3c5b40",
@@ -145,11 +388,9 @@
       "tags": [
         "ai"
       ],
-      "score": 52,
+      "score": 50,
       "priority": "MEDIUM",
-      "reason": [
-        "recent"
-      ]
+      "reason": []
     },
     {
       "id": "infoq-77612eb087552d7e",
@@ -164,11 +405,10 @@
         "testing",
         "ai"
       ],
-      "score": 77,
+      "score": 75,
       "priority": "HIGH",
       "reason": [
-        "testing",
-        "recent"
+        "testing"
       ]
     },
     {
@@ -183,11 +423,9 @@
       "tags": [
         "ai"
       ],
-      "score": 52,
+      "score": 50,
       "priority": "MEDIUM",
-      "reason": [
-        "recent"
-      ]
+      "reason": []
     },
     {
       "id": "infoq-a5b352ee77506e59",
@@ -201,11 +439,9 @@
       "tags": [
         "ai"
       ],
-      "score": 52,
+      "score": 50,
       "priority": "MEDIUM",
-      "reason": [
-        "recent"
-      ]
+      "reason": []
     },
     {
       "id": "storybook-releases-5fd26ec698442520",
@@ -223,11 +459,9 @@
         "ai",
         "release"
       ],
-      "score": 51,
+      "score": 50,
       "priority": "MEDIUM",
-      "reason": [
-        "recent"
-      ]
+      "reason": []
     },
     {
       "id": "infoq-1cede48a4b477fd1",
@@ -241,11 +475,10 @@
       "tags": [
         "ai"
       ],
-      "score": 71,
+      "score": 70,
       "priority": "HIGH",
       "reason": [
-        "release",
-        "recent"
+        "release"
       ]
     },
     {
@@ -7704,87 +7937,6 @@
       "reason": [
         "agent"
       ]
-    },
-    {
-      "id": "openai-ed36a6f663ddfbb0",
-      "title": "People must remain in control of the future",
-      "summary": "OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable.",
-      "description": "OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable.",
-      "url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
-      "source": "OpenAI",
-      "category": "ai",
-      "publishedAt": "2026-11-30T00:00:00.000Z",
-      "tags": [
-        "ai"
-      ],
-      "score": 50,
-      "priority": "MEDIUM",
-      "reason": []
-    },
-    {
-      "id": "openai-a435f3dde9cf1dba",
-      "title": "Smart Biz iT builds a cyber coach for small businesses with dots",
-      "summary": "Founder Shawn Thornton’s dot coordinates tasks and follow-ups and catches issues, helping his small team serve clients while developing SecuriNav.",
-      "description": "Founder Shawn Thornton’s dot coordinates tasks and follow-ups and catches issues, helping his small team serve clients while developing SecuriNav.",
-      "url": "https://openai.com/business/customer-stories/smart-biz-it-dots",
-      "source": "OpenAI",
-      "category": "ai",
-      "publishedAt": "2026-11-30T00:00:00.000Z",
-      "tags": [],
-      "score": 50,
-      "priority": "MEDIUM",
-      "reason": []
-    },
-    {
-      "id": "simon-willison-e7e8cb3d14ff0aaf",
-      "title": "Lenny's Podcast: Coding is solved—now what do we do?",
-      "summary": "I made my second appearance on Lenny Rachitsky's podcast this morning (recorded on the 16th of November), a follow-up to our conversation back in April. We talked about what has changed in software en...",
-      "description": "I made my second appearance on Lenny Rachitsky's podcast this morning (recorded on the 16th of November), a follow-up to our conversation back in April. We talked about what has changed in software engineering over the past twelve months thanks to widespread adoption of coding agents.",
-      "url": "https://simonwillison.net/2026/Nov/29/lennys-podcast/",
-      "source": "Simon Willison",
-      "category": "tooling",
-      "publishedAt": "2026-11-29T23:58:09.000Z",
-      "tags": [
-        "react",
-        "api",
-        "rest",
-        "ai"
-      ],
-      "score": 50,
-      "priority": "MEDIUM",
-      "reason": []
-    },
-    {
-      "id": "ministry-of-testing-a70496c576c13475",
-      "title": "Workshop next stop: Singapore (Taqelah Conf)",
-      "summary": "https://lnkd.in/p/gsquBZRU Next year, I am going to Singapore with my workshop.I did this one last month at MoTaCon 2026. Now, the upgraded version goes to Singapore.Singapore Testers - See you at ...",
-      "description": "https://lnkd.in/p/gsquBZRU Next year, I am going to Singapore with my workshop.I did this one last month at MoTaCon 2026. Now, the upgraded version goes to Singapore.Singapore Testers - See you at ...",
-      "url": "https://www.ministryoftesting.com/moments/workshop-next-stop-singapore-taqelah-conf",
-      "source": "Ministry of Testing",
-      "category": "qa-practice",
-      "publishedAt": "2026-11-29T12:53:36.000Z",
-      "tags": [],
-      "score": 55,
-      "priority": "MEDIUM",
-      "reason": [
-        "Ministry of Testing"
-      ]
-    },
-    {
-      "id": "infoq-c9d54d30ddc77526",
-      "title": "Pinecone Introduces Open Source Vector Search Extension for PostgreSQL",
-      "summary": "Pinecone has announced pg_pinecone, an open source PostgreSQL extension that adds vector search to existing pgvector columns without requiring a Pinecone account. Its native engine uses an IVF index w...",
-      "description": "Pinecone has announced pg_pinecone, an open source PostgreSQL extension that adds vector search to existing pgvector columns without requiring a Pinecone account. Its native engine uses an IVF index with RaBitQ quantization and applies filters during search rather than after candidate retrieval, addressing a limitation of pgvector's HNSW approach for selective queries. By Renato Losio",
-      "url": "https://www.infoq.com/news/2026/11/pinecone-postgresql-vector/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "source": "InfoQ",
-      "category": "tooling",
-      "publishedAt": "2026-11-29T08:08:00.000Z",
-      "tags": [
-        "sql"
-      ],
-      "score": 50,
-      "priority": "MEDIUM",
-      "reason": []
     }
   ]
 }
