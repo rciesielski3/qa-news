@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T01:01:00.715Z",
+  "generatedAt": "2026-12-31T00:44:07.650Z",
   "items": [
     {
       "id": "github-fb89575b05f0672d",
@@ -13,7 +13,7 @@
       "tags": [
         "test-automation"
       ],
-      "stars": 5826
+      "stars": 5908
     },
     {
       "id": "github-1f14efbccf8d1092",
@@ -27,7 +27,7 @@
       "tags": [
         "test-automation"
       ],
-      "stars": 809
+      "stars": 1184
     },
     {
       "id": "github-e21c8f834274070f",
@@ -58,20 +58,6 @@
       "stars": 167
     },
     {
-      "id": "github-3f7cd8b5b9dc6155",
-      "title": "DidroAI/sap-ui-mcp",
-      "summary": "MCP server, CLI and SDK that let AI agents see and interact with SAP GUI, Web GUI and Fiori screens.",
-      "description": "MCP server, CLI and SDK that let AI agents see and interact with SAP GUI, Web GUI and Fiori screens.",
-      "url": "https://github.com/DidroAI/sap-ui-mcp",
-      "source": "GitHub",
-      "category": "test-automation",
-      "publishedAt": "2026-11-14T12:58:10Z",
-      "tags": [
-        "test-automation"
-      ],
-      "stars": 114
-    },
-    {
       "id": "github-9da6f45692a12996",
       "title": "Zeloc-Studio/Zeloc-IM-Studio",
       "summary": "开源通用仪器控制与自动化测试平台，支持万用表、电源、示波器、信号源、多仪器工作台、可视化工作流、AI 接入与插件扩展。Open-source instrument control and test automation platform.",
@@ -83,7 +69,21 @@
       "tags": [
         "test-automation"
       ],
-      "stars": 114
+      "stars": 119
+    },
+    {
+      "id": "github-3f7cd8b5b9dc6155",
+      "title": "DidroAI/sap-ui-mcp",
+      "summary": "MCP server, CLI and SDK that let AI agents see and interact with SAP GUI, Web GUI and Fiori screens.",
+      "description": "MCP server, CLI and SDK that let AI agents see and interact with SAP GUI, Web GUI and Fiori screens.",
+      "url": "https://github.com/DidroAI/sap-ui-mcp",
+      "source": "GitHub",
+      "category": "test-automation",
+      "publishedAt": "2026-11-14T12:58:10Z",
+      "tags": [
+        "test-automation"
+      ],
+      "stars": 115
     },
     {
       "id": "github-48d333686134ab08",
@@ -97,7 +97,7 @@
       "tags": [
         "test-automation"
       ],
-      "stars": 105
+      "stars": 106
     },
     {
       "id": "github-068c4bcb386429ac",
@@ -125,7 +125,7 @@
       "tags": [
         "e2e-testing"
       ],
-      "stars": 279
+      "stars": 288
     },
     {
       "id": "github-8e7a6537c0efbd41",
