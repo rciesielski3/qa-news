@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T00:44:07.650Z",
+  "generatedAt": "2027-01-01T01:00:53.120Z",
   "items": [
     {
       "id": "github-fb89575b05f0672d",
@@ -13,7 +13,7 @@
       "tags": [
         "test-automation"
       ],
-      "stars": 5908
+      "stars": 5976
     },
     {
       "id": "github-1f14efbccf8d1092",
@@ -27,7 +27,7 @@
       "tags": [
         "test-automation"
       ],
-      "stars": 1184
+      "stars": 1356
     },
     {
       "id": "github-e21c8f834274070f",
@@ -44,20 +44,6 @@
       "stars": 295
     },
     {
-      "id": "github-5b11b065ae3bb2e7",
-      "title": "Bil0000/Hill-Climb",
-      "summary": "Make your coding agent prove \"done\". Each change is kept only if a locked test or benchmark scores it better. Claude Code and Codex skill.",
-      "description": "Make your coding agent prove \"done\". Each change is kept only if a locked test or benchmark scores it better. Claude Code and Codex skill.",
-      "url": "https://github.com/Bil0000/Hill-Climb",
-      "source": "GitHub",
-      "category": "test-automation",
-      "publishedAt": "2026-11-02T20:15:32Z",
-      "tags": [
-        "test-automation"
-      ],
-      "stars": 167
-    },
-    {
       "id": "github-9da6f45692a12996",
       "title": "Zeloc-Studio/Zeloc-IM-Studio",
       "summary": "开源通用仪器控制与自动化测试平台，支持万用表、电源、示波器、信号源、多仪器工作台、可视化工作流、AI 接入与插件扩展。Open-source instrument control and test automation platform.",
@@ -69,7 +55,7 @@
       "tags": [
         "test-automation"
       ],
-      "stars": 119
+      "stars": 126
     },
     {
       "id": "github-3f7cd8b5b9dc6155",
@@ -97,7 +83,7 @@
       "tags": [
         "test-automation"
       ],
-      "stars": 106
+      "stars": 107
     },
     {
       "id": "github-068c4bcb386429ac",
@@ -125,7 +111,7 @@
       "tags": [
         "e2e-testing"
       ],
-      "stars": 288
+      "stars": 293
     },
     {
       "id": "github-8e7a6537c0efbd41",
@@ -139,7 +125,7 @@
       "tags": [
         "e2e-testing"
       ],
-      "stars": 109
+      "stars": 110
     },
     {
       "id": "github-6fd7da3b622ae73d",
