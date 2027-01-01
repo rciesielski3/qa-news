@@ -1,6 +1,6 @@
 {
   "date": "2027-01-01",
-  "updatedAt": "2027-01-01T01:00:51.490Z",
+  "updatedAt": "2027-01-01T05:28:53.875Z",
   "articles": [
     {
       "id": "simon-willison-c63b89b5cd01be89",
@@ -7480,23 +7480,6 @@
       "category": "ai",
       "publishedAt": "2026-12-02T08:00:00.000Z",
       "tags": [
-        "ai"
-      ],
-      "score": 50,
-      "priority": "MEDIUM",
-      "reason": []
-    },
-    {
-      "id": "openai-1e64b36b869d8d72",
-      "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
-      "summary": "OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin.",
-      "description": "OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin.",
-      "url": "https://openai.com/index/expanding-our-salesforce-partnership",
-      "source": "OpenAI",
-      "category": "tooling",
-      "publishedAt": "2026-12-02T01:05:00.000Z",
-      "tags": [
-        "update",
         "ai"
       ],
       "score": 50,
