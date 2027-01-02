@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T05:28:54.817Z",
+  "generatedAt": "2027-01-02T00:59:18.947Z",
   "items": [
     {
       "id": "github-fb89575b05f0672d",
@@ -13,7 +13,7 @@
       "tags": [
         "test-automation"
       ],
-      "stars": 5981
+      "stars": 6009
     },
     {
       "id": "github-1f14efbccf8d1092",
@@ -27,7 +27,7 @@
       "tags": [
         "test-automation"
       ],
-      "stars": 1408
+      "stars": 1641
     },
     {
       "id": "github-e21c8f834274070f",
@@ -41,7 +41,7 @@
       "tags": [
         "test-automation"
       ],
-      "stars": 295
+      "stars": 296
     },
     {
       "id": "github-9da6f45692a12996",
@@ -55,7 +55,7 @@
       "tags": [
         "test-automation"
       ],
-      "stars": 126
+      "stars": 127
     },
     {
       "id": "github-3f7cd8b5b9dc6155",
@@ -100,6 +100,20 @@
       "stars": 79
     },
     {
+      "id": "github-b26dd0f49a8c844c",
+      "title": "RightSearch/PerfMon-RightSearch-3.0",
+      "summary": "Beginner-friendly JMeter PerfMon client plugin + matching Windows ServerAgent 3.0.0 (OSHI), with sources, tests and ready-to-use binaries.(JMeter PerfMon 初学者插件 + 配套 Windows ServerAgent 3.0.0 (OSHI)：精简常用指标、中英双语、自动单位、Agent 启动检测；含源码、测试与可运行 JAR/ZIP。)",
+      "description": "Beginner-friendly JMeter PerfMon client plugin + matching Windows ServerAgent 3.0.0 (OSHI), with sources, tests and ready-to-use binaries.(JMeter PerfMon 初学者插件 + 配套 Windows ServerAgent 3.0.0 (OSHI)：精简常用指标、中英双语、自动单位、Agent 启动检测；含源码、测试与可运行 JAR/ZIP。)",
+      "url": "https://github.com/RightSearch/PerfMon-RightSearch-3.0",
+      "source": "GitHub",
+      "category": "test-automation",
+      "publishedAt": "2026-12-27T10:20:22Z",
+      "tags": [
+        "test-automation"
+      ],
+      "stars": 62
+    },
+    {
       "id": "github-88d3b1df284fd506",
       "title": "pierridotite/web-agent-testers",
       "summary": "AI testers use your website like real people, on desktop and phone. Every path becomes a Playwright test.",
@@ -111,7 +125,7 @@
       "tags": [
         "e2e-testing"
       ],
-      "stars": 293
+      "stars": 299
     },
     {
       "id": "github-8e7a6537c0efbd41",
@@ -125,7 +139,7 @@
       "tags": [
         "e2e-testing"
       ],
-      "stars": 110
+      "stars": 111
     },
     {
       "id": "github-6fd7da3b622ae73d",
